@@ -2,6 +2,42 @@
 
 Newest entry first.
 
+## 2026-12-03 (late evening): data locations, MassIVE update, poster PDF
+- Recorded site 42's role: organizer data, not reported ratios.
+- Ported the homology overlap supp and drafted the stability paragraph. The SDRF link is not
+  reachable.
+- Ben made a MassIVE update with 142 files. A fresh listing showed that every file missing in
+  the morning is now public. It also showed that seven unredacted identity files are public.
+  The originals went to the private repo. A removal email to MassIVE is drafted.
+- Wrote `REPRODUCE.md`: the location and check of every paper input.
+- Checked the sPRG account folder with SHA-256 for small files. No file is unaccounted for.
+- Added the ASMS poster PDF. It names the stability storage temperatures. Its medians differ
+  from the repo medians.
+- Site 08 role stays open (ask Brian).
+- Results: see `FINDINGS.md` (Data provenance, Site-42 stability, Decisions).
+
+### Debrief
+1. Least confident:
+   - The 79 large account files match public files by name and size only. A MassIVE checksum
+     (if MassIVE gives one) would prove it.
+   - The 121 small leftovers in the account. MassIVE can say what they are.
+   - The `RT`/`neg20` to poster-label match. Lindsay can confirm.
+   - The cause of the poster-versus-repo median difference. Lindsay's poster processing would
+     show it.
+2. Unstated assumptions:
+   - The blinding-term list is complete. The 09, 10 and 11 methods documents were checked only
+     with that list and a keyword scan.
+   - The site-13 files are the only blank-template reference.
+3. Biggest thing missed:
+   - The MassIVE update went public before anyone checked it for identities. A check before
+     each deposit would have stopped it.
+4. What could have been better:
+   - The first size-only match gave 14 wrong pairs. Use SHA-256 from the start.
+   - The account listing script hashed another project's files at first. Limit scope first.
+5. Suggestions:
+   - Add a pre-deposit blinding check (the same grep as before a push) to `AGENTS.md`.
+   - Ask MassIVE whether it publishes checksums for deposited files.
+
 ## 2026-12-03 (evening): sites 01–06 added
 - Lindsay sent the sites 01–06 files as two PRs: data to the public repo, unredacted
   questionnaires to the private repo. Both were checked and merged. The manifest checksums were

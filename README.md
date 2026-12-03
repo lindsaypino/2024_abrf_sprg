@@ -52,6 +52,8 @@ Run the notebooks from `paper_figures/`. They read `data/reported/` by default; 
 - Authorship decisions.
 - Results and Discussion combined or separate.
 - Fig 1 tube A/C order; Abstract claim about the 2003 standard.
+- Send the MassIVE request to remove the 7 unredacted identity files (list in `REPRODUCE.md`).
+- Find the Drive of sPRG data: look for `DIANN_out`, the SDRF and the 01–06 methods documents.
 
 **Writing**
 - `manuscript/` has the outline prose in section files with `[[HOLE: ...]]` markers. Draft

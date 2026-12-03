@@ -49,7 +49,11 @@
   not depend on the label rule.
 - With 0 missed cleavages the medians move by 0.06 log2 or less.
 - The `neg20` condition differs from 01, 06 and 11 for bovine and trout A/C (notebook medians).
-  The meaning of `neg20` comes from the file name only.
+  The ASMS 2024 poster PDF labels the four stability panels "Room Temperature" (Batch 01, 11,
+  06) and "-20 °C" (Batch 06), after storage "for a period of ~6 months". The match to the file
+  names `RT` and `neg20` comes from the names and the panel order (`data/site42/README.md`).
+- The poster prints different human A/C medians than this repo: 8.283 (Batch 01), 8.096 (11),
+  8.11 (06), 7.453 (-20 °C), against 8.13, 7.93, 7.95 and 7.32 here. The cause is not known.
 - Site 42 searched a database with NCBI RefSeq (`XP_`, `YP_`) trout entries. 3,179 of 23,474
   peptides are not in the study FASTA digest. So trout-unique counts from the study FASTA
   undercount trout for site 42.
@@ -156,7 +160,7 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   `42/DIANN_out/report.pr_matrix.tsv` (path in the notebooks). No `DIANN_out` path is in the
   sprg account listing or the public MassIVE manifest (grep count 0, 2026-12-03).
 - `08/` has 33 raw files dated 20260626 (Astral 2x and 3x GPF-DIA, Orbitrap 6x GPF-DIA; about
-  172 GB). Table 1 has no site 08.
+  172 GB). Table 1 has no site 08. Since 2026-12-03 these runs are on public MassIVE.
 - `42/` has the A/B/C runs, the stability runs (`230109_RT_01/06/11`, `230109_neg20_06`), an
   EncyclopeDIA folder, an R folder and `abrf_ratio.sky.zip`.
 - Download set 1 (86 files, about 200 MB) from the sprg account folder: every file matches its
@@ -170,6 +174,13 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   (19,685), 09 (21,311), 10 (24,754), 11 (16,820). Blank for 08, 12, 13, 14 (`Templates/`), 41, 42.
 - Account-folder `sampleRatios` files for 08, 13 and 42 are the template with the row
   "cow 0.5 2.22 1.11 *this is fake data". The other sampleRatios files hold reported values.
+- Account cleanup check (2026-12-03, afternoon listing by Ben; script and output local in
+  `ignoreSprgData/`): the sPRG study folder has 323 files. 2 have the same SHA-256 as a public
+  MassIVE file; 79 (80.26 GB) have the same name and byte size as a public file; 115 are
+  byte-identical blank templates; 6 have the same SHA-256 as a GitHub file. The other 121 are
+  81 to 100 bytes, cannot be read over FTP, and each has the name of a file in the 2026-12-03
+  MassIVE update (199.22 GB at those paths in the morning). No file is unaccounted for. Files
+  up to 5 MB were compared by SHA-256; larger files by name and size only.
 - The notebooks read from `D:/2022 Multi-Species Standard Study/`. This path is on Lindsay's
   Windows machine. It does not exist on Ben's Mac.
 
@@ -218,6 +229,9 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   deposit. Identities never go here. The organizer raw files were deposited on MassIVE
   (update of 2026-12-03). No more files go to MassIVE (Ben, 2026-12-03).
   Rejected: keep paper inputs only on personal drives.
+- **MassIVE identity files:** ask MassIVE to remove the 7 unredacted files of the 2026-12-03
+  update; send no replacement (the redacted copies are in `data/reported/`, the originals in the
+  private repo). Rejected: upload redacted copies to MassIVE (no more files go to MassIVE).
 - **History:** the first push was squashed into six commits from `main`, authored as
   benjamin.neely@nist.gov; old local branches with names in their history were deleted, never
   pushed. Rejected: push the 40-commit working history.

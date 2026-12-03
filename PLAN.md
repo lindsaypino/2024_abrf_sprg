@@ -4,12 +4,17 @@
 - **State:** All work is on `main` (public). All 15 curated submissions are in `data/reported/`;
   justRatios and Figs 3–4 (and two supps) reproduce Lindsay's outputs. Fig 1 and supp drafts are
   done. `manuscript/` has the outline prose plus `[DRAFT PROSE]` for Reported results, method
-  quality and Conclusions. 66 HOLE markers remain (`grep -o '\[\[HOLE' manuscript/0*.md`).
+  quality, Conclusions and the stability paragraph. 68 HOLE markers remain
+  (`grep -o '\[\[HOLE' manuscript/0*.md`). `REPRODUCE.md` maps every paper input to its location.
+- **Data:** all inputs are located except `42/DIANN_out/`, the SDRF and the 01–06 methods
+  documents. The site-42 runs are on public MassIVE. Seven unredacted identity files are public
+  on MassIVE; removal is requested (Ben). No more files go to MassIVE.
 - **Identity and authorship:** in the private repo `neely/sprg-2022-private`
   (`ignoreSprgData/confidential/TRUTH.md`). Ben decides authorship and the open conflicts there.
-- **Next action:** Ben reviews the `[DRAFT PROSE]`, the two "NOT IN OUTLINE BULLETS" passages,
-  and the new reported-vs-peptide finding (sites 06 and 03). Lindsay adds the organizer DIA-NN
-  output. Brian runs the Fig 6 reanalysis into `data/reanalysis/`.
+- **Next action:** Ben sends the MassIVE removal email, cleans the account folder, and finds the
+  Drive of sPRG data (look there for DIANN_out, the SDRF and the 01–06 methods documents).
+  Then: Ben reviews the `[DRAFT PROSE]`; Lindsay adds the organizer DIA-NN output; Brian runs
+  the Fig 6 reanalysis into `data/reanalysis/`.
 - **Push:** Ben has push access. Push to `main` after the blinding grep. Old local branches
   with participant names were deleted; they were never pushed.
 
