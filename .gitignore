@@ -56,3 +56,9 @@ paper_figures/data/
 # private manuscript notes (not for the public repo)
 manuscript_notes.md
 lit_review.md
+
+# local-only data (MassIVE pull, search outputs)
+ignoreSprgData/
+
+# agent worktrees
+.claude/worktrees/
