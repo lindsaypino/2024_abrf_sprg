@@ -1,14 +1,15 @@
 # PLAN
 
 ## Status
-- **State:** All work is on `main` (public). Repo data, notebooks, Fig 1 and supp drafts are done.
-  `manuscript/` has the outline prose in section files, plus draft prose (tagged `[DRAFT PROSE]`)
-  for Reported results, method quality and Conclusions. 68 HOLE markers remain (`grep -o '\[\[HOLE' manuscript/0*.md`).
+- **State:** All work is on `main` (public). All 15 curated submissions are in `data/reported/`;
+  justRatios and Figs 3–4 (and two supps) reproduce Lindsay's outputs. Fig 1 and supp drafts are
+  done. `manuscript/` has the outline prose plus `[DRAFT PROSE]` for Reported results, method
+  quality and Conclusions. 66 HOLE markers remain (`grep -o '\[\[HOLE' manuscript/0*.md`).
 - **Identity and authorship:** in the private repo `neely/sprg-2022-private`
   (`ignoreSprgData/confidential/TRUTH.md`). Ben decides authorship and the open conflicts there.
-- **Next action:** Ben reviews the `[DRAFT PROSE]` and the two passages marked "NOT IN OUTLINE
-  BULLETS". Lindsay adds the organizer DIA-NN output. Brian
-  runs the Fig 6 reanalysis into `data/reanalysis/`.
+- **Next action:** Ben reviews the `[DRAFT PROSE]`, the two "NOT IN OUTLINE BULLETS" passages,
+  and the new reported-vs-peptide finding (sites 06 and 03). Lindsay adds the organizer DIA-NN
+  output. Brian runs the Fig 6 reanalysis into `data/reanalysis/`.
 - **Push:** Ben has push access. Push to `main` after the blinding grep. Old local branches
   with participant names were deleted; they were never pushed.
 
@@ -52,6 +53,8 @@ for co-author rounds.
 - [ ] fig3 and `supp_reported_sample_ratios` need a newer matplotlib than 3.9.4 (see
       `paper_figures/requirements.txt`). Get Lindsay's version and pin it.
 - [ ] Validate the SDRF (on Drive) and add it to `tables/`.
+- [ ] Refresh the printed outputs stored in `supp_participant_demographics.ipynb` (they show the
+      6-questionnaire run; the figure file is current). Needs Jupyter.
 
 ## Part B: manuscript
 - [x] `manuscript/STYLE.md` (Ben's style guide)

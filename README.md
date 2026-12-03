@@ -47,6 +47,8 @@ Run the notebooks from `paper_figures/`. They read `data/reported/` by default; 
 **Ben**
 - Review the `[DRAFT PROSE]` in `manuscript/` and keep or cut the passages marked
   "NOT IN OUTLINE BULLETS".
+- Explain why six reported human A/C ratios sit far below the participants' own peptide data
+  (HOLE in `manuscript/03_results.md`; with Lindsay and Brian).
 - Authorship decisions.
 - Results and Discussion combined or separate.
 - Fig 1 tube A/C order; Abstract claim about the 2003 standard.

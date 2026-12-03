@@ -2,6 +2,28 @@
 
 Newest entry first.
 
+## 2026-12-03 (evening): sites 01–06 added
+- Lindsay sent the sites 01–06 files as two PRs: data to the public repo, unredacted
+  questionnaires to the private repo. Both were checked and merged. The manifest checksums were
+  fixed (CRLF vs LF).
+- Rebuilt justRatios for 15 submissions. Blind-verified the 45 new values. Figs 3–4 and two
+  supps now reproduce Lindsay's recorded outputs exactly.
+- Updated the draft to 15 submissions. One draft claim was wrong and was rewritten.
+- Results: see `FINDINGS.md`.
+
+### Debrief
+1. Least confident: the cause of the six reported ratios far below the participants' own
+   peptide medians (06, 03 most). The participants' summarization methods (their methods docx)
+   or the authors' knowledge would settle it.
+2. Unstated assumption: that the `sampleRatios` file chosen in `data/curation.tsv` for 02 and 03
+   is the participant's final answer. Lindsay's curation made that choice; it was not re-checked.
+3. Biggest miss: still the reanalysis (Brian) and the organizer DIA-NN output (Lindsay). Four
+   figures and the paper's main contrast wait on them.
+4. Better: the draft prose was written on 10 of 15 submissions and one claim had to be
+   withdrawn. Write data-dependent prose after the inputs are complete.
+5. Suggest: when Brian's reanalysis lands, compare it per submission against both the reported
+   and the recalculated values in one table before any prose is written.
+
 ## 2026-12-03 (late): first push and draft prose
 - Squashed the work into six commits and fast-forwarded `main`. Deleted the old branches that
   had names in their history. Pushed the draft prose as a seventh commit.

@@ -96,6 +96,12 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   checked 2026-12-03). It holds nothing that is not already used.
 
 ### Data provenance
+- `data/reported/MANIFEST.tsv` sha256 and size are for the bytes stored in git. Text files
+  added from Windows are stored with LF line endings, so sums taken on a CRLF working copy do
+  not match (found and fixed for sites 01–06, commit f41da6e). Compute sums from the repo copy.
+- The site 01–06 files came from the organizers' study folder (Lindsay, PR #3). Their
+  unredacted `generalQuestion` files are in the private repo (`sources/generalQuestion/`).
+  `02-speciesRatios.xlsx` was not added: its file metadata names its creator; no code reads it.
 - MassIVE dataset page (fetched 2026-12-03) shows "MassIVE MSV000097233", "Partial Public
   PXD061455", licence "CC0 1.0 Universal". The page does not show the file count, size or FTP link.
 - Public MassIVE content (anonymous FTPS listing, 2026-12-03, `ftp://massive-ftp.ucsd.edu/v09/MSV000097233/`;
