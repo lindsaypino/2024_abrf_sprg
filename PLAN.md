@@ -24,8 +24,7 @@ for co-author rounds.
 
 ## Part 0: ASMS 2024 poster
 - [x] `poster/README.md` and `poster/figures/`
-- [ ] Get the poster PDF from Ben. In the pptx, the sample-correlation and participant-ratio
-      panels are vector shapes, not images. See `poster/README.md`.
+- [x] Get the poster PDF from Ben: `poster/2024-06_ASMS_sPRG_poster.pdf`.
 
 ## Part A: data
 - [x] MassIVE manifest (path, size): `ignoreSprgData/manifest/`.

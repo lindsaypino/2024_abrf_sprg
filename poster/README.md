@@ -2,7 +2,8 @@
 
 Source file: `2024-06_ASMS_sPRG_poster.pptx`. It is a copy of `/Users/ben/Downloads/2024-6 ASMS sPRG Material.pptx`.
 The pptx has one slide. This README was made by reading the slide XML and each embedded image.
-The poster PDF is not in the repo (see "What the pptx does not contain").
+The poster PDF is `2024-06_ASMS_sPRG_poster.pdf` (copy of `/Users/ben/Downloads/2024-6 ASMS sPRG Material.pdf`,
+SHA-256 `758f9022b1c8c8fdb0419d845cc709dcbbc29b6e9174787505b80c75d529ff08`, one page). It shows the panels that the pptx lacks.
 
 ## Title and authors (as on the poster)
 
@@ -76,7 +77,7 @@ Susan E. Abbatiello(6), Christopher Ashwood(7), Susan T. Weintraub(8)
 - Then analysed on "a Thermo Orbitrap Exploris 480". Raw files processed with the workflow above.
 - Plot text: three sample batches, two storage conditions. Log2 fold change (A - C) versus log2 B, coloured by species. The non-log2 median fold change is printed per group.
 - Embedded image `figures/stability_batches_log2fc_AC.png` has four panels titled "Batch 01", "Batch 11", "Batch 06", "Batch 06". Printed medians (human / trout / bovine, left to right): 8.283 / 1.019 / 0.127; 8.096 / 0.997 / 0.122; 8.11 / 0.995 / 0.123; 7.453 / 1.23 / 0.165.
-  The image has no temperature label. The poster text boxes "Room Temperature" and "-20 °C" are separate. Which panel is which condition is not in the pptx. Check against the PDF.
+  The image has no temperature label. The poster text boxes "Room Temperature" and "-20 °C" are separate. Which panel is which condition is not in the pptx. The PDF answers it: the label "Room Temperature" spans the panels "Batch 01", "Batch 11", "Batch 06", and the label "-20 °C" is over the fourth panel, "Batch 06" (read from the PDF rendered at 100 dpi).
 - Sample Correlation: "Log2 peptide abundances were normalized by equalizing the medians." Pairwise Spearman correlation across batches and temperatures.
 - Poster text box "Mixed peptide ratios" labels the stability plot area.
 
@@ -136,7 +137,7 @@ Which Venn is "original" and which is "unique" is not stated in the pptx. Names 
 - The Sample Correlation plot (Spearman) is not an embedded image.
 - The participant-ratio plots, "Original data" and "Unique peptides" (panels A, B, C), are not embedded images.
 - Both appear to be drawn as vector shapes on the slide: the slide XML has 784 "Freeform" shapes and 13 group shapes, with text boxes for axis labels. They cannot be exported as figures from this file. Their data values are not in the pptx.
-- The poster PDF is needed for these panels. It is also needed to confirm which stability panel is which temperature.
+- The poster PDF (`2024-06_ASMS_sPRG_poster.pdf`) shows both: the Sample Correlation heat map and the "Original data" / "Unique peptides" participant-ratio plots. They are images in the PDF only; no data values come with them.
 
 ## Poster to paper figure map
 
@@ -165,6 +166,6 @@ Items below come from files. No conclusion is drawn on which side is right.
    Read with the species colours, tube A shows more cow than human, and tube C shows more human than cow. The design file has A as 45 human / 5 bovine and C as 3 human / 47 bovine. The two pictures differ in the order of A and C. The task note says the outline asks for the Fig 1 version "with tubes A and C switched". This README does not say which is right. The outline (Google Doc) was not read here.
 3. Poster text says "14 research groups across 7 countries". Table 1 has 14 rows. Table 1 has no country column (removed for blinding), so 7 cannot be checked from the files.
 4. Poster table has 12 site numbers. Table 1 has 14. Sites 05 and 42 are missing from the poster. See `tables/README.md`.
-5. The stability image has two panels titled "Batch 06". The poster text says three batches and two temperatures. Four panels cannot hold 3 x 2 = 6 groups. The PDF may show more panels.
+5. The stability image has two panels titled "Batch 06". The poster text says three batches and two temperatures. Four panels cannot hold 3 x 2 = 6 groups. The PDF shows the same four panels: three batches at room temperature and batch 06 at -20 °C.
 6. `PLAN.md` says the pptx lacks the stability panel. The pptx does contain a stability image (`stability_batches_log2fc_AC.png`). The correlation and participant-ratio panels are still missing as images.
 7. Poster text typos kept as printed: "IMSC 20222", "Bovin", "Peptides that are unique to a single species is kept".
