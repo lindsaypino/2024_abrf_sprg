@@ -18,8 +18,8 @@
 - The study has two views of the data. **Reported**: each participant's own analysis (their
   ratios, peptide quant and species labels), right or wrong. **Reanalysis**: the organizers'
   best-practice processing of the raw files. Keep the two apart in code, figures and text.
-  Organizer data (site 42) has no blinded reported result, so it is not in the reported view.
-  It may enter the reanalysis.
+  Site 42 is an organizer site. Its role was to contribute data (raw files), not to report
+  ratios, so it is not in the reported view. It may enter the reanalysis.
 
 ## The prime directive: never assume, always check
 This project's credibility rests on this rule. It is not a style preference.
