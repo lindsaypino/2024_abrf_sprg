@@ -1,0 +1,57 @@
+# References: PubMed verification log
+
+Every PMID below came from an NCBI E-utilities lookup (esearch, then esummary) run on 2026-12-03.
+Titles are quoted as PubMed returned them. DOIs are as PubMed returned them unless noted.
+Cite in the manuscript as `[PMID:########]`. Authors must still check each row (AGENTS.md: external claims are flagged for check).
+
+## Verified references
+
+| Key | PMID | DOI | Title (as returned by PubMed) | Journal | Year | Status |
+|---|---|---|---|---|---|---|
+| Kardell2024 | 38015820 | 10.1021/acs.jproteome.3c00473 | "Multicenter Collaborative Study to Optimize Mass Spectrometry Workflows of Clinical Specimens." | J Proteome Res | 2024 | verified (DOI search) |
+| Kirkpatrick2023 (ABRF 2019 DIA) | 37435391 | 10.7171/3fc1f5fe.9b78d780 | "2019 Association of Biomolecular Resource Facilities Multi-Laboratory Data-Independent Acquisition Proteomics Study." | J Biomol Tech | 2023 | verified by title search (found via journal search; first author Kirkpatrick J). The outline URL jbt.pubpub.org/pub/sapzl1sc was not fetched, so the match of that URL to this DOI needs author check |
+| Kuharev2015 | 25545627 | 10.1002/pmic.201400396 | "In-depth evaluation of software tools for data-independent acquisition based label-free quantification." | Proteomics | 2015 | verified (DOI search) |
+| Navarro2016 | 27701404 | 10.1038/nbt.3685 | "A multicenter study benchmarks software tools for label-free proteome quantification." | Nat Biotechnol | 2016 | verified (DOI search) |
+| Dowell2021 | 33553868 | 10.1021/acsomega.0c04030 | "Benchmarking Quantitative Performance in Label-Free Proteomics." | ACS Omega | 2021 | verified (DOI search) |
+| Baker2024 | 38691771 | 10.1021/acs.jproteome.3c00671 | "Optimizing Spectronaut Search Parameters to Improve Data Quality with Minimal Proteome Coverage Reductions in DIA Analyses of Heterogeneous Samples." | J Proteome Res | 2024 | verified (DOI search) |
+| Murfuni2024 | 38791181 | 10.3390/ijms25105141 | "Evaluation of PAC and FASP Performance: DIA-Based Quantitative Proteomic Analysis." | Int J Mol Sci | 2024 | verified (DOI 10.3390/ijms25105141 searched in PubMed; the DOI was taken from the MDPI URL given in the outline: 25(10):5141) |
+| VanPuyvelde2022 | 35354825 | 10.1038/s41597-022-01216-6 | "A comprehensive LFQ benchmark dataset on modern day acquisition strategies in proteomics." | Sci Data | 2022 | verified (PMID given in outline exists and the title matches the topic; also returned by author+year search) |
+| Jumel2024 (multispecies benchmark) | 38243904 | 10.1021/acs.jproteome.3c00531 | "Multispecies Benchmark Analysis for LC-MS/MS Validation and Performance Evaluation in Bottom-Up Proteomics." | J Proteome Res | 2024 | verified (DOI search). The key uses the first author PubMed returned (Jumel T); the outline gave no author |
+| Tian2023 (Quartet) | 37674236 | 10.1186/s13059-023-03048-y | "Quartet protein reference materials and datasets for multi-platform assessment of label-free proteomics." | Genome Biol | 2023 | verified (DOI search) |
+| Searle2018 | 30510204 | 10.1038/s41467-018-07454-w | "Chromatogram libraries improve peptide detection and quantification by data independent acquisition mass spectrometry." | Nat Commun | 2018 | verified (DOI search) |
+| Searle2020 | 32214105 | 10.1038/s41467-020-15346-1 | "Generating high quality libraries for DIA MS with empirically corrected peptide predictions." | Nat Commun | 2020 | verified (DOI search) |
+
+## Not in PubMed, or DOI mismatch
+
+| Key | PMID | DOI / URL | Title | Status |
+|---|---|---|---|---|
+| Doellinger2020 (bioRxiv) | none | 10.1101/2020.03.02.972570 | "Optimization of data-independent acquisition using predicted libraries for deep and accurate proteome profiling" (bioRxiv API, posted 2020-03-03, authors Doellinger, Blumenscheit, Schneider, Lasch) | not in PubMed (DOI search returned 0 hits; exact-title search returned the paper below instead) |
+| Doellinger2020 published version (candidate) | 32840101 | 10.1021/acs.analchem.0c00994 | "Isolation Window Optimization of Data-Independent Acquisition Using Predicted Libraries for Deep and Accurate Proteome Profiling." Anal Chem 2020 Sep 15 | DOI mismatch: the title differs from the preprint title. PubMed returned it for the exact preprint title query. Candidate, needs author check that it is the published version of the preprint. Do not cite the preprint DOI with this PMID without that check |
+| VanPuyvelde2026 (bioRxiv) | none | 10.64898/2026.01.29.702266 | "LFQ Benchmark Dataset - Generation Beta: Assessing Modern Proteomics Instruments and Acquisition Workflows with High-Throughput LC Gradients" (bioRxiv API, dated 2026-02-02) | not in PubMed (DOI search 0 hits). Cite by DOI |
+| ProteoBench | none | https://github.com/Proteobench/ProteoBench | n/a | not in PubMed. Searches "ProteoBench", "Proteobench[All Fields]", "ProteoBench[Title/Abstract] OR Proteobench[Title/Abstract]", "Van Puyvelde[Author] AND ProteoBench", and a descriptive-phrase query all returned 0 hits. A ProteoBench paper may exist as a preprint; not looked up. [[HOLE: citation for ProteoBench]] |
+
+## Counts
+
+- 15 references requested.
+- 12 verified in PubMed (11 by DOI or given PMID; the ABRF 2019 DIA row by title, with its pubpub URL match flagged).
+- 3 not in PubMed (Doellinger preprint, Van Puyvelde 2026 preprint, ProteoBench).
+- 1 DOI/title mismatch to resolve (Doellinger preprint vs Anal Chem candidate 32840101).
+
+## sPRG prior standards
+
+Searches run on 2026-12-03. All hits are "candidate, needs author check" unless stated.
+
+### 2003 standard (two synthetic peptides)
+
+Search terms: `Proteomics Research Group ABRF standard two synthetic peptides 2003` (0 hits); `ABRF[Title/Abstract] AND synthetic peptides AND 2003[dp]` (1 hit); `ABRF[Title/Abstract] AND Proteomics Research Group[Title/Abstract] AND (phosphopeptide OR peptide standard)` (4 hits).
+
+- PMID 13678151, "ABRF-PRG03: phosphorylation site determination." Arnott D, J Biomol Tech 2003 Sep. Abstract (read via efetch) says the sample was "a tryptic digest of a mixture of two proteins with two synthetic phosphopeptides added". Candidate, needs author check. Note: the abstract says two synthetic phosphopeptides, not "two synthetic peptides" alone.
+- Other hits from the 4-hit search, not matching: 26435129 "The 2012/2013 ABRF Proteomic Research Group Study: Assessing Longitudinal Intralaboratory Variability in Routine Peptide Liquid Chromatography Tandem Mass Spectrometry Analyses." (MCP 2015); 23764502 "Interlaboratory study on differential analysis of protein glycosylation by mass spectrometry: the ABRF glycoprotein research multi-institutional study 2012." (MCP 2013); 16030316 "Comparison of different IMAC techniques used for enrichment of phosphorylated peptides." (J Biomol Tech 2005).
+- Also seen, not matching: 17513294 "The Association of Biomolecular Resource Facilities Proteomics Research Group 2006 study: relative protein quantitation." (MCP 2007).
+- 23319436 "Interlaboratory studies and initiatives developing standards for proteomics." Ivanov AR, Proteomics 2013 (returned by `ABRF sPRG[Title/Abstract]`). Review; candidate background reference only, needs author check.
+
+### 2018 standard (147 synthetic phosphopeptides)
+
+Search terms, all 0 hits: `Association of Biomolecular Resource Facilities phosphopeptides 147 synthetic`; `phosphopeptide standard 147 synthetic phosphopeptides`; `ABRF[Title/Abstract] AND phosphopeptide[Title/Abstract] AND 2018[dp]`; `ABRF[Title/Abstract] AND phosphoproteomics`; `phosphopeptide synthetic standard ABRF Proteomics Research Group 2018`; `synthetic phosphopeptide reference standard phosphoproteomics interlaboratory`; `ABRF sPRG phosphopeptide enrichment study`.
+
+No candidate found in PubMed. One unrelated hit (10195453, 1999 peptide synthesis paper) was discarded. [[HOLE: PMID for 2018 sPRG 147 phosphopeptide standard]]. It may be a poster, abstract or a non-PubMed publication; ask the authors for the citation.
