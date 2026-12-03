@@ -14,5 +14,10 @@ Outline plan (bullets, verbatim):
 - How do you get the standard?
   - Maybe replace this with "How do you make the standard?" (maybe this goes into supplementary materials)
 
-[[HOLE: prose; authors]]
-[[HOLE: availability of the material (the participant instructions say the trout SRM "unexpectedly ran out in Summer 2022, but more is in production")]]
+<!-- [DRAFT PROSE] below, written by the agent from the outline bullets. "Performed well" needs a criterion the authors choose; it is a HOLE, not a verdict. The reanalysis result (Brian) is not in yet. -->
+
+[DRAFT PROSE] From sample to result, the participating laboratories largely measured what the design put into the tubes: the constant trout proteome was reported close to its expected A/C ratio of 1 by every submission, and the direction of change for human and bovine was correct in every case, while the size of that change was consistently underestimated [[HOLE: criterion for "performed well" (for example within a stated factor of expected) and the count of submissions meeting it; authors]]. In that sense the community is doing well, and the errors we observed were less a matter of individual laboratories failing than of a shared difficulty that appears across instruments, acquisition strategies and software. [[HOLE: what the organizers' reanalysis shows (Brian); the outline expects that reanalysis does not make results "exponentially better"]]
+
+Some measurements are harder than others, and the hardest here involve homologous proteins. Human and bovine liver share many identical tryptic peptides, and a peptide shared between two species cannot report the ratio of either; how a workflow assigns and summarizes such peptides can matter as much as how well it measures them (Fig. 5; Supplementary Fig. [[HOLE]]). Distinguishing closely related proteoforms, orthologs and sequence variants remains one of the final frontiers of quantitative proteomics, and it is a question that mass spectrometry is uniquely placed to answer, because it observes the peptide sequence itself rather than inferring identity from binding [[HOLE: citation; ties back to the Introduction's antibody comparison]].
+
+[[HOLE: "How do you get the standard?" or "How do you make the standard?" (outline; maybe supplementary). The participant instructions say the trout SRM "unexpectedly ran out in Summer 2022, but more is in production"; current availability from the authors]]

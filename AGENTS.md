@@ -102,6 +102,10 @@ project state. Do not start a second status doc.
 and `output/`), `manuscript/`. Local-only and git-ignored: `ignoreSprgData/` (MassIVE pull,
 search outputs) and `paper_figures/data/`. Do not leave shareable, durable files in an ignored
 directory.
+**What goes where.** Public MassIVE holds the raw files and the search FASTA. Anything else the
+paper needs (participant results, organizer search outputs, derived tables) is committed here,
+with its source and SHA-256. Files over about 50 MB go to a public deposit (MassIVE or Zenodo),
+with paths and checksums recorded here. Identities and authorship never go here (private repo).
 
 **Lindsay's files.** Do not rewrite `paper_figures/README.md` or her notebooks. Make
 targeted edits only, and say so in the commit message.
