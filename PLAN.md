@@ -1,18 +1,20 @@
 # PLAN
 
 ## Status
-- **State:** Repo data, notebooks, Fig 1 and supp drafts are done. `manuscript/` holds the
-  outline prose in section files with HOLE markers. See the outline map below.
+- **State:** All work is on `main` (public). Repo data, notebooks, Fig 1 and supp drafts are done.
+  `manuscript/` has the outline prose in section files, plus draft prose (tagged `[DRAFT PROSE]`)
+  for Reported results, method quality and Conclusions. 68 HOLE markers remain (`grep -o '\[\[HOLE' manuscript/0*.md`).
 - **Identity and authorship:** in the private repo `neely/sprg-2022-private`
   (`ignoreSprgData/confidential/TRUTH.md`). Ben decides authorship and the open conflicts there.
-- **Next action:** Lindsay's files (organizer DIA-NN output, sites 01–06), then the Fig 6
-  reanalysis. Authors write the bullet-only Results subsections.
-- **Push:** Ben has push access. Work is squashed onto branch `sprg-paper` (from `main`).
-  Run the blinding grep before every push. The first push of `manuscript/` needs Ben's OK.
+- **Next action:** Ben reviews the `[DRAFT PROSE]` and the two passages marked "NOT IN OUTLINE
+  BULLETS". Lindsay (or Ben) adds the sites 01–06 files and the organizer DIA-NN output. Brian
+  runs the Fig 6 reanalysis into `data/reanalysis/`.
+- **Push:** Ben has push access. Push to `main` after the blinding grep. Old local branches
+  with participant names were deleted; they were never pushed.
 
 ## Goal
 Write the sPRG 2022 multi-species standard paper. Target journal: Communications Biology.
-Draft in Markdown in `manuscript/` on branch `sprg-paper`. Export to Word or Google Docs
+Draft in Markdown in `manuscript/` on `main`. Export to Word or Google Docs
 for co-author rounds.
 
 ## Part −1: protocol
@@ -28,10 +30,10 @@ for co-author rounds.
 - [x] MassIVE manifest (path, size): `ignoreSprgData/manifest/`.
 - [ ] Get the site-42 DIA-NN output `42/DIANN_out/` (Figs 2, 5 and two supps read it). It is
       not on MassIVE or in the account folder. Lindsay's `D:/` copy, or re-run DIA-NN.
-- [ ] Download the FASTA files from MassIVE `search/` (0.11 GB).
-- [ ] Replace the hard-coded `D:/` paths with `DATA_ROOT`. Add `requirements.txt`.
-- [ ] Verify-regenerate Figs 2–5 and the supps. Compare printed numbers to the recorded ones.
-- [ ] EncyclopeDIA one-file smoke test on macOS (Thermo `.raw` and Bruker `.d`).
+- [x] Download the study FASTA from MassIVE `search/` (`tools/fetch_fasta.py`, checksum-checked).
+- [x] Replace the hard-coded `D:/` paths (`SPRG_DATA_DIR`). Add `requirements.txt`.
+- [ ] Verify-regenerate Figs 2–5 and the supps. Done for Figs 3–4 and two supps (10 submissions); Figs 2, 5 and two supps wait for `DIANN_out`.
+- [ ] EncyclopeDIA run environment: Brian runs the reanalysis (no macOS smoke test needed unless Brian asks).
 - [ ] Fig 6 reanalysis (Brian; Lindsay's machine lacked memory): run the 52-file queue; outputs to `data/reanalysis/` (README there). Then write `fig6_reanalysis.ipynb`.
 - [x] Stability and homogeneity supp: `paper_figures/supp_stability_homogeneity.ipynb`.
 - [x] Blind-verify the site-42 stability medians (study-FASTA labels): 45 of 45 match.
@@ -42,7 +44,7 @@ for co-author rounds.
 - [x] Table 1 copied to `tables/`.
 - [ ] Resolve the Table 1 gaps listed in `tables/README.md`.
 - [x] Rebuild justRatios in the repo (`data/`, `scripts/build_just_ratios.py`); blind-verified.
-- [ ] Add the reported files for sites 01, 02, 03, 04, 06 to `data/reported/`.
+- [ ] Add the reported files for sites 01, 02, 03, 04, 06 to `data/reported/` (Lindsay's home computer or Ben's copy). Redact `generalQuestion` first, add to `MANIFEST.tsv`, rebuild, re-verify, update the "10 submissions" counts in `manuscript/`.
 - [x] Point the participant-file notebooks (fig3, fig4, two supps) at `data/reported/` (`SPRG_DATA_DIR`).
 - [x] FASTA path: `tools/fetch_fasta.py` gets the FASTA from public MassIVE and checks the
       SHA-256. `supp_shared_peptide_labels` finds it (`SPRG_FASTA` or fallbacks).
@@ -57,33 +59,35 @@ for co-author rounds.
 - [x] `manuscript/refs.md` (PMIDs with quoted PubMed titles; HOLEs listed in the file)
 - [ ] Section layout: STYLE.md wants combined Results and Discussion; Communications Biology
       lists separate sections (see `manuscript/JOURNAL_RULES.md`). Ben decides.
-- [ ] Draft sections: Introduction, Results and Discussion, Methods, Conclusion
+- [ ] Draft sections. Done: Introduction, Methods (outline prose), Results (outline prose + draft prose for Reported results and method quality), Conclusions (draft prose). Open: Reanalysis (Brian), homology prose, stability sentence, Abstract results.
 - [ ] Blind verifier checks every number in the draft
-- [ ] Holes list by owner
+- [x] Holes list by owner (README "To do"; HOLE markers in `manuscript/`)
 
 ## Outline map (the outline sets what is shown, where and how)
 Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
 | Outline item | Repo | Status |
 |---|---|---|
-| Fig 1: sample design, experiment design | none | **missing** |
-| Supp: participant breakdown, demographics | none | **missing** (source: `generalQuestion` files; blinding applies) |
+| Fig 1: sample design, experiment design | `fig1_sample_design` | draft; tube A/C order to confirm |
+| Supp: participant breakdown, demographics | `supp_participant_demographics` | draft; singleton categories may need merging (blinding) |
 | Table 1: participant methods | `tables/Table1_participant_methods.tsv` | done; gaps in `tables/README.md` |
 | Fig 2: example blowup of what results should look like | `fig2_single_dataset_example` | needs site-42 `DIANN_out` |
 | Fig 3: expected versus observed of reported values | `fig3_expected_vs_observed` (participant labels and quant) | runs for 10 submissions |
 | Fig 4: summary of reported ratios | `supp_reported_sample_ratios` (a supp in the repo) | covered |
-| Fig 5: [something about reanalysis?] | Fig 6 reanalysis (EncyclopeDIA) in repo | not run |
+| Fig 5: [something about reanalysis?] | Fig 6 reanalysis (EncyclopeDIA) in repo | not run; Brian; slot `data/reanalysis/` |
 | Fig 6: human vs bovine homology (and trout) | `fig5_homology` in repo | needs site-42 `DIANN_out` |
 | (not in outline list) | `supp_shared_peptide_labels`, `supp_ortholog_abundance`, `supp_stability_homogeneity` | supps; stability kept by Ben's decision |
 
 - **Resolved (Ben):** keep the repo figures and order (Lindsay and Brian's work is newer than
-  the outline). Every outline item must also exist, as a main or supp figure. Still missing:
-  Fig 1 (sample and experiment design) and the participant demographics supp.
+  the outline). Every outline item must also exist, as a main or supp figure. All items now
+  exist; Fig 1 and the demographics supp are drafts.
 - Outline Results says "Reanalysis does not make results exponentially better". The Fig 6
   reanalysis result must be reported against that sentence; do not reframe it.
 
+- [ ] Deposit the organizer raw files (site-42 A/B/C and stability runs) on MassIVE before submission.
+
 ## Open questions
-- Results for sites 01–06 are not in the sprg account folder. Ben's work-drive justRatios copy
-  or Lindsay's `D:/` copy may have them. Ben's copy can also serve as a tripwire for the rebuild.
+- Results for sites 01–06: Lindsay will check her home computer; Ben may have a copy. A second
+  copy can serve as a tripwire for the rebuild.
 - Methods still owed: site 14 ("Coming" in the supplement), site 41 (no Data Analysis section),
   site 12 (supplement says "Coming"; punch list says done).
 - Site 05: lab unconfirmed; supplement has no Data Analysis section.
@@ -100,6 +104,7 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
 - Site 10 A/B order: poster 10A = Fusion; `fig3` curated map 10A = QEx.
 - Stability image in the pptx has two panels titled "Batch 06". Which is which?
 - What is the exact MassIVE snapshot date to pin?
-- Site 42 data (A/B/C and stability/homogeneity runs) is not on MassIVE. Should it be deposited?
+- Why are site 10's reported ratios lower than the medians of its own peptide ratios? HOLE in
+  `manuscript/03_results.md`.
 - References with no PMID: ProteoBench paper, the 2018 sPRG phosphopeptide standard, and the
   Doellinger preprint (published version unconfirmed). See `manuscript/refs.md`.

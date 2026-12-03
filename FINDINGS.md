@@ -81,6 +81,24 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
 - It plans "+ PRTCs/7by5s (or equivalents)" in each mix. The participant instructions do not
   mention them. Whether they were added is open (ask Lindsay).
 
+### Participant-reported ratios (read from file, 10 submissions)
+- Source: `data/justRatios/reported_sample_ratios.tsv` (values as the participants typed them).
+  Submissions: 07A, 07B, 09, 10A, 10B, 11, 12, 14A, 14B, 41. Sites 01–06 are not in the repo.
+- Trout ranges: A/C 0.98–1.10, A/B 0.90–1.23, B/C 0.84–1.20 (expected 1).
+- Human A/C 1.4–11.65 (expected 15): all 10 below expected. Bovine A/C 0.11–0.60 (expected
+  0.106): all 10 at or above expected.
+- Lindsay's committed render of all 15 (`paper_figures/output/SUPP_reported_ratios.png`, visual
+  read only) shows no human A/C at or above 15 and no bovine A/C below 0.106.
+- Human A/C, recalculated vs reported, differs by more than 1.5-fold for 10A, 10B (reported is
+  lower than the peptide medians), 14B and 41 (recalculation not valid for their data types).
+  14A differs by 1.47-fold.
+- Site 09's note says it summed "all the peptide intensity" and "did not do any filter for
+  peptides" (`data/justRatios/reported_notes.tsv`).
+
+### Repository branches
+- `origin/participant-ratio-figures` (Lindsay) is fully contained in `main` (0 commits ahead,
+  checked 2026-12-03). It holds nothing that is not already used.
+
 ### Data provenance
 - MassIVE dataset page (fetched 2026-12-03) shows "MassIVE MSV000097233", "Partial Public
   PXD061455", licence "CC0 1.0 Universal". The page does not show the file count, size or FTP link.
@@ -173,4 +191,14 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   They belong to the "reported" view: what each participant's analysis gives. The
   best-practice answer comes from the organizers' reanalysis of the raw files. Rejected: a
   sequence-unique version of FIG03B (proposed by the agent, withdrawn; not in the outline).
+- **Data location:** public MassIVE holds the raw files and the search FASTA. Everything else the
+  paper needs is committed here with source and SHA-256; files over about 50 MB go to a public
+  deposit. Identities never go here. The organizer raw files must be deposited on MassIVE.
+  Rejected: keep paper inputs only on personal drives.
+- **History:** the first push was squashed into six commits from `main`, authored as
+  benjamin.neely@nist.gov; old local branches with names in their history were deleted, never
+  pushed. Rejected: push the 40-commit working history.
+- **Agent-written prose** in `manuscript/` is tagged `[DRAFT PROSE]`; passages beyond the
+  outline bullets are marked "NOT IN OUTLINE BULLETS" for Ben to keep or cut. Rejected: untagged
+  prose mixed with the outline text.
 - **Protocol docs at the repo root** (not in `_dev_neely/`), so Lindsay and Brian see them.

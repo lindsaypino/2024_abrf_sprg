@@ -46,12 +46,16 @@ Run the notebooks from `paper_figures/`. They read `data/reported/` by default; 
 - Include the "intentionally bad" DIA-window and single-GPF-fraction data or not.
 
 **Ben**
+- Review the `[DRAFT PROSE]` in `manuscript/` and keep or cut the passages marked
+  "NOT IN OUTLINE BULLETS".
 - Authorship decisions.
 - Results and Discussion combined or separate.
 - Fig 1 tube A/C order; Abstract claim about the 2003 standard.
 
 **Writing**
-- `manuscript/` has the outline prose in section files with `[[HOLE: ...]]` markers.
-  Bullet-only parts of the outline (reported results, reanalysis, method quality, conclusions)
-  need prose from the authors.
+- `manuscript/` has the outline prose in section files with `[[HOLE: ...]]` markers. Draft
+  prose (tagged `[DRAFT PROSE]`) covers reported results, method quality and conclusions.
+  Still needed: the reanalysis (after Brian's run), homology prose, the stability sentence and
+  the Abstract's results.
+- Before submission: deposit the organizer raw files (site-42 runs) on MassIVE.
 - Homology supp: port the in-silico overlap from `bin/00_picking_species/`.

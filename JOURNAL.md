@@ -2,6 +2,27 @@
 
 Newest entry first.
 
+## 2026-12-03 (late): first push and draft prose
+- Squashed the work into six commits and fast-forwarded `main`. Deleted the old branches that
+  had names in their history. Pushed the draft prose as a seventh commit.
+- Wrote draft prose for Reported results, method quality and Conclusions. Added the
+  reanalysis slot for Brian. Wrote the MassIVE-versus-GitHub rule.
+- Lindsay replied: sites 01–06 files may be on her home computer; Brian owns the reanalysis.
+- Results: see `FINDINGS.md`.
+
+### Debrief
+1. Least confident: the draft prose's claims about all 15 submissions. Only 10 are in the repo.
+   The sites 01–06 files prove or disprove them. Also the Fig 3A readings (intensity scaling,
+   site 12 spread) are visual. A computed and verified spread metric would settle them.
+2. Unstated assumption: that Lindsay's committed figure outputs match the data she will send.
+   A re-run on her files must reproduce `paper_figures/output/` before the text uses them.
+3. Biggest miss: the reanalysis. The paper's main contrast (reported vs best-practice) has no
+   data yet. Brian's run is the critical path.
+4. Better: the agent wrote analysis proposals before reading the outline closely, and lost
+   time. Map every task to an outline line first.
+5. Suggest: when Lindsay's files arrive, run one session that adds them, rebuilds, verifies, and
+   updates every "10 submissions" count in `manuscript/` together.
+
 ## 2026-12-03: data, figures and draft skeleton
 - Found the participant files in the sprg account folder. Rebuilt justRatios in the repo.
   Pointed the figure notebooks at repo data. Added the FASTA download with a checksum check.
