@@ -1,0 +1,84 @@
+# tables/
+
+## Table1_participant_methods.tsv
+
+- Content: participant methods, one row per site. 14 rows and 13 columns (tab separated).
+- Source: Ben's Downloads copy of the Drive file "Table1_participant_methods_HEADER_VERIFIED.tsv" (`/Users/ben/Downloads/Table1_participant_methods_HEADER_VERIFIED.tsv`).
+- The repo copy is NOT byte-identical to that file. The Institution, Country and Serial columns were removed for participant blinding (a country plus an instrument can identify a lab). Tokens inside "Acquisition method file (header)" cells that held a surname, a lab name or a person's initials are replaced by "[redacted]". All other cells are unchanged. The full original, with Institution, Country and Serial and without the redactions, is kept locally at `ignoreSprgData/confidential/Table1_participant_methods_FULL.tsv` (git-ignored).
+- Drive file ID or link: not known here. Not checked.
+- Columns: Site, Instrument (header), Acq software (header), Acq date (header), Acquisition mode, Quant strategy, Gradient / LC (header .meth or LC method), RT span (header), Fragmentation, Data-processing software, Acquisition method file (header), Detail source.
+
+Compared against: the poster methods table (`poster/README.md`) and `paper_figures/README.md` and the header of `paper_figures/fig3_expected_vs_observed.ipynb`.
+
+## Gaps and conflicts
+
+### Cells that say "not reported"
+
+The Institution, Country and Serial columns are removed from the repo copy (blinding). Among the remaining columns:
+
+| Site | Data-processing software |
+|------|--------------------------|
+| 05 | "not reported" |
+| 12 | "not reported" |
+| 41 | (filled: "Trans-Proteomic Pipeline v6.1.0") |
+| 42 | (filled: "EncyclopeDIA + DIA-NN + Skyline") |
+
+- Sites 05, 12 and 42 have "Detail source" = "Headers only (questionnaire + docx blank)".
+- Poster row for site 12 has software "NA". Table 1 has "not reported". Same gap, two words.
+- Site 05 and site 12 are the only rows with "not reported" in software.
+
+### Site 05
+
+- Table 1 has a full row: instrument "Bruker timsTOF Pro AND Thermo Q Exactive".
+- `paper_figures/README.md`: "site 05 | fake site, already excluded from all participant figures".
+- `fig3_expected_vs_observed.ipynb` header: "EXCLUDED: 05, 42, 14/Templates (placeholder 'FAKEPEPTIDE' data)."
+- Conflict: Table 1 lists site 05 as a real site with header data. The curation notes call it fake. The poster has no site 05.
+- Same conflict for site 42: Table 1 has a row ("Thermo Orbitrap Exploris 480"). The Fig 3 header excludes it. The index says Fig 2 uses site 42. Needs Ben or Lindsay.
+
+### Site 41
+
+- Poster row for 41: "Exploris 480", "DDA", "Spectral Counting". Table 1 says "Thermo Orbitrap Exploris 480", "DDA, triplicate", "Label-free DDA". Quant strategy differs: "Spectral Counting" (poster) versus "Label-free DDA" (Table 1). The Fig 3 header says "counts {41} : spectral-count-like integers".
+
+### Splits on the poster, single rows in Table 1
+
+| Site | Poster rows | Table 1 (one row) |
+|------|-------------|-------------------|
+| 07 | 7A "DDA + DIA"; 7B "DDA + DIA (short gradient)" | Gradient: "120 min gradient / 180 min total; short-grad variant 90 min / 150 min". RT span: "DIA 180 min; short-grad 150 min" |
+| 10 | 10A "Fusion + FAIMS"; 10B "QE" | Instrument: "Thermo Q Exactive (Classic) AND Orbitrap Fusion (FAIMS)". Poster order is Fusion = 10A, QE = 10B. The Fig 3 CURATED map has 10A = "10-QEx_pepQuant.tsv" and 10B = "10-Fusion_pepQuant.tsv", and its header says "10A/10B (QE/Fusion+FAIMS)". Poster and notebook assign A and B in opposite order. |
+| 14 | 14A "GPF + DIA"; 14B "GPF + DIA + Prosit" | Acquisition mode: "DIA, 8 m/z staggered (390-1010) + GPF library + Prosit library". Software: "Scaffold DIA v3.3.1" |
+
+Table 1 has no A/B key column. Add A/B rows or an A/B note before the paper uses Table 1.
+
+### Software and instrument differences, poster versus Table 1
+
+| Site | Poster | Table 1 |
+|------|--------|---------|
+| 01 | "Spectronaut v15" | "Spectronaut v15 (directDIA)" |
+| 02 | "FragPipe v19, DIANN v1.8" | "FragPipe v19 + DIA-NN 1.8.2b11" |
+| 03 | "Walnut v1.12.31" | "EncyclopeDIA/Walnut v1.12.31 + Skyline 22.2" |
+| 04 | "FragPipe v19, DIANN v1.8"; "timsTOF Pro" | "FragPipe v19 + DIA-NN 1.8.1"; "Bruker timsTOF Pro 2" |
+| 06 | "DIANN v1.8" | "DIA-NN v1.8" |
+| 09 | "DIANN v1.8, MaxQuant" | "DIA-NN 1.8.1 (+ MaxQuant)" |
+| 14 | "EncyclopeDIA" (14A and 14B) | "Scaffold DIA v3.3.1" |
+| 41 | "Trans-Proteomic Pipeline v6.1.0 (Comet + PeptideProphet)" | "Trans-Proteomic Pipeline v6.1.0" |
+
+- Same on both: site 07 "Spectronaut Pulsar v16"; site 10 "Proteome Discoverer v2.5"; site 11 "MetaMorpheus v0.0.320".
+- Site 02, 04: poster says DIANN v1.8. Table 1 gives patch versions (1.8.2b11, 1.8.1). Site 04 and 02 share the poster text but differ in Table 1.
+- Site 14: the poster says EncyclopeDIA. Table 1 says Scaffold DIA. This is a real mismatch, not only a version difference.
+
+### Acquisition method wording
+
+| Site | Poster | Table 1 |
+|------|--------|---------|
+| 03 | "GPF + DIA" | "DIA, 20 m/z windows + GPF chromatogram library" |
+| 06 | "DIA" | "DIA, 8 m/z staggered + 6 GPF chrom. library" |
+| 07 | "DDA + DIA" | "DIA, 50 overlapping windows + DDA hybrid library" |
+| 09 | "DDA + DIA" | "DIA, variable isolation windows"; quant: "Label-free DIA (DDA also collected)" |
+
+### Other gaps
+
+- Poster has 12 site numbers. Table 1 has 14. Missing from the poster: 05, 42. The poster says "14 research groups".
+- Site 42: "Acq date (header)" = "2022 (header clock)". Not a full date.
+- Site 14: "Gradient / LC" = "120 min gradient (3-42% B in 120 min; 180 min total method)". "RT span (header)" = "148 min". Not checked against the file.
+- Site 05: Detail source "Headers only". Two instruments in one row.
+- The EncyclopeDIA queue in `paper_figures/README.md` lists "sites 02, 03, 06, 07, 09, 14, 42" for Orbitrap and "sites 01, 04" for ToF. Table 1 lists site 42 as an "Exploris 480" and site 01 as "Bruker timsTOF HT". These agree.
