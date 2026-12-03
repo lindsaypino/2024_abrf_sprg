@@ -1,0 +1,9 @@
+# Packages imported by fig3, fig4, supp_reported_sample_ratios, supp_shared_peptide_labels.
+# Versions are from `python3 -m pip show` on the machine that ran them (Python 3.9.6).
+# EXCEPTION: matplotlib 3.9.4 stops fig3 and supp_reported_sample_ratios.
+# They call boxplot(orientation=..., tick_labels=...), which 3.9.4 rejects (TypeError).
+# Lindsay's matplotlib version is not recorded. Use a newer matplotlib; check it first.
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1
+matplotlib
