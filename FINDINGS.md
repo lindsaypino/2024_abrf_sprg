@@ -11,11 +11,13 @@
   `fig5_homology.ipynb`, `supp_shared_peptide_labels.ipynb` and `supp_ortholog_abundance.ipynb`.
   A verify-regenerate must reproduce them before the manuscript uses them.
 
-### Rebuilt justRatios (verified)
-- `data/justRatios/recalculated_ratios.tsv` (from `scripts/build_just_ratios.py`, commit 51ed994)
-  covers 07A, 07B, 09, 10A, 10B, 11, 12, 14A, 14B, 41. A blind verifier recomputed all 90 cells
-  (label x species x comparison) from `data/reported/` without the build script: 90 of 90
-  match, maximum relative difference 4e-10, all peptide counts equal (2026-12-03).
+### Rebuilt justRatios (verified, 15 submissions)
+- `data/justRatios/recalculated_ratios.tsv` (from `scripts/build_just_ratios.py`) covers all 15
+  curated submissions: 01, 02, 03, 04, 06, 07A, 07B, 09, 10A, 10B, 11, 12, 14A, 14B, 41.
+  Blind verifiers recomputed every cell from `data/reported/` without the build script:
+  first 90 of 90 cells (10 labels), then 45 of 45 cells for 01, 02, 03, 04, 06 (maximum
+  relative difference 3.7e-6, the verifier's 6-digit rounding; all peptide counts equal).
+  Adding 01–06 left the 90 earlier rows unchanged (2026-12-03).
 - Convention: ratio = 2^median of per-peptide log2 ratios; peptides as reported by each
   participant (site 07 rows are precursor IDs); species as labelled by the participant.
 - Limitation: the per-peptide median is not valid for count data (41 gives exactly 2, 0.5, 1)
@@ -23,19 +25,14 @@
 - Site 07 human A/C is about 2.6 in both the reported and the recalculated values. The bovine
   and trout values are near expected.
 
-### Notebook verify-regenerate (repo data, 10 submissions)
+### Notebook verify-regenerate (repo data, 15 submissions)
 - fig3, fig4, `supp_reported_sample_ratios` and `supp_shared_peptide_labels` run from
-  `data/reported/` (commit 1227492). Sites 01, 02, 03, 04, 06 are skipped (no input files).
-- fig3 recalculated ratios equal `data/justRatios/recalculated_ratios.tsv`: 90 of 90 keys,
-  maximum relative difference 4.2e-10 (checked twice, separately).
-- Versus the outputs recorded in the committed notebooks (15 submissions): fig4 and
-  `supp_shared_peptide_labels` have 34,902 fewer rows. This equals the recorded kept rows of
-  sites 01, 02, 03, 04 and 06. The per-label rows of the 10 present labels in
-  `supp_shared_peptide_labels` are identical to the recorded ones. The fig3 difference (34,653
-  peptide points) is not checked per label.
-- `supp_shared_peptide_labels` runs with default paths (FASTA from `tools/fetch_fasta.py`).
-  "Not in FASTA digest" is 997, the same as the run with the symlink folder.
-- Not re-verified: the README ranges "41–44 % shared" and "unique human 9.3–18" (they need sites 02 and 04).
+  `data/reported/` with default paths and reproduce the outputs recorded in Lindsay's committed
+  notebooks exactly: fig3 137,056 peptide points; fig4 137,595 rows; supp_reported 135 points;
+  supp_shared all 8 sequence-class counts and all 30 summary rows (label x species: n,
+  fractions, ratios at 3 decimals). So `paper_figures/output/` is reproducible from this repo.
+- The README ranges are now checked: human+bovine shared fraction of "Human" peptides is
+  40.8–44.2 % in 09, 04, 02, 07A, 07B; their unique-human A/C is 9.30–17.97.
 
 ### Site-42 stability and homogeneity (EncyclopeDIA report)
 - Input: `data/site42/sPRG_stability_homogeneity_QuantReport.elib.peptides.txt` (sha256 in
@@ -81,17 +78,16 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
 - It plans "+ PRTCs/7by5s (or equivalents)" in each mix. The participant instructions do not
   mention them. Whether they were added is open (ask Lindsay).
 
-### Participant-reported ratios (read from file, 10 submissions)
+### Participant-reported ratios (read from file, 15 submissions)
 - Source: `data/justRatios/reported_sample_ratios.tsv` (values as the participants typed them).
-  Submissions: 07A, 07B, 09, 10A, 10B, 11, 12, 14A, 14B, 41. Sites 01–06 are not in the repo.
-- Trout ranges: A/C 0.98–1.10, A/B 0.90–1.23, B/C 0.84–1.20 (expected 1).
-- Human A/C 1.4–11.65 (expected 15): all 10 below expected. Bovine A/C 0.11–0.60 (expected
-  0.106): all 10 at or above expected.
-- Lindsay's committed render of all 15 (`paper_figures/output/SUPP_reported_ratios.png`, visual
-  read only) shows no human A/C at or above 15 and no bovine A/C below 0.106.
-- Human A/C, recalculated vs reported, differs by more than 1.5-fold for 10A, 10B (reported is
-  lower than the peptide medians), 14B and 41 (recalculation not valid for their data types).
-  14A differs by 1.47-fold.
+- Trout ranges: A/C 0.98–1.16, A/B 0.90–1.43, B/C 0.70–1.20 (expected 1).
+- Direction of change is correct for human and bovine in all three comparisons: 15 of 15.
+- Human A/C 1.12–11.65 (expected 15): 15 of 15 below expected. Bovine A/C 0.11–0.88 (expected
+  0.106): 15 of 15 at or above expected.
+- Human A/C, reported vs recalculated (peptide median): within 1.2-fold for 6 (04, 07A, 07B,
+  09, 11, 12). Reported more compressed than the peptide median for 6 (14A 1.47-fold, 01 1.55,
+  10B 2.18, 10A 2.87, 03 6.34, 06 13.8). Recalculated lower for 02 (0.72-fold). Not comparable
+  for 14B and 41 (data types).
 - Site 09's note says it summed "all the peptide intensity" and "did not do any filter for
   peptides" (`data/justRatios/reported_notes.tsv`).
 

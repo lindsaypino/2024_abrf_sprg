@@ -7,7 +7,7 @@
 - **Identity and authorship:** in the private repo `neely/sprg-2022-private`
   (`ignoreSprgData/confidential/TRUTH.md`). Ben decides authorship and the open conflicts there.
 - **Next action:** Ben reviews the `[DRAFT PROSE]` and the two passages marked "NOT IN OUTLINE
-  BULLETS". Lindsay (or Ben) adds the sites 01–06 files and the organizer DIA-NN output. Brian
+  BULLETS". Lindsay adds the organizer DIA-NN output. Brian
   runs the Fig 6 reanalysis into `data/reanalysis/`.
 - **Push:** Ben has push access. Push to `main` after the blinding grep. Old local branches
   with participant names were deleted; they were never pushed.
@@ -32,7 +32,7 @@ for co-author rounds.
       not on MassIVE or in the account folder. Lindsay's `D:/` copy, or re-run DIA-NN.
 - [x] Download the study FASTA from MassIVE `search/` (`tools/fetch_fasta.py`, checksum-checked).
 - [x] Replace the hard-coded `D:/` paths (`SPRG_DATA_DIR`). Add `requirements.txt`.
-- [ ] Verify-regenerate Figs 2–5 and the supps. Done for Figs 3–4 and two supps (10 submissions); Figs 2, 5 and two supps wait for `DIANN_out`.
+- [ ] Verify-regenerate Figs 2–5 and the supps. Figs 3–4 and two supps reproduce Lindsay's outputs exactly (15 submissions); Figs 2, 5 and two supps wait for `DIANN_out`.
 - [ ] EncyclopeDIA run environment: Brian runs the reanalysis (no macOS smoke test needed unless Brian asks).
 - [ ] Fig 6 reanalysis (Brian; Lindsay's machine lacked memory): run the 52-file queue; outputs to `data/reanalysis/` (README there). Then write `fig6_reanalysis.ipynb`.
 - [x] Stability and homogeneity supp: `paper_figures/supp_stability_homogeneity.ipynb`.
@@ -44,7 +44,7 @@ for co-author rounds.
 - [x] Table 1 copied to `tables/`.
 - [ ] Resolve the Table 1 gaps listed in `tables/README.md`.
 - [x] Rebuild justRatios in the repo (`data/`, `scripts/build_just_ratios.py`); blind-verified.
-- [ ] Add the reported files for sites 01, 02, 03, 04, 06 to `data/reported/` (Lindsay's home computer or Ben's copy). Redact `generalQuestion` first, add to `MANIFEST.tsv`, rebuild, re-verify, update the "10 submissions" counts in `manuscript/`.
+- [x] Add the reported files for sites 01, 02, 03, 04, 06 (Lindsay, PR #3; unredacted questions in the private repo). Rebuilt, blind-verified, counts updated in `manuscript/`.
 - [x] Point the participant-file notebooks (fig3, fig4, two supps) at `data/reported/` (`SPRG_DATA_DIR`).
 - [x] FASTA path: `tools/fetch_fasta.py` gets the FASTA from public MassIVE and checks the
       SHA-256. `supp_shared_peptide_labels` finds it (`SPRG_FASTA` or fallbacks).
@@ -71,7 +71,7 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
 | Supp: participant breakdown, demographics | `supp_participant_demographics` | draft; singleton categories may need merging (blinding) |
 | Table 1: participant methods | `tables/Table1_participant_methods.tsv` | done; gaps in `tables/README.md` |
 | Fig 2: example blowup of what results should look like | `fig2_single_dataset_example` | needs site-42 `DIANN_out` |
-| Fig 3: expected versus observed of reported values | `fig3_expected_vs_observed` (participant labels and quant) | runs for 10 submissions |
+| Fig 3: expected versus observed of reported values | `fig3_expected_vs_observed` (participant labels and quant) | reproduces (15 submissions) |
 | Fig 4: summary of reported ratios | `supp_reported_sample_ratios` (a supp in the repo) | covered |
 | Fig 5: [something about reanalysis?] | Fig 6 reanalysis (EncyclopeDIA) in repo | not run; Brian; slot `data/reanalysis/` |
 | Fig 6: human vs bovine homology (and trout) | `fig5_homology` in repo | needs site-42 `DIANN_out` |
@@ -86,8 +86,8 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
 - [ ] Deposit the organizer raw files (site-42 A/B/C and stability runs) on MassIVE before submission.
 
 ## Open questions
-- Results for sites 01–06: Lindsay will check her home computer; Ben may have a copy. A second
-  copy can serve as a tripwire for the rebuild.
+- Why are six reported human A/C ratios far below the participants' own peptide medians (most
+  for 06 and 03)? HOLE in `manuscript/03_results.md`.
 - Methods still owed: site 14 ("Coming" in the supplement), site 41 (no Data Analysis section),
   site 12 (supplement says "Coming"; punch list says done).
 - Site 05: lab unconfirmed; supplement has no Data Analysis section.

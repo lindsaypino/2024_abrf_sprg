@@ -35,7 +35,6 @@ Run the notebooks from `paper_figures/`. They read `data/reported/` by default; 
 ## To do (details and status in `PLAN.md`)
 **Lindsay**
 - Organizer DIA-NN output (`42/DIANN_out/`): Figs 2 and 5 and two supps need it.
-- Reported files for sites 01, 02, 03, 04, 06 (Lindsay's home computer, or Ben's copy).
 - Methods details: trypsin and digestion protocol, PRTC/7x5 spike-ins (added or not), the
   stability runs (neg20, "initial", any −80 °C set), DIA-NN version and settings.
 
