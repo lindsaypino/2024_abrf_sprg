@@ -48,7 +48,7 @@ Facts available for this subsection (FINDINGS.md):
 
 Outline plan: "Reanalysis does not make results exponentially better." Outline figure list: "Main Figure 5: [something about reanalysis?]" (repo Fig. 6).
 
-Status: the EncyclopeDIA reanalysis of the raw files is not run (paper_figures/README.md queue: 52 files, 10 reports). [[HOLE: results and prose after the run]]
+Status: the EncyclopeDIA reanalysis of the raw files is not run (paper_figures/README.md queue: 52 files, 10 reports). Brian owns the run; outputs go to `data/reanalysis/` (its README lists what is needed). [[HOLE: Brian: results and prose after the run]]
 
 ## What makes a proteomics method good
 

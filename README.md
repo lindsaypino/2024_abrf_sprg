@@ -13,6 +13,7 @@ the participants' reported results, the figure code and the draft paper.
 | `data/reported/` | Participant result files (site IDs only), with `MANIFEST.tsv` checksums |
 | `data/justRatios/` | Reported and recalculated ratios, rebuilt by `scripts/build_just_ratios.py` |
 | `data/site42/` | Organizer stability and homogeneity search output |
+| `data/reanalysis/` | Slot for the organizers' reanalysis (Fig 6); empty until the run |
 | `paper_figures/` | Figure notebooks and outputs (index in `paper_figures/README.md`) |
 | `tables/` | Table 1, participant methods |
 | `poster/` | ASMS 2024 poster summary and panels |
@@ -34,12 +35,12 @@ Run the notebooks from `paper_figures/`. They read `data/reported/` by default; 
 ## To do (details and status in `PLAN.md`)
 **Lindsay**
 - Organizer DIA-NN output (`42/DIANN_out/`): Figs 2 and 5 and two supps need it.
-- Reported files for sites 01, 02, 03, 04, 06.
-- Fig 6 EncyclopeDIA reanalysis: run it, or say where it runs.
+- Reported files for sites 01, 02, 03, 04, 06 (Lindsay's home computer, or Ben's copy).
 - Methods details: trypsin and digestion protocol, PRTC/7x5 spike-ins (added or not), the
   stability runs (neg20, "initial", any −80 °C set), DIA-NN version and settings.
 
 **Brian**
+- Fig 6 EncyclopeDIA reanalysis: outputs go to `data/reanalysis/` (its README says what is needed).
 - DIA-window binning figure for the homology section.
 - Confirm the EncyclopeDIA reanalysis settings in `paper_figures/README.md`.
 - Include the "intentionally bad" DIA-window and single-GPF-fraction data or not.

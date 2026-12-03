@@ -32,7 +32,7 @@ for co-author rounds.
 - [ ] Replace the hard-coded `D:/` paths with `DATA_ROOT`. Add `requirements.txt`.
 - [ ] Verify-regenerate Figs 2–5 and the supps. Compare printed numbers to the recorded ones.
 - [ ] EncyclopeDIA one-file smoke test on macOS (Thermo `.raw` and Bruker `.d`).
-- [ ] Fig 6 reanalysis: run the 52-file queue serially, then write `fig6_reanalysis.ipynb`.
+- [ ] Fig 6 reanalysis (Brian; Lindsay's machine lacked memory): run the 52-file queue; outputs to `data/reanalysis/` (README there). Then write `fig6_reanalysis.ipynb`.
 - [x] Stability and homogeneity supp: `paper_figures/supp_stability_homogeneity.ipynb`.
 - [x] Blind-verify the site-42 stability medians (study-FASTA labels): 45 of 45 match.
 - [ ] Ask Lindsay: what `neg20` and the "initial" exploris480 runs are; is there a −80 °C set?
