@@ -1,7 +1,8 @@
 # Reanalysis output (Fig 6): slot for Brian
 
 This folder is empty on purpose. It holds the organizers' reanalysis of the participant raw
-files: the "reanalysis" view in `AGENTS.md`. The plan for the run is in
+files: the "reanalysis" view in `AGENTS.md`. The organizer dataset (42) is included here; it
+has no reported result, because the organizers were not blinded. The plan for the run is in
 `paper_figures/README.md` ("TODO: run the Fig 6 reanalysis search"). Brian owns this run.
 
 ## What goes here

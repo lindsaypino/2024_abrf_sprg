@@ -201,4 +201,8 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
 - **Agent-written prose** in `manuscript/` is tagged `[DRAFT PROSE]`; passages beyond the
   outline bullets are marked "NOT IN OUTLINE BULLETS" for Ben to keep or cut. Rejected: untagged
   prose mixed with the outline text.
+- **Organizer data (site 42):** the organizers had no blinded result, so only participants are
+  in the reported view. Organizer runs may be included in the reanalysis (Ben, 2026-12-03).
+  Site 42's reported files are placeholders and stay excluded in `data/curation.tsv`.
+  Rejected: count the organizer dataset as a participant submission.
 - **Protocol docs at the repo root** (not in `_dev_neely/`), so Lindsay and Brian see them.
