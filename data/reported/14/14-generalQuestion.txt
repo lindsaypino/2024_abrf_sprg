@@ -1,0 +1,12 @@
+Question	Answer		
+Are you an ABRF member?	Yes		
+How many years of LC-MS/MS experience?	>25		
+What was your general method for quantifying peptides?	DIA		
+How many years have you used your chosen quantification method?	>5		
+What instrument did you use?	Thermo Lumos		
+What software (and version) did you use?	Scaffold DIA v3.3.1		
+Would you like to be a co-author?	Yes		
+Have you put your manuscript ready methods in your folder?	[yes or no]		
+Did you detail your experimental and software methods?	[yes or no]		
+			
+"Author(s) name (Last, First Middle)"	[redacted]	[redacted]	[redacted]

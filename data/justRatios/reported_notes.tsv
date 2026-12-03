@@ -1,0 +1,2 @@
+label	note	source_file
+09	I sum all the peptide intensity from Cow, human and trout. Then using the total intensity in each sample to calculate the ratio among A, B, C.  I did not do any filter for peptides.	09/09-sampleRatios.tsv

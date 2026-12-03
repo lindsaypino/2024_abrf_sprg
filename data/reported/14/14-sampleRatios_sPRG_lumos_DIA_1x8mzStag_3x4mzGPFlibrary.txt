@@ -1,0 +1,4 @@
+Sample	A/B	B/C	A/C
+cow	0.21	0.62	0.14
+human	2.84	2.94	9.63
+trout	1.15	0.93	1.09
