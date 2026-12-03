@@ -13,7 +13,8 @@ Quant report from one submission, site 42. Site ID only. No identity is recorded
 ## Source
 
 - Source path on the sprg FTP account: `/2022 Multi-Species Standard Study/42/EncyclopeDIA/`.
-- This file is NOT on public MassIVE (MSV000097233).
+- The same file (same SHA-256) is on public MassIVE MSV000097233, in
+  `updates/2026-12-03_sprg_6e5e58e1/search/`.
 - It was produced by EncyclopeDIA (quant report, peptide level).
 - Columns: `Peptide`, `Protein`, `numFragments`, then one intensity column per mzML file.
 

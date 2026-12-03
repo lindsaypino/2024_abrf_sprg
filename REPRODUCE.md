@@ -1,0 +1,67 @@
+# REPRODUCE
+
+Where every input of the paper is, how to get it, and what uses it.
+Facts come from listings and checksums made on 2026-12-03 (commands at the end).
+
+## Locations
+
+| Code | Location | Access |
+|---|---|---|
+| MV | Public MassIVE MSV000097233 (ProteomeXchange PXD061455), `ftp://massive-ftp.ucsd.edu/v09/MSV000097233/` | Anonymous FTPS (TLS required) |
+| MV-U | The MassIVE update folder `updates/2026-12-03_sprg_6e5e58e1/` inside MV | Anonymous FTPS |
+| GH | This repository | Public |
+| PRIV | Private repo `neely/sprg-2022-private` (identities, authorship) | Organizers only |
+
+## Inputs by figure and section
+
+| Used by | Input | Location and path | Check |
+|---|---|---|---|
+| Fig 1 | Mixture design, expected ratios | GH `design/mixture_design.tsv`, `design/expected_ratios.py` | Pinned in git |
+| Fig 3, Fig 4, `supp_reported_sample_ratios`, `supp_shared_peptide_labels` | Participant results (pepQuant, sampleRatios), 15 submissions | GH `data/reported/<site>/` | SHA-256 in `data/reported/MANIFEST.tsv` |
+| Fig 3B, Results text | Reported and recalculated ratios | GH `data/justRatios/`, rebuilt by `scripts/build_just_ratios.py` | Rebuild and compare |
+| `supp_shared_peptide_labels`, Fig 2, Fig 5 | Study search FASTA `LakeTrout-Human-Cow-Contaminants-sPRG2022.fasta` | MV `search/` | SHA-256 in `design/fasta_sha256.txt`; `tools/fetch_fasta.py` checks it |
+| `supp_homology_overlap` | Human, cow and lake trout UniProt FASTA (2022_04) | MV `search/` | SHA-256 in `design/fasta_sha256.txt` (`tools/fetch_fasta.py --all`) |
+| `supp_stability_homogeneity`, stability text | EncyclopeDIA quant report of the site-42 runs | GH `data/site42/sPRG_stability_homogeneity_QuantReport.elib.peptides.txt`; same file at MV-U `search/` | SHA-256 `0dd0c5d2…` matches in both places |
+| `supp_participant_demographics`, Table 1 | Participant methods table; redacted questionnaires | GH `tables/Table1_participant_methods.tsv`; GH `data/reported/<site>/*generalQuestion*` | MANIFEST (questionnaires) |
+| Fig 2, Fig 5, `fig5_homology_saav_helper`, `supp_ortholog_abundance` | Organizer DIA-NN output `42/DIANN_out/report.pr_matrix.tsv` | **NOT FOUND** in MV, MV-U or the account folder | Lindsay |
+| Fig 6 (reanalysis) | Raw files of all submissions and site 42 | MV `raw/` (participants); MV-U `raw/` (site 42) | Byte size vs account listing |
+| Fig 6 (reanalysis) | Reanalysis output | GH `data/reanalysis/` (slot; empty) | Brian |
+| Methods (SDRF) | `sPRG2022_participants_sdrf.tsv` | **NOT FOUND** (outline link not reachable) | Lindsay |
+| Methods (instructions) | Participant instructions docx | MV `methods/` | Holds the FTP login; do not copy it |
+| Methods (participant search settings) | Parameter files (sites 01, 02, 04, 11) | MV `search/`; site 11 also MV-U `search/` | — |
+| Authorship, identities | Site key, author list, original questionnaires and methods docx | PRIV `sources/` | PRIV `TRUTH.md` |
+
+## Contents of MV-U (added 2026-12-03, 142 files, about 207 GB)
+
+| Path in MV-U | What it is | Used by the paper |
+|---|---|---|
+| `raw/230109_RT_{01,06,11}{A,B,C}.raw`, `raw/230109_neg20_06{A,B,C}.raw`, `raw/42_exploris480_DIA_{A,B,C}.raw` | Site-42 runs (15) | Stability supp; reanalysis |
+| `search/42/*.raw` | A second copy of the same 15 runs | Duplicate |
+| `search/sPRG_combined_library.dlib`, `search/Combined_proteomes.fasta` | EncyclopeDIA library and FASTA of the stability search | Stability supp inputs |
+| `search/sPRG_stability_homogeneity_QuantReport.elib.peptides.txt` | Stability quant report | Same as GH `data/site42/` |
+| `search/abrf_ratio.sky.zip` (7.85 GB) | Skyline document | Not confirmed (ask Lindsay) |
+| `search/42/R/` | R code and in-silico digest table | Not compared with GH `bin/` |
+| `search/report*`, `search/report-lib*` | DIA-NN 1.8.1 run that failed (log: "cannot load the file"; 0 identifications) | Not used; it is not `DIANN_out` |
+| `raw/20260626_no10_tne_abrf_3{a,b,c}_*.raw` | Site-08 runs (33), June 2026 | Not used by any notebook; not in Table 1; role open (`PLAN.md`) |
+| `other/07–11*pepQuant*`, `other/*sampleRatios*`, `search/14*` | Participant results | Byte-identical to GH `data/reported/` |
+| `raw/08/`, `search/42/` questionnaire, method template, pepQuant, sampleRatios | Blank templates ("this is fake data") | Not used |
+| `other/*generalQuestion*`, `search/14-generalQuestion.txt`, `other/007_sPRG Method Template.docx` | Unredacted questionnaires and one methods docx | **Removal requested** (they break blinding); originals in PRIV |
+| `other/09-*`, `other/10-*`, `other/11-*` methods docx | Participant methods | Methods text source |
+
+## Commands
+
+```bash
+python3 tools/ftp_manifest.py /v09/MSV000097233 massive_listing.tsv   # anonymous listing, downloads nothing
+python3 tools/fetch_fasta.py --all                                     # FASTA files, checksum-checked
+python3 scripts/build_just_ratios.py                                   # data/justRatios/
+pip install -r paper_figures/requirements.txt
+```
+Run the notebooks from `paper_figures/`. They read `data/reported/` by default (`SPRG_DATA_DIR`
+changes it). Notebooks that read `DIANN_out` stop until that folder exists.
+
+## How the checks were made (2026-12-03)
+- MV and MV-U listing: `tools/ftp_manifest.py`, anonymous. 1,095 rows (1,094 files and the `ccms_peak` symlink).
+- Account-folder files were matched to MV and MV-U by byte size. All 93 files that were missing
+  in the morning listing now have a size match in MV-U.
+- Small MV-U files (under 2 MB) and the stability report were downloaded and compared by SHA-256
+  with GH and PRIV copies.

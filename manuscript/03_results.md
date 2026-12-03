@@ -75,7 +75,8 @@ Outline plan (bullets, verbatim):
 
 ## Homology challenge
 
-The human and bovine species were particularly chosen in order to demonstrate the challenges of homology when rolling peptides into proteins. First, to demonstrate differences in sequence homology for the three species, an *in silico* digestion of the three proteomes was performed and the resulting peptides were compared. Human and cow sequences had higher sequence overlap than with trout (Supplementary Fig. [[HOLE: homology supp, not yet ported from bin/00_picking_species/]]).
+The human and bovine species were particularly chosen in order to demonstrate the challenges of homology when rolling peptides into proteins. First, to demonstrate differences in sequence homology for the three species, an *in silico* digestion of the three proteomes was performed and the resulting peptides were compared. Human and cow sequences had higher sequence overlap than with trout (Supplementary Fig. [[HOLE]]; `paper_figures/supp_homology_overlap.ipynb`). [DRAFT PROSE] Of the unique tryptic peptides predicted from the study FASTA (up to 2 missed cleavages, 6 to 50 residues), 888,100 occur in both human (2,528,038 in total) and bovine (2,527,417), whereas only 147,303 occur in both human and trout and 143,835 in both bovine and trout (trout 2,754,261 in total); 134,334 occur in all three species.
+<!-- [DRAFT PROSE] numbers are blind-verified (FINDINGS.md "In-silico homology overlap"). Digest settings follow supp_shared_peptide_labels.ipynb and Fig 5; the original R code used 0 missed cleavages, length 7-40 and RefSeq. Ben to confirm which settings the paper states. -->
 
 Outline plan (bullet, verbatim):
 - In silico binning of precursor m/z into DIA window schemes w/ homology counts to show that homology (whether mixed species or some other application?) is the "silent killer" of DIA [[HOLE: Brian's DIA-window binning figure]]
@@ -84,7 +85,10 @@ Figures that carry it (repo): Fig. 5 (homology challenge, organizer DIA-NN datas
 
 ## Stability and homogeneity
 
-Supplementary Fig. [[HOLE]] (`paper_figures/supp_stability_homogeneity.ipynb`; organizer test runs, kept as a supp by Ben's decision). [[HOLE: one or two sentences; numbers are blind-verified in FINDINGS.md]]
+Supplementary Fig. [[HOLE]] (`paper_figures/supp_stability_homogeneity.ipynb`; organizer test runs, kept as a supp by Ben's decision).
+
+<!-- [DRAFT PROSE] below. Numbers: FINDINGS.md "Site-42 stability and homogeneity" (blind-verified, 45 of 45 cells); ratios are 2^median log2 of species-unique peptides by study-FASTA digest. Condition meanings come from file names only and are a HOLE for Lindsay. NOT IN OUTLINE BULLETS: the outline has a Methods paragraph on stability but no Results bullet; Ben to keep or move. -->
+[DRAFT PROSE] To check that the material itself was consistent, we compared matched A, B and C aliquots from three production batches [[HOLE: confirm that run names RT_01, RT_06 and RT_11 are early, middle and late batches stored at room temperature; Lindsay]] searched together with EncyclopeDIA. The three batches gave nearly identical species ratios: human A/C 8.13, 7.95 and 7.93, bovine A/C 0.127, 0.124 and 0.122, and trout A/C 1.02, 0.99 and 1.00 (medians of about 4,800 human, 4,700 bovine and 3,200 trout species-unique peptides per batch), so batch-to-batch differences were small compared with the differences between participants described above. The set stored at −20 °C [[HOLE: confirm meaning of the neg20 runs]] differed from the room-temperature batches for bovine and trout (bovine A/C 0.165, trout A/C 1.22), and we cannot tell from these runs alone whether this reflects storage, a separate acquisition batch, or instrument drift [[HOLE: Lindsay]]. Human A/C was also well below the expected 15 in this single, controlled dataset, so the compression seen across participants is present even when one laboratory prepares, acquires and analyses every sample with the same workflow.
 
 ## Limitations and challenges not demonstrated by the standard
 

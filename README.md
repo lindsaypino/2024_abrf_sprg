@@ -20,7 +20,7 @@ the participants' reported results, the figure code and the draft paper.
 | `manuscript/` | Draft paper in Markdown, style guide, journal rules, verified references |
 | `tools/` | MassIVE listing and download helpers, FASTA download with checksum check |
 
-Raw data: MassIVE MSV000097233 / ProteomeXchange PXD061455. Participants are named by site ID
+Raw data: MassIVE MSV000097233 / ProteomeXchange PXD061455. Where every input is: `REPRODUCE.md`. Participants are named by site ID
 only. Authorship and identity records are kept outside this repository.
 
 ## Reproduce
@@ -56,7 +56,5 @@ Run the notebooks from `paper_figures/`. They read `data/reported/` by default; 
 **Writing**
 - `manuscript/` has the outline prose in section files with `[[HOLE: ...]]` markers. Draft
   prose (tagged `[DRAFT PROSE]`) covers reported results, method quality and conclusions.
-  Still needed: the reanalysis (after Brian's run), homology prose, the stability sentence and
+  Still needed: the reanalysis (after Brian's run), homology prose and
   the Abstract's results.
-- Before submission: deposit the organizer raw files (site-42 runs) on MassIVE.
-- Homology supp: port the in-silico overlap from `bin/00_picking_species/`.

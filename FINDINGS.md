@@ -95,6 +95,16 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
 - `origin/participant-ratio-figures` (Lindsay) is fully contained in `main` (0 commits ahead,
   checked 2026-12-03). It holds nothing that is not already used.
 
+### In-silico homology overlap (study FASTA)
+- `paper_figures/supp_homology_overlap.ipynb`: unique tryptic peptides from the three species
+  FASTA files (cleave after K/R, not before P; up to 2 missed cleavages; length 6–50; I and L
+  distinct; settings from `supp_shared_peptide_labels.ipynb`). The original R code
+  (`bin/00_picking_species/sequence_overlap.R`) used RefSeq, 0 missed cleavages, length 7–40.
+- Counts (recomputed with separate code, 2026-12-03; all equal): human 2,528,038; bovine
+  2,527,417; trout 2,754,261. Shared human & bovine 888,100; human & trout 147,303; bovine &
+  trout 143,835; all three 134,334. Exclusive: human+bovine 753,766, human+trout 12,969,
+  bovine+trout 9,501.
+
 ### Data provenance
 - `data/reported/MANIFEST.tsv` sha256 and size are for the bytes stored in git. Text files
   added from Windows are stored with LF line endings, so sums taken on a CRLF working copy do
@@ -112,14 +122,24 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
 - The deposit is public: anonymous FTPS lists all of it. (The page label "Partial Public"
   does not mean hidden files.) Top level: `ccms_peak`, `methods`, `raw`, `ccms_parameters`,
   `search`. There is no `result` or `other` folder.
-- The deposit has **no participant result files**: no file name contains "pepQuant" or
+- The original deposit has **no participant result files**: no file name contains "pepQuant" or
   "sampleRatios", and there is no DIA-NN `report.tsv` or `report.pr_matrix.tsv`.
+- MassIVE update (anonymous FTPS listing, 2026-12-03, later the same day): the folder
+  `updates/2026-12-03_sprg_6e5e58e1/` adds 142 files (about 207 GB). No earlier file was removed.
+  It holds the 15 site-42 raw files (twice: `raw/` and `search/42/`), the stability library,
+  FASTA and quant report (SHA-256 equal to `data/site42/`), `abrf_ratio.sky.zip`, the 33 site-08
+  runs, the site 07–11 and 14 result files (SHA-256 equal to `data/reported/`) and a failed
+  DIA-NN run. All 93 account-folder files that were missing from MassIVE now match an update
+  file by byte size. File-by-file map: `REPRODUCE.md`.
+- The same update made public the unredacted questionnaires of sites 07 (two), 09, 10, 11 and 14
+  and the site 07 methods docx. They contain names and emails next to site IDs. Removal was
+  requested from MassIVE (Ben, 2026-12-03). The originals are in the private repo.
 - File accounting (2026-12-03): the dataset page says "Number of Files: 1,065", "Total Size:
   291.54 GB". The FTPS listing has 953 files outside `ccms_peak`. The files page filtered to
   collection `ccms_peak` says "Hits 1 ~ 30 out of 112" (MassIVE-made mzML). 953 + 112 = 1,065,
   so every file in the deposit is accounted for. Collections listed: ccms_parameters,
   ccms_peak, methods, raw, search.
-- `raw/` has no site 42 files (no 42 A/B/C runs, no stability or homogeneity runs). Raw prefixes present: 01, 02, 03, 04, 05, 006, 007,
+- The original `raw/` has no site 42 files (no 42 A/B/C runs, no stability or homogeneity runs); the 2026-12-03 update adds them. Raw prefixes present: 01, 02, 03, 04, 05, 006, 007,
   09, 010, 011, 12, 14, 041.
 - The sprg account FTP folder `/2022 Multi-Species Standard Study/` (listed 2026-12-03 by Ben
   with `tools/ftp_manifest.py`; listing in `ignoreSprgData/manifest/sprg_account_study.tsv`)
@@ -195,7 +215,8 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   sequence-unique version of FIG03B (proposed by the agent, withdrawn; not in the outline).
 - **Data location:** public MassIVE holds the raw files and the search FASTA. Everything else the
   paper needs is committed here with source and SHA-256; files over about 50 MB go to a public
-  deposit. Identities never go here. The organizer raw files must be deposited on MassIVE.
+  deposit. Identities never go here. The organizer raw files were deposited on MassIVE
+  (update of 2026-12-03). No more files go to MassIVE (Ben, 2026-12-03).
   Rejected: keep paper inputs only on personal drives.
 - **History:** the first push was squashed into six commits from `main`, authored as
   benjamin.neely@nist.gov; old local branches with names in their history were deleted, never

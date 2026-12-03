@@ -41,7 +41,7 @@ for co-author rounds.
 - [ ] Ask Lindsay: what `neg20` and the "initial" exploris480 runs are; is there a −80 °C set?
 - [ ] Ask Lindsay: were PRTC or 7x5 peptides added to the mixes? (Planned in the 2021 notes; not
       in the participant instructions or the FASTA.)
-- [ ] Homology supp: port the in-silico overlap from `bin/00_picking_species/`.
+- [x] Homology supp: `paper_figures/supp_homology_overlap.ipynb` (study FASTA; counts blind-verified).
 - [x] Table 1 copied to `tables/`.
 - [ ] Resolve the Table 1 gaps listed in `tables/README.md`.
 - [x] Rebuild justRatios in the repo (`data/`, `scripts/build_just_ratios.py`); blind-verified.
@@ -52,7 +52,7 @@ for co-author rounds.
 - [x] Re-run `supp_shared_peptide_labels` with the default paths (no symlink folder).
 - [ ] fig3 and `supp_reported_sample_ratios` need a newer matplotlib than 3.9.4 (see
       `paper_figures/requirements.txt`). Get Lindsay's version and pin it.
-- [ ] Validate the SDRF (on Drive) and add it to `tables/`.
+- [ ] Validate the SDRF and add it to `tables/`. Blocked: the outline link (Drive id 1OjVVf8c...) returns "not found" for Ben's account, and Drive search finds no SDRF. Ask Lindsay.
 - [ ] Refresh the printed outputs stored in `supp_participant_demographics.ipynb` (they show the
       6-questionnaire run; the figure file is current). Needs Jupyter.
 
@@ -86,9 +86,13 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
 - Outline Results says "Reanalysis does not make results exponentially better". The Fig 6
   reanalysis result must be reported against that sentence; do not reframe it.
 
-- [ ] Deposit the organizer raw files (site-42 A/B/C and stability runs) on MassIVE before submission.
+- [x] Deposit the organizer raw files (site-42 A/B/C and stability runs) on MassIVE (update of 2026-12-03; map in `REPRODUCE.md`).
+- [ ] MassIVE: remove the 7 unredacted identity files listed in `REPRODUCE.md` (email to MassIVE drafted; Ben).
 
 ## Open questions
+- Site 08: 33 runs (June 2026) are on public MassIVE (`REPRODUCE.md`). Site 08 has no results,
+  no methods and no Table 1 row. Its role (participant, organizer data, reanalysis input or
+  not used) is open. Ask Brian.
 - Why are six reported human A/C ratios far below the participants' own peptide medians (most
   for 06 and 03)? HOLE in `manuscript/03_results.md`.
 - Methods still owed: site 14 ("Coming" in the supplement), site 41 (no Data Analysis section),
