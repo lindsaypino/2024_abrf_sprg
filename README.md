@@ -56,6 +56,8 @@ Run the notebooks from `paper_figures/`. They read `data/reported/` by default; 
 - Decide the role of sites 05 and 08 (in the paper or not); each one changes the methods owed below.
 
 **Methods needed to publish (by site; details in `FINDINGS.md` → Ben's drive folder)**
+Full per-site status (raw data, questionnaire, results, figures, Table 1, methods):
+`data/site_status.tsv`, made by `tools/site_status.py`. Internal working table, not for the paper.
 Every site that appears in the paper needs a methods text, organizers included.
 
 | Site | Methods text | Missing |
