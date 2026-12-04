@@ -31,7 +31,7 @@ Facts come from listings and checksums made on 2026-12-03 (commands at the end).
 | Methods (instructions) | Participant instructions docx | MV `methods/` | Holds the FTP login; do not copy it |
 | Methods (participant search settings) | Parameter files (sites 01, 02, 04, 11) | MV `search/`; site 11 also MV-U `search/` | — |
 | Authorship, identities | Site key, author list, original questionnaires and methods docx | PRIV `sources/`; methods for 01–06 and 12 from DRV in PRIV `sources/drive_2021_sPRG_Material/` | PRIV `TRUTH.md`; SHA-256 in PRIV `notes/drive_2021_sPRG_Material_copies.tsv` |
-| Not yet placed (Ben decides) | `02-diann-report.auto.pipeline`, `02-LC_separation_methods.csv`, `03_proteinquant_*.tsv` | DRV only | SHA-256 in the DRV inventory |
+| Participant files not in GH or MV (Ben decides if they go to GH) | `02-diann-report.auto.pipeline`, `02-LC_separation_methods.csv`, `02-speciesRatios.xlsx`, `03_proteinquant_*.tsv` | PRIV `sources/drive_2021_sPRG_Material/02/` and `03/` (copied from DRV) | SHA-256 in PRIV `notes/drive_2021_sPRG_Material_copies.tsv` |
 
 ## Contents of MV-U (added 2026-12-03, 142 files, about 207 GB)
 

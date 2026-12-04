@@ -223,7 +223,8 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   `02-fragger.params`, `04-fragger.params` and `04-diann-report.auto.pipeline` are byte-identical
   to the MassIVE `search/` copies (downloaded and compared 2026-12-04). Not on MassIVE and not in
   the repo: `02-diann-report.auto.pipeline`, `02-LC_separation_methods.csv`,
-  `03_proteinquant_{AoverB,AoverC,BoverC}.tsv`.
+  `03_proteinquant_{AoverB,AoverC,BoverC}.tsv`. These and `02-speciesRatios.xlsx` are copied
+  byte-identical to the private repo (`sources/drive_2021_sPRG_Material/`).
 - Other files not held before: the 2021 study proposal, a 2022-10-27 draft of the participant
   instructions, a 2023-11 participant summary (xlsx, in the private repo), talks (2019, 2021,
   2022), `HumanCowTrout_RefSeq.fasta` (2022 DIA test; not the study FASTA), and 2021-11 and

@@ -71,6 +71,15 @@ Every site that appears in the paper needs a methods text, organizers included.
 | 08 | None; no results, no questionnaire, not in Table 1 | All, if 08 is in the paper |
 | SDRF | Not found | The participant SDRF (Lindsay) |
 
+**Unresolved conflicts (two sources disagree; do not pick one without the owner)**
+- Site 03 ratios: the ratio table in the site 03 methods document differs from
+  `data/reported/03/03-sampleRatios_completed.tsv` (values in `FINDINGS.md`). Which did site 03
+  report? (Ben or Lindsay)
+- Site 14 software: the poster says EncyclopeDIA; Table 1 says Scaffold DIA v3.3.1.
+- Site 10 A/B order: the poster has 10A = Fusion; the `fig3` curated map has 10A = QEx.
+- Participant methods supplement: the copy from Ben's drive (2025-02-27) has no Appendix 14;
+  the Google Doc version read earlier has "Appendix 14 / Coming". Which version is current?
+
 **Writing**
 - `manuscript/` has the outline prose in section files with `[[HOLE: ...]]` markers. Draft
   prose (tagged `[DRAFT PROSE]`) covers reported results, method quality and conclusions.

@@ -102,20 +102,20 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
   for 06 and 03)? HOLE in `manuscript/03_results.md`.
 - Methods still owed (table in `README.md`): 14 and 41 (none), 12 (note on Ben's drive, not yet
   in the supplement), 42 organizer acquisition and processing, 05 data analysis and all of 08 if
-  those sites stay in. The drive copy of the supplement has no Appendix 14; the Google Doc
-  version (read earlier) has "Appendix 14 / Coming". Which version is current?
+  those sites stay in.
+- Data and document conflicts (site 03 ratios, site 14 software, site 10 A/B order, supplement
+  version): listed in `README.md` → Unresolved conflicts.
 - Site 05: lab unconfirmed; supplement has no Data Analysis section.
 - Site 03: supplement appendix is full, but Table 1 says "docx = template".
 - Site 05: Table 1 lists it, but the notebooks exclude it as a fake site. Which is correct?
   Ben's drive shows that site 05 sent raw files (on MassIVE) and a methods docx, and no results.
   So 05 is out of the reported view. Does it enter the reanalysis? (Ben)
-- Site 03: the ratio table in the 03 methods docx differs from `03-sampleRatios_completed.tsv`
-  (values in FINDINGS). Which one did site 03 report? (Ben or Lindsay)
 - Site 12: `12_Method.txt` (Ben's drive) names the search software. Table 1 says "not reported".
   Update Table 1 from it? (Ben)
-- Ben's drive has three participant files not in the repo or on MassIVE:
-  `02-diann-report.auto.pipeline`, `02-LC_separation_methods.csv`, `03_proteinquant_*.tsv`.
-  Add them to `data/reported/`? Ben reads each one first (paths, names, serials).
+- Four participant files are only in the private repo (copied from Ben's drive; not in this
+  repo or on MassIVE): `02-diann-report.auto.pipeline`, `02-LC_separation_methods.csv`,
+  `02-speciesRatios.xlsx`, `03_proteinquant_*.tsv`. Add any to `data/reported/`? Ben reads each
+  one first (paths, names, serials).
 - Participant identities and affiliations are not in committed files (blinding rule in `AGENTS.md`).
   Table 1 has no Institution or Country column.
 - Does Brian add the "intentionally bad" DIA window data and the single-GPF-fraction data?
@@ -123,8 +123,6 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
 - A co-author says Fig 1 must use the version with tubes A and C switched. The poster tube picture
   and `design/mixture_design.tsv` differ in A/C order (see `poster/README.md`). Confirm the
   design table is correct and only the picture needs the swap.
-- Site 14 software: poster says EncyclopeDIA, Table 1 says Scaffold DIA v3.3.1.
-- Site 10 A/B order: poster 10A = Fusion; `fig3` curated map 10A = QEx.
 - Stability image in the pptx has two panels titled "Batch 06". Which is which?
 - What is the exact MassIVE snapshot date to pin?
 - Why are site 10's reported ratios lower than the medians of its own peptide ratios? HOLE in
