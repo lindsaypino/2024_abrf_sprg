@@ -13,7 +13,7 @@ repo file covers it; needs a source or an author).
 | Abstract | 2003 standard had "two synthetic peptides" | conflict | `manuscript/refs.md`: candidate PMID 13678151 abstract says "two synthetic phosphopeptides" added to a two-protein digest. Author check. |
 | Abstract | 2018 standard had "147 synthetic phosphopeptides" | unchecked | No PubMed hit (`manuscript/refs.md`). |
 | Abstract | "≥ 10 000 proteins per species" | unchecked | Count from the species FASTA files is possible (`ignoreSprgData/fasta/`, pinned in `design/fasta_sha256.txt`). |
-| Abstract | Materials are "freeze-dried human, cow, and fish standards from NIST" | unchecked | NIST certificates needed. |
+| Abstract | Materials are "freeze-dried human, cow, and fish standards from NIST" | edited | Fish now "homogenized frozen fish tissue", as SRM 1947a is described (Ben, 2026-12-04; no SRM 1947 certificate found). Human and cow form unchecked. |
 | Methods | Human liver NIST RM 8461, bovine liver SRM 1577c, Lake Michigan trout fillet SRM 1947 | match | Participant instructions name the same three NIST materials and call the trout "lake trout muscle". |
 | Methods | Mix A 50/45/5, B 50/20/30, C 50/3/47 (trout/human/cow) | match | `design/mixture_design.tsv` |
 | Methods | Concatenated FASTA has "80,354 entries" | conflict, explained | The files have 80,335 (23,844 + 20,607 + 35,813 + 71). 80,354 is the sum of the per-species counts in the participant instructions, which do not match the files. Use 80,335 (`FINDINGS.md`). |

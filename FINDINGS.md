@@ -290,6 +290,11 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   in the reported view. Its runs may be included in the reanalysis, and they already feed
   Figs 2 and 5 and the stability supp (Ben, 2026-12-03). It stays excluded in `data/curation.tsv`.
   Rejected: count the organizer dataset as a participant submission.
+- **NIST materials are not used for certified values.** The study relies on their homogeneity
+  and availability (Ben, 2026-12-04). The fish material is described as SRM 1947a is
+  ("homogenized frozen fish tissue"), because SRM 1947a replaced SRM 1947 and no SRM 1947
+  certificate can be found. Rejected: keep the outline word "freeze-dried" for the fish. The
+  study FASTA is expected to fit SRM 1947a; this is not confirmed (open in `PLAN.md`).
 - **Drive-only participant files** (02 pipeline, LC methods and speciesRatios; 03 protein
   quant) go to the private repo, not to `data/reported/`, until Ben reads each one. Rejected:
   add them to the public repo now. Reason: settings files can hold names, paths or serials that
