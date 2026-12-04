@@ -7,13 +7,15 @@
   quality, Conclusions and the stability paragraph. 68 HOLE markers remain
   (`grep -o '\[\[HOLE' manuscript/0*.md`). `REPRODUCE.md` maps every paper input to its location.
 - **Data:** all inputs are located except `42/DIANN_out/` and the SDRF. Ben's drive folder
-  `2021 sPRG Material` has neither (FINDINGS → Ben's drive folder). The 01–06 and 12 methods
-  documents came from that drive (private repo). The site-42 runs are on public MassIVE. Seven unredacted identity files are public
+  `2021 sPRG Material` has neither (FINDINGS → Ben's drive folder). Every file from that drive
+  that the project uses is now in this repo, the private repo or on MassIVE; the drive is not
+  needed. Per-site status: `data/site_status.tsv`. The site-42 runs are on public MassIVE. Seven unredacted identity files are public
   on MassIVE; removal is requested (Ben). No more files go to MassIVE.
 - **Identity and authorship:** in the private repo `neely/sprg-2022-private`
   (`ignoreSprgData/confidential/TRUTH.md`). Ben decides authorship and the open conflicts there.
 - **Next action:** Ben sends the MassIVE removal email and cleans the account folder. Ask
-  Lindsay for `DIANN_out` and the SDRF (not on Ben's drive).
+  Lindsay for `DIANN_out`, the SDRF and the site-42 methods. Chase the methods of sites 14 and
+  41; put the site-12 note into the supplement. Settle the README "Unresolved conflicts".
   Then: Ben reviews the `[DRAFT PROSE]`; Lindsay adds the organizer DIA-NN output; Brian runs
   the Fig 6 reanalysis into `data/reanalysis/`.
 - **Push:** Ben has push access. Push to `main` after the blinding grep. Old local branches

@@ -290,4 +290,11 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   in the reported view. Its runs may be included in the reanalysis, and they already feed
   Figs 2 and 5 and the stability supp (Ben, 2026-12-03). It stays excluded in `data/curation.tsv`.
   Rejected: count the organizer dataset as a participant submission.
+- **Drive-only participant files** (02 pipeline, LC methods and speciesRatios; 03 protein
+  quant) go to the private repo, not to `data/reported/`, until Ben reads each one. Rejected:
+  add them to the public repo now. Reason: settings files can hold names, paths or serials that
+  `blinding_terms.txt` does not list; no figure reads them.
+- **Per-site status table** is public (`data/site_status.tsv`, site IDs only); the authorship
+  column is only in the private copy. Rejected: keep the whole table private. Reason: it is a
+  working table for the three organizers, and site-to-author links break blinding.
 - **Protocol docs at the repo root** (not in `_dev_neely/`), so Lindsay and Brian see them.

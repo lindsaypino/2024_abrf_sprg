@@ -2,6 +2,41 @@
 
 Newest entry first.
 
+## 2026-12-04: Ben's drive folder, per-site status, conflicts list
+- Ben found the folder `2021 sPRG Material` on his drive. Scope was that folder only.
+- Wrote `tools/drive_inventory.py` and compared every file with the repo, the private repo and
+  a fresh MassIVE listing. The drive has no `DIANN_out` and no SDRF.
+- The drive gave the methods documents of sites 01–06, a site-12 methods note, a site-05 note
+  (no results sent), the participant-methods supplement and four drive-only participant files
+  (sites 02 and 03). All went to the private repo. The four MassIVE parameter files are
+  byte-identical to the drive copies.
+- Wrote `tools/site_status.py` and `data/site_status.tsv` (per-site working table). The private
+  copy adds the proposed authorship column.
+- Moved the data conflicts to a README section. Pushed both repos.
+- Results: see `FINDINGS.md` (Ben's drive folder; Decisions).
+
+### Debrief
+1. Least confident:
+   - The site-03 ratio conflict. The methods document and the reported file may be two
+     analyses by the participant. Site 03 or Lindsay can say which they submitted.
+   - The supplement version. The drive copy and the Google Doc may differ in more than
+     Appendix 14. A text diff of the two would show it.
+   - `tools/site_status.py` finds filled methods documents by file name and size. A renamed
+     or partly filled template would be miscounted. Reading each document would prove it.
+   - Raw-run counts use name prefixes. A file with an unusual name would be missed.
+2. Unstated assumptions:
+   - The "Ben's drive" copy of the supplement is older than the Google Doc.
+   - The 2025 site-12 note is the participant's own text, not an organizer summary.
+   - A size match on MassIVE means the same raw file (raw files were not hashed).
+3. Biggest thing missed: methods, not data. Sites 14, 41 and the organizer runs (42) have no
+   methods text, and site 12's questionnaire is blank (no author data). These block
+   publication more than `DIANN_out` does.
+4. Done differently: read the unified supplement first. It answered most methods questions
+   before the file-by-file comparison.
+5. Suggestions: run `tools/site_status.py` at the start of each session as a tripwire. Diff the
+   drive supplement against the Google Doc. Ask Lindsay for `DIANN_out`, the SDRF and the
+   site-42 methods in one message.
+
 ## 2026-12-03 (late evening): data locations, MassIVE update, poster PDF
 - Recorded site 42's role: organizer data, not reported ratios.
 - Ported the homology overlap supp and drafted the stability paragraph. The SDRF link is not
