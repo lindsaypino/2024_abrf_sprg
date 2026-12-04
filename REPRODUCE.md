@@ -23,7 +23,7 @@ Facts come from listings and checksums made on 2026-12-03 (commands at the end).
 | `supp_homology_overlap` | Human, cow and lake trout UniProt FASTA (2022_04) | MV `search/` | SHA-256 in `design/fasta_sha256.txt` (`tools/fetch_fasta.py --all`) |
 | `supp_stability_homogeneity`, stability text | EncyclopeDIA quant report of the site-42 runs | GH `data/site42/sPRG_stability_homogeneity_QuantReport.elib.peptides.txt`; same file at MV-U `search/` | SHA-256 `0dd0c5d2…` matches in both places |
 | `supp_participant_demographics`, Table 1 | Participant methods table; redacted questionnaires | GH `tables/Table1_participant_methods.tsv`; GH `data/reported/<site>/*generalQuestion*` | MANIFEST (questionnaires) |
-| Fig 2, Fig 5, `fig5_homology_saav_helper`, `supp_ortholog_abundance` | Organizer DIA-NN output `42/DIANN_out/report.pr_matrix.tsv` | **NOT FOUND** in MV, MV-U or the account folder | Lindsay |
+| Fig 2, Fig 5, `fig5_homology_saav_helper`, `supp_ortholog_abundance` | Organizer DIA-NN output `42/DIANN_out/report.pr_matrix.tsv` | GH `data/site42/DIANN_out/` (files under 5 MB; SHA-256 in `data/site42/README.md`). Not in MV or MV-U. `report.tsv` (for `fig5_homology_saav_helper`) is not in GH | Lindsay |
 | Fig 6 (reanalysis) | Raw files of all submissions and site 42 | MV `raw/` (participants); MV-U `raw/` (site 42) | Byte size vs account listing |
 | Fig 6 (reanalysis) | Reanalysis output | GH `data/reanalysis/` (slot; empty) | Brian |
 | Methods (SDRF) | `sPRG2022_participants_sdrf.tsv` | **NOT FOUND** (outline link not reachable) | Lindsay |
@@ -57,7 +57,8 @@ python3 scripts/build_just_ratios.py                                   # data/ju
 pip install -r paper_figures/requirements.txt
 ```
 Run the notebooks from `paper_figures/`. They read `data/reported/` by default (`SPRG_DATA_DIR`
-changes it). Notebooks that read `DIANN_out` stop until that folder exists.
+changes it). Notebooks that read `DIANN_out` still use the hard-coded `DATA42` path; the files
+are in `data/site42/DIANN_out/`, but the notebooks do not point there yet.
 
 ## How the checks were made (2026-12-03)
 - MV and MV-U listing: `tools/ftp_manifest.py`, anonymous. 1,095 rows (1,094 files and the `ccms_peak` symlink).

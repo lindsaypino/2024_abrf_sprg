@@ -1,0 +1,194 @@
+DIA-NN 1.8.1 (Data-Independent Acquisition by Neural Networks)
+Compiled on Apr 14 2022 15:31:19
+Current date and time: Wed Jul  8 08:34:36 2026
+CPU: GenuineIntel Intel(R) Core(TM) i7-6700K CPU @ 4.00GHz
+SIMD instructions: AVX AVX2 FMA SSE4.1 SSE4.2 
+Logical CPU cores: 8
+C:\DIA-NN\1.8.1\DiaNN.exe --f D:\2022 Multi-Species Standard Study\42\EncyclopeDIA\42_exploris480_DIA_A.mzML --f D:\2022 Multi-Species Standard Study\42\EncyclopeDIA\42_exploris480_DIA_B.mzML --f D:\2022 Multi-Species Standard Study\42\EncyclopeDIA\42_exploris480_DIA_C.mzML --lib D:\2022 Multi-Species Standard Study\42\DIANN_out\report-lib.predicted.speclib --threads 6 --verbose 1 --out D:\2022 Multi-Species Standard Study\42\DIANN_out\report.tsv --qvalue 0.01 --matrices --gen-spec-lib --out-lib D:\2022 Multi-Species Standard Study\42\DIANN_out\report-empirical-lib.tsv --fasta D:\2022 Multi-Species Standard Study\fasta\LakeTrout-Human-Cow-Contaminants-sPRG2022.fasta --min-fr-mz 200 --max-fr-mz 1800 --cut K*,R* --missed-cleavages 1 --min-pep-len 7 --max-pep-len 30 --min-pr-mz 400 --max-pr-mz 1000 --min-pr-charge 2 --max-pr-charge 4 --unimod4 --var-mods 1 --var-mod UniMod:35,15.994915,M --reanalyse --relaxed-prot-inf --smart-profiling --peak-center --no-ifs-removal 
+
+Thread number set to 6
+Output will be filtered at 0.01 FDR
+Precursor/protein x samples expression level matrices will be saved along with the main report
+A spectral library will be generated
+Min fragment m/z set to 200
+Max fragment m/z set to 1800
+In silico digest will involve cuts at K*,R*
+Maximum number of missed cleavages set to 1
+Min peptide length set to 7
+Max peptide length set to 30
+Min precursor m/z set to 400
+Max precursor m/z set to 1000
+Min precursor charge set to 2
+Max precursor charge set to 4
+Cysteine carbamidomethylation enabled as a fixed modification
+Maximum number of variable modifications set to 1
+Modification UniMod:35 with mass delta 15.9949 at M will be considered as variable
+A spectral library will be created from the DIA runs and used to reanalyse them; .quant files will only be saved to disk during the first step
+Highly heuristic protein grouping will be used, to reduce the number of protein groups obtained; this mode is recommended for benchmarking protein ID numbers; use with caution for anything else
+When generating a spectral library, in silico predicted spectra will be retained if deemed more reliable than experimental ones
+Fixed-width center of each elution peak will be used for quantification
+Interference removal from fragment elution curves disabled
+DIA-NN will optimise the mass accuracy automatically using the first run in the experiment. This is useful primarily for quick initial analyses, when it is not yet known which mass accuracy setting works best for a particular acquisition scheme.
+
+3 files will be processed
+[0:00] Loading spectral library D:\2022 Multi-Species Standard Study\42\DIANN_out\report-lib.predicted.speclib
+[0:21] Library annotated with sequence database(s): D:\2022 Multi-Species Standard Study\fasta\LakeTrout-Human-Cow-Contaminants-sPRG2022.fasta
+[0:24] Spectral library loaded: 80201 protein isoforms, 160000 protein groups and 8443247 precursors in 4565353 elution groups.
+[0:24] Loading protein annotations from FASTA D:\2022 Multi-Species Standard Study\fasta\LakeTrout-Human-Cow-Contaminants-sPRG2022.fasta
+[0:27] Annotating library proteins with information from the FASTA database
+[0:27] Gene names missing for some isoforms
+[0:27] Library contains 80201 proteins, and 48922 genes
+[0:27] Initialising library
+
+[0:35] First pass: generating a spectral library from DIA data
+[0:35] File #1/3
+[0:35] Loading run D:\2022 Multi-Species Standard Study\42\EncyclopeDIA\42_exploris480_DIA_A.mzML
+[1:07] 8443246 library precursors are potentially detectable
+[1:08] Processing...
+WARNING: DIA-NN might run out of memory; if this happens, consider adjusting the 'Speed and RAM usage' option
+[6:28] RT window set to 2.25588
+[6:28] Peak width: 3.308
+[6:28] Scan window radius set to 7
+[6:29] Recommended MS1 mass accuracy setting: 16.0792 ppm
+[13:04] Optimised mass accuracy: 9.14626 ppm
+[22:55] Removing low confidence identifications
+[22:56] Removing interfering precursors
+[23:58] Training neural networks: 43924 targets, 29869 decoys
+[24:07] Number of IDs at 0.01 FDR: 19218
+[24:07] Calculating protein q-values
+[24:09] Number of genes identified at 1% FDR: 2451 (precursor-level), 2070 (protein-level) (inference performed using proteotypic peptides only)
+[24:09] Quantification
+[24:11] Quantification information saved to D:\2022 Multi-Species Standard Study\42\EncyclopeDIA\42_exploris480_DIA_A.mzML.quant.
+
+[24:32] File #2/3
+[24:32] Loading run D:\2022 Multi-Species Standard Study\42\EncyclopeDIA\42_exploris480_DIA_B.mzML
+[24:53] 8443246 library precursors are potentially detectable
+[24:54] Processing...
+[30:11] RT window set to 2.26115
+[30:12] Recommended MS1 mass accuracy setting: 16.0418 ppm
+[39:14] Removing low confidence identifications
+[39:15] Removing interfering precursors
+[39:24] Training neural networks: 39837 targets, 27138 decoys
+[39:36] Number of IDs at 0.01 FDR: 17854
+[39:36] Calculating protein q-values
+[39:38] Number of genes identified at 1% FDR: 2263 (precursor-level), 1920 (protein-level) (inference performed using proteotypic peptides only)
+[39:39] Quantification
+[39:42] Quantification information saved to D:\2022 Multi-Species Standard Study\42\EncyclopeDIA\42_exploris480_DIA_B.mzML.quant.
+
+[40:09] File #3/3
+[40:09] Loading run D:\2022 Multi-Species Standard Study\42\EncyclopeDIA\42_exploris480_DIA_C.mzML
+[40:34] 8443246 library precursors are potentially detectable
+[40:35] Processing...
+[46:25] RT window set to 2.09872
+[46:26] Recommended MS1 mass accuracy setting: 15.4691 ppm
+[55:15] Removing low confidence identifications
+[55:16] Removing interfering precursors
+[56:07] Training neural networks: 38788 targets, 26161 decoys
+[56:22] Number of IDs at 0.01 FDR: 17112
+[56:22] Calculating protein q-values
+[56:24] Number of genes identified at 1% FDR: 2405 (precursor-level), 2028 (protein-level) (inference performed using proteotypic peptides only)
+[56:24] Quantification
+[56:28] Quantification information saved to D:\2022 Multi-Species Standard Study\42\EncyclopeDIA\42_exploris480_DIA_C.mzML.quant.
+
+[56:49] Cross-run analysis
+[56:49] Reading quantification information: 3 files
+[56:51] Quantifying peptides
+[56:57] Assembling protein groups
+[57:06] Quantifying proteins
+[57:07] Calculating q-values for protein and gene groups
+[57:08] Calculating global q-values for protein and gene groups
+[57:08] Writing report
+[57:12] Report saved to D:\2022 Multi-Species Standard Study\42\DIANN_out\report-first-pass.tsv.
+[57:12] Saving precursor levels matrix
+[57:12] Precursor levels matrix (1% precursor and protein group FDR) saved to D:\2022 Multi-Species Standard Study\42\DIANN_out\report-first-pass.pr_matrix.tsv.
+[57:12] Saving protein group levels matrix
+[57:13] Protein group levels matrix (1% precursor FDR and protein group FDR) saved to D:\2022 Multi-Species Standard Study\42\DIANN_out\report-first-pass.pg_matrix.tsv.
+[57:13] Saving gene group levels matrix
+[57:13] Gene groups levels matrix (1% precursor FDR and protein group FDR) saved to D:\2022 Multi-Species Standard Study\42\DIANN_out\report-first-pass.gg_matrix.tsv.
+[57:13] Saving unique genes levels matrix
+[57:13] Unique genes levels matrix (1% precursor FDR and protein group FDR) saved to D:\2022 Multi-Species Standard Study\42\DIANN_out\report-first-pass.unique_genes_matrix.tsv.
+[57:13] Stats report saved to D:\2022 Multi-Species Standard Study\42\DIANN_out\report-first-pass.stats.tsv
+[57:13] Generating spectral library:
+[57:13] 26082 precursors passing the FDR threshold are to be extracted
+[57:13] Loading run D:\2022 Multi-Species Standard Study\42\EncyclopeDIA\42_exploris480_DIA_A.mzML
+[57:32] 8443246 library precursors are potentially detectable
+[57:34] 3928 spectra added to the library
+[57:34] Loading run D:\2022 Multi-Species Standard Study\42\EncyclopeDIA\42_exploris480_DIA_B.mzML
+[57:51] 8443246 library precursors are potentially detectable
+[57:53] 2068 spectra added to the library
+[57:53] Loading run D:\2022 Multi-Species Standard Study\42\EncyclopeDIA\42_exploris480_DIA_C.mzML
+[58:11] 8443246 library precursors are potentially detectable
+[58:13] 5817 spectra added to the library
+[58:13] Saving spectral library to D:\2022 Multi-Species Standard Study\42\DIANN_out\report-empirical-lib.tsv
+[58:16] 26082 precursors saved
+[58:16] Loading the generated library and saving it in the .speclib format
+[58:16] Loading spectral library D:\2022 Multi-Species Standard Study\42\DIANN_out\report-empirical-lib.tsv
+[58:17] Spectral library loaded: 10871 protein isoforms, 7951 protein groups and 26082 precursors in 22855 elution groups.
+[58:17] Loading protein annotations from FASTA D:\2022 Multi-Species Standard Study\fasta\LakeTrout-Human-Cow-Contaminants-sPRG2022.fasta
+[58:20] Gene names missing for some isoforms
+[58:20] Library contains 10871 proteins, and 6222 genes
+[58:20] Saving the library to D:\2022 Multi-Species Standard Study\42\DIANN_out\report-empirical-lib.tsv.speclib
+
+[58:45] Second pass: using the newly created spectral library to reanalyse the data
+[58:45] File #1/3
+[58:45] Loading run D:\2022 Multi-Species Standard Study\42\EncyclopeDIA\42_exploris480_DIA_A.mzML
+[58:59] 26082 library precursors are potentially detectable
+[58:59] Processing...
+[58:59] RT window set to 0.767161
+[58:59] Recommended MS1 mass accuracy setting: 15.5538 ppm
+[59:00] Removing low confidence identifications
+[59:00] Removing interfering precursors
+[59:01] Training neural networks: 23880 targets, 9866 decoys
+[59:03] Number of IDs at 0.01 FDR: 21882
+[59:03] Calculating protein q-values
+[59:03] Number of genes identified at 1% FDR: 2642 (precursor-level), 1947 (protein-level) (inference performed using proteotypic peptides only)
+[59:03] Quantification
+
+[59:04] File #2/3
+[59:04] Loading run D:\2022 Multi-Species Standard Study\42\EncyclopeDIA\42_exploris480_DIA_B.mzML
+[59:17] 26082 library precursors are potentially detectable
+[59:17] Processing...
+[59:18] RT window set to 0.768071
+[59:18] Recommended MS1 mass accuracy setting: 18.395 ppm
+[59:19] Removing low confidence identifications
+[59:19] Removing interfering precursors
+[59:19] Training neural networks: 24710 targets, 9522 decoys
+[59:22] Number of IDs at 0.01 FDR: 23511
+[59:22] Calculating protein q-values
+[59:22] Number of genes identified at 1% FDR: 2731 (precursor-level), 2041 (protein-level) (inference performed using proteotypic peptides only)
+[59:22] Quantification
+
+[59:22] File #3/3
+[59:22] Loading run D:\2022 Multi-Species Standard Study\42\EncyclopeDIA\42_exploris480_DIA_C.mzML
+[59:36] 26082 library precursors are potentially detectable
+[59:36] Processing...
+[59:37] RT window set to 0.774023
+[59:37] Recommended MS1 mass accuracy setting: 15.8582 ppm
+[59:38] Removing low confidence identifications
+[59:38] Removing interfering precursors
+[59:38] Training neural networks: 22806 targets, 10238 decoys
+[59:40] Number of IDs at 0.01 FDR: 20123
+[59:41] Calculating protein q-values
+[59:41] Number of genes identified at 1% FDR: 2607 (precursor-level), 1892 (protein-level) (inference performed using proteotypic peptides only)
+[59:41] Quantification
+
+[59:41] Cross-run analysis
+[59:41] Reading quantification information: 3 files
+[59:41] Quantifying peptides
+[59:42] Quantifying proteins
+[59:43] Calculating q-values for protein and gene groups
+[59:44] Calculating global q-values for protein and gene groups
+[59:44] Writing report
+[59:47] Report saved to D:\2022 Multi-Species Standard Study\42\DIANN_out\report.tsv.
+[59:47] Saving precursor levels matrix
+[59:47] Precursor levels matrix (1% precursor and protein group FDR) saved to D:\2022 Multi-Species Standard Study\42\DIANN_out\report.pr_matrix.tsv.
+[59:47] Saving protein group levels matrix
+[59:47] Protein group levels matrix (1% precursor FDR and protein group FDR) saved to D:\2022 Multi-Species Standard Study\42\DIANN_out\report.pg_matrix.tsv.
+[59:47] Saving gene group levels matrix
+[59:47] Gene groups levels matrix (1% precursor FDR and protein group FDR) saved to D:\2022 Multi-Species Standard Study\42\DIANN_out\report.gg_matrix.tsv.
+[59:47] Saving unique genes levels matrix
+[59:47] Unique genes levels matrix (1% precursor FDR and protein group FDR) saved to D:\2022 Multi-Species Standard Study\42\DIANN_out\report.unique_genes_matrix.tsv.
+[59:47] Stats report saved to D:\2022 Multi-Species Standard Study\42\DIANN_out\report.stats.tsv
+
+Finished
+
