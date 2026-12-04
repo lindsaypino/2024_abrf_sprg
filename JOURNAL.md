@@ -2,6 +2,11 @@
 
 Newest entry first.
 
+## 2026-12-04 (late): MassIVE identity files removed
+- Ben had MassIVE remove the seven unredacted identity files. A fresh anonymous listing confirms
+  none of the seven paths is public. Updated PLAN, FINDINGS, REPRODUCE, README and the private
+  `TRUTH.md`. Results: see `FINDINGS.md` (Data provenance).
+
 ## 2026-12-04 (later): manuscript review, NIST SRM 1947a, hand-off
 - Reviewed the manuscript against the repo. The status table, the big holes, the unblocked
   writing and the blocking decisions are in the README "Manuscript status" section. The README

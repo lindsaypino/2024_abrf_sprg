@@ -47,7 +47,7 @@ Facts come from listings and checksums made on 2026-12-03 (commands at the end).
 | `raw/20260626_no10_tne_abrf_3{a,b,c}_*.raw` | Site-08 runs (33), June 2026 | Not used by any notebook; not in Table 1; role open (`PLAN.md`) |
 | `other/07–11*pepQuant*`, `other/*sampleRatios*`, `search/14*` | Participant results | Byte-identical to GH `data/reported/` |
 | `raw/08/`, `search/42/` questionnaire, method template, pepQuant, sampleRatios | Blank templates ("this is fake data") | Not used |
-| `other/*generalQuestion*`, `search/14-generalQuestion.txt`, `other/007_sPRG Method Template.docx` | Unredacted questionnaires and one methods docx | **Removal requested** (they break blinding); originals in PRIV |
+| `other/*generalQuestion*`, `search/14-generalQuestion.txt`, `other/007_sPRG Method Template.docx` | Unredacted questionnaires and one methods docx | **Removed** from MassIVE (absent from the 2026-12-04 listing); originals in PRIV |
 | `other/09-*`, `other/10-*`, `other/11-*` methods docx | Participant methods | Methods text source |
 
 ## Commands

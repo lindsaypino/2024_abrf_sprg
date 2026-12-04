@@ -11,11 +11,11 @@
 - **Data:** all inputs are located except `42/DIANN_out/` and the SDRF. Ben's drive folder
   `2021 sPRG Material` has neither (FINDINGS → Ben's drive folder). Every file from that drive
   that the project uses is now in this repo, the private repo or on MassIVE; the drive is not
-  needed. Per-site status: `data/site_status.tsv`. The site-42 runs are on public MassIVE. Seven unredacted identity files are public
-  on MassIVE; removal is requested (Ben). No more files go to MassIVE.
+  needed. Per-site status: `data/site_status.tsv`. The site-42 runs are on public MassIVE. The seven unredacted identity files are removed
+  from MassIVE (checked 2026-12-04). No more files go to MassIVE.
 - **Identity and authorship:** in the private repo `neely/sprg-2022-private`
   (`ignoreSprgData/confidential/TRUTH.md`). Ben decides authorship and the open conflicts there.
-- **Next action:** Ben sends the MassIVE removal email and cleans the account folder. Ask
+- **Next action:** Ben cleans the account folder. Ask
   Lindsay for the mixing records (is the delivered human A/C 15?), `DIANN_out`, the SDRF and
   the site-42 methods. Any agent may start the unblocked writing in the README list. Chase the methods of sites 14 and
   41; put the site-12 note into the supplement. Settle the README "Unresolved conflicts".
@@ -100,7 +100,7 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
   reanalysis result must be reported against that sentence; do not reframe it.
 
 - [x] Deposit the organizer raw files (site-42 A/B/C and stability runs) on MassIVE (update of 2026-12-03; map in `REPRODUCE.md`).
-- [ ] MassIVE: remove the 7 unredacted identity files listed in `REPRODUCE.md` (email to MassIVE drafted; Ben).
+- [x] MassIVE: remove the 7 unredacted identity files listed in `REPRODUCE.md` (done; absent from the 2026-12-04 listing).
 
 ## Open questions
 - Site 08: 33 runs (June 2026) are on public MassIVE (`REPRODUCE.md`). Site 08 has no results,

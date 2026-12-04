@@ -136,8 +136,10 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   DIA-NN run. All 93 account-folder files that were missing from MassIVE now match an update
   file by byte size. File-by-file map: `REPRODUCE.md`.
 - The same update made public the unredacted questionnaires of sites 07 (two), 09, 10, 11 and 14
-  and the site 07 methods docx. They contain names and emails next to site IDs. Removal was
-  requested from MassIVE (Ben, 2026-12-03). The originals are in the private repo.
+  and the site 07 methods docx. They contain names and emails next to site IDs. They are now
+  removed: none of the seven paths is in the anonymous MassIVE listing of 2026-12-04 (`ignoreSprgData/manifest/massive_manifest_20261204b.tsv`, 1,089 rows). The questionnaire files still public
+  (`other/08-generalQuestion.tsv`, `raw/08/08-generalQuestion.tsv`, `search/42/generalQuestion.tsv`)
+  are 679-byte blank templates. The originals are in the private repo.
 - File accounting (2026-12-03): the dataset page says "Number of Files: 1,065", "Total Size:
   291.54 GB". The FTPS listing has 953 files outside `ccms_peak`. The files page filtered to
   collection `ccms_peak` says "Hits 1 ~ 30 out of 112" (MassIVE-made mzML). 953 + 112 = 1,065,
@@ -279,6 +281,7 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
 - **MassIVE identity files:** ask MassIVE to remove the 7 unredacted files of the 2026-12-03
   update; send no replacement (the redacted copies are in `data/reported/`, the originals in the
   private repo). Rejected: upload redacted copies to MassIVE (no more files go to MassIVE).
+  Done: removed by 2026-12-04 (Data provenance).
 - **History:** the first push was squashed into six commits from `main`, authored as
   benjamin.neely@nist.gov; old local branches with names in their history were deleted, never
   pushed. Rejected: push the 40-commit working history.

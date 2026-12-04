@@ -104,7 +104,6 @@ by a README for the paper (`PLAN.md`, final step).
 - Authorship decisions.
 - Results and Discussion combined or separate.
 - Fig 1 tube A/C order; Abstract claim about the 2003 standard.
-- Send the MassIVE request to remove the 7 unredacted identity files (list in `REPRODUCE.md`).
 - Decide the role of sites 05 and 08 (in the paper or not); each one changes the methods owed below.
 
 **Methods needed to publish (by site; details in `FINDINGS.md` → Ben's drive folder)**
