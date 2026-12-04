@@ -72,6 +72,9 @@ for co-author rounds.
 - [ ] Draft sections. Done: Introduction, Methods (outline prose), Results (outline prose + draft prose for Reported results and method quality), Conclusions (draft prose). Open: Reanalysis (Brian), homology prose, stability sentence, Abstract results.
 - [ ] Blind verifier checks every number in the draft
 - [x] Holes list by owner (README "To do"; HOLE markers in `manuscript/`)
+- [x] Big-picture review of the manuscript against the repo (README "Manuscript status").
+- [ ] Final step: clean up the repo and replace `README.md` with a README for the paper
+      (what the paper is, data, how to reproduce each figure). Move the working plan out of it.
 
 ## Outline map (the outline sets what is shown, where and how)
 Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
