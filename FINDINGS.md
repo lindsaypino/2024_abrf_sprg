@@ -205,6 +205,12 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   `sources/drive_2021_sPRG_Material/`, with SHA-256 in `notes/drive_2021_sPRG_Material_copies.tsv`):
   01, 02, 03, 04, 06; two versions for 05 (16,114 and 16,605 bytes); `12/12_Method.txt`. The site
   14 and 41 methods docx on the drive are the blank template (20,393 bytes).
+- `manu/Supplemental File - Participant Methods.docx` (drive copy, 51,315 bytes, 2025-02-27; in
+  the private repo): appendices 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12 and 41. Appendix 12 says
+  "Coming" and Appendix 41 says "coming". Appendix 5 has no Data Analysis section. There is no
+  Appendix 8, 13, 14 or 42.
+- Site 08 holdings (all sources checked): 33 raw files on public MassIVE, blank templates in the
+  account folder and on the drive. No results, no questionnaire, no methods, no Table 1 row.
 - The site 05 methods docx has LC-MS/MS sections for QE and timsTOF Pro2, and no data-analysis
   section. A site-05 note in the folder states that site 05 sent no results. Its raw files are
   on public MassIVE.

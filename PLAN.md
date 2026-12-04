@@ -100,8 +100,10 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
   not used) is open. Ask Brian.
 - Why are six reported human A/C ratios far below the participants' own peptide medians (most
   for 06 and 03)? HOLE in `manuscript/03_results.md`.
-- Methods still owed: site 14 ("Coming" in the supplement), site 41 (no Data Analysis section),
-  site 12 (supplement says "Coming"; punch list says done).
+- Methods still owed (table in `README.md`): 14 and 41 (none), 12 (note on Ben's drive, not yet
+  in the supplement), 42 organizer acquisition and processing, 05 data analysis and all of 08 if
+  those sites stay in. The drive copy of the supplement has no Appendix 14; the Google Doc
+  version (read earlier) has "Appendix 14 / Coming". Which version is current?
 - Site 05: lab unconfirmed; supplement has no Data Analysis section.
 - Site 03: supplement appendix is full, but Table 1 says "docx = template".
 - Site 05: Table 1 lists it, but the notebooks exclude it as a fake site. Which is correct?

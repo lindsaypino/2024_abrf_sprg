@@ -53,7 +53,21 @@ Run the notebooks from `paper_figures/`. They read `data/reported/` by default; 
 - Results and Discussion combined or separate.
 - Fig 1 tube A/C order; Abstract claim about the 2003 standard.
 - Send the MassIVE request to remove the 7 unredacted identity files (list in `REPRODUCE.md`).
-- Find the Drive of sPRG data: look for `DIANN_out`, the SDRF and the 01–06 methods documents.
+- Decide the role of sites 05 and 08 (in the paper or not); each one changes the methods owed below.
+
+**Methods needed to publish (by site; details in `FINDINGS.md` → Ben's drive folder)**
+Every site that appears in the paper needs a methods text, organizers included.
+
+| Site | Methods text | Missing |
+|---|---|---|
+| 01–04, 06, 07, 09–11 | Supplemental methods appendix | Nothing |
+| 05 | Appendix has LC-MS/MS only | Data analysis; needed only if 05 stays in (no results sent) |
+| 12 | Appendix says "Coming"; a separate methods note exists (private repo) | Put the note in the appendix |
+| 14 | None (no appendix; methods docx is the blank template) | All; also the software conflict |
+| 41 | None (appendix says "coming"; methods docx is the blank template) | All |
+| 42 (organizers) | None for the A/B/C and stability acquisitions | LC-MS/MS, DIA-NN and EncyclopeDIA settings (Lindsay) |
+| 08 | None; no results, no questionnaire, not in Table 1 | All, if 08 is in the paper |
+| SDRF | Not found | The participant SDRF (Lindsay) |
 
 **Writing**
 - `manuscript/` has the outline prose in section files with `[[HOLE: ...]]` markers. Draft
