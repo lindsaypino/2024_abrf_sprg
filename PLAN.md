@@ -4,8 +4,10 @@
 - **State:** All work is on `main` (public). All 15 curated submissions are in `data/reported/`;
   justRatios and Figs 3–4 (and two supps) reproduce Lindsay's outputs. Fig 1 and supp drafts are
   done. `manuscript/` has the outline prose plus `[DRAFT PROSE]` for Reported results, method
-  quality, Conclusions and the stability paragraph. 68 HOLE markers remain
+  quality, Conclusions and the stability paragraph. 70 HOLE markers remain
   (`grep -o '\[\[HOLE' manuscript/0*.md`). `REPRODUCE.md` maps every paper input to its location.
+  The README "Manuscript status" section is the working plan for collaborators and their agents:
+  big holes, unblocked writing, blocking decisions.
 - **Data:** all inputs are located except `42/DIANN_out/` and the SDRF. Ben's drive folder
   `2021 sPRG Material` has neither (FINDINGS → Ben's drive folder). Every file from that drive
   that the project uses is now in this repo, the private repo or on MassIVE; the drive is not
@@ -14,7 +16,8 @@
 - **Identity and authorship:** in the private repo `neely/sprg-2022-private`
   (`ignoreSprgData/confidential/TRUTH.md`). Ben decides authorship and the open conflicts there.
 - **Next action:** Ben sends the MassIVE removal email and cleans the account folder. Ask
-  Lindsay for `DIANN_out`, the SDRF and the site-42 methods. Chase the methods of sites 14 and
+  Lindsay for the mixing records (is the delivered human A/C 15?), `DIANN_out`, the SDRF and
+  the site-42 methods. Any agent may start the unblocked writing in the README list. Chase the methods of sites 14 and
   41; put the site-12 note into the supplement. Settle the README "Unresolved conflicts".
   Then: Ben reviews the `[DRAFT PROSE]`; Lindsay adds the organizer DIA-NN output; Brian runs
   the Fig 6 reanalysis into `data/reanalysis/`.

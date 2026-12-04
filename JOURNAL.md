@@ -2,6 +2,34 @@
 
 Newest entry first.
 
+## 2026-12-04 (later): manuscript review, NIST SRM 1947a, hand-off
+- Reviewed the manuscript against the repo. The status table, the big holes, the unblocked
+  writing and the blocking decisions are in the README "Manuscript status" section. The README
+  is the working plan until the paper README replaces it (PLAN final step).
+- Added draft Conclusions prose on NIST SRM 1947a, the successor fish SRM, with page quotes in
+  `manuscript/refs.md`. The Abstract now describes the fish as SRM 1947a is described.
+- Recorded (Ben): RM 8461 and SRM 1577c are still available; certified values are not used;
+  the SRM 1947 trout provenance (not for the paper).
+- Results: see `FINDINGS.md` (Decisions).
+
+### Debrief
+1. Least confident:
+   - Big hole 2 (is the delivered human A/C 15?). It rests on the organizers' stability medians
+     and three participants' peptide medians. Lindsay's mixing records would settle it.
+   - The README part-status table is a judgement from reading the drafts. A collaborator who
+     owns a part may rate it differently.
+   - The SRM 1947a sentences rest on one NIST news page. NIST SP 260-260 was not read.
+2. Unstated assumptions:
+   - Collaborators' agents read `AGENTS.md` and the README first.
+   - "Figure exists" for Figs 2 and 5 means Lindsay's renders are current. They cannot be rebuilt here.
+3. Biggest thing missed: no one has yet compared the delivered mixture with the design. The
+   main Results claim depends on it.
+4. Done differently: the review should have come before the data housekeeping. It shows which
+   gaps matter for the paper.
+5. Suggestions: send Lindsay one message with the mixing records, `DIANN_out`, the SDRF and the
+   site-42 methods. Give the PMID lookups to a cheap subagent first; they are the largest
+   unblocked task.
+
 ## 2026-12-04: Ben's drive folder, per-site status, conflicts list
 - Ben found the folder `2021 sPRG Material` on his drive. Scope was that folder only.
 - Wrote `tools/drive_inventory.py` and compared every file with the repo, the private repo and
