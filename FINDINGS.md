@@ -295,6 +295,10 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   ("homogenized frozen fish tissue"), because SRM 1947a replaced SRM 1947 and no SRM 1947
   certificate can be found. Rejected: keep the outline word "freeze-dried" for the fish. The
   study FASTA is expected to fit SRM 1947a; this is not confirmed (open in `PLAN.md`).
+  RM 8461 and SRM 1577c are still available from NIST (Ben, 2026-12-04).
+- **Provenance of the trout material (not for the paper).** The SRM 1947 lake trout used in
+  the study was surplus stock in a freezer in Charleston that was going to be discarded. Ben
+  took it for the study (Ben, 2026-12-04).
 - **Drive-only participant files** (02 pipeline, LC methods and speciesRatios; 03 protein
   quant) go to the private repo, not to `data/reported/`, until Ben reads each one. Rejected:
   add them to the public repo now. Reason: settings files can hold names, paths or serials that

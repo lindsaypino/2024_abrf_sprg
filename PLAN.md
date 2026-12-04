@@ -132,7 +132,7 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
 - What is the exact MassIVE snapshot date to pin?
 - Does the study FASTA fit the successor fish material SRM 1947a ("Lake Ontario trout" on the
   NIST page)? The organizers expect so; not confirmed. Also: the form of RM 8461 and SRM 1577c
-  for the Abstract.
+  for the Abstract. (Both are still available: Ben, 2026-12-04.)
 - Why are site 10's reported ratios lower than the medians of its own peptide ratios? HOLE in
   `manuscript/03_results.md`.
 - References with no PMID: ProteoBench paper, the 2018 sPRG phosphopeptide standard, and the
