@@ -184,6 +184,46 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
 - The notebooks read from `D:/2022 Multi-Species Standard Study/`. This path is on Lindsay's
   Windows machine. It does not exist on Ben's Mac.
 
+### Ben's drive folder `2021 sPRG Material` (checked 2026-12-04)
+- Source: Ben's external drive, folder `2021 sPRG Material` (269 GB, 1,409 files). Inventory:
+  `tools/drive_inventory.py`; output `ignoreSprgData/manifest/drive_2021_sPRG_Material.tsv`
+  (path, size, SHA-256 for files under 200 MB, SHA-256 without CR bytes, local match, MassIVE size
+  match). MassIVE listing used: `ignoreSprgData/manifest/massive_manifest_now.tsv` (anonymous
+  FTPS, 2026-12-04, 1,096 rows).
+- **No `DIANN_out` and no SDRF.** A search of the whole folder for `*sdrf*`, `*pr_matrix*`,
+  `report*.tsv`, `*.parquet`, `*.speclib` and `*diann*` finds only `02-diann-report.auto.pipeline`
+  and `04-diann-report.auto.pipeline`. The folder `otherFiles/2022-6-3 DIA Test/2022-6-6 DIA-NN/`
+  is empty.
+- Already held: the site 01–06 result files and the original questionnaires equal the repo and
+  private-repo copies after CR removal. The files of sites 07–14 and 41, the five FASTA files
+  and the stability report have the same SHA-256 as the repo or `ignoreSprgData/fasta/` copies.
+  All raw files and all `.d` bundle files of the participant sites and site 42 have a byte-size
+  match on public MassIVE.
+- Blank templates only: `otherFiles/42Folders/` (01–42), `otherFiles/chatgpt/`,
+  `otherFiles/user files/` and `02/02-sampleRatios.tsv` ("FAKEPEPTIDE" or "this is fake data").
+- Methods documents not held before (copied to the private repo,
+  `sources/drive_2021_sPRG_Material/`, with SHA-256 in `notes/drive_2021_sPRG_Material_copies.tsv`):
+  01, 02, 03, 04, 06; two versions for 05 (16,114 and 16,605 bytes); `12/12_Method.txt`. The site
+  14 and 41 methods docx on the drive are the blank template (20,393 bytes).
+- The site 05 methods docx has LC-MS/MS sections for QE and timsTOF Pro2, and no data-analysis
+  section. A site-05 note in the folder states that site 05 sent no results. Its raw files are
+  on public MassIVE.
+- `12/12_Method.txt` (dated 2025-03-03) gives TMT labelling, high-pH fractionation, an Orbitrap
+  Eclipse with FAIMS Pro, Real-Time Search, and "Thermo Discoverer 3.0" for the search.
+- The site 03 methods docx has a table of median ratios (cow A/B 0.22, B/C 0.62, A/C 0.14;
+  human 3.12, 0.66, 0.29; trout 1.33, 0.87, 1.19). `data/reported/03/03-sampleRatios_completed.tsv`
+  has other values (cow 0.89, 0.99, 0.88; human 1.43, 1.55, 2.22; trout 0.95, 1.11, 1.05).
+- Participant settings files: `01_Spectronaut_directDIA_Parameter_Settings.prop`,
+  `02-fragger.params`, `04-fragger.params` and `04-diann-report.auto.pipeline` are byte-identical
+  to the MassIVE `search/` copies (downloaded and compared 2026-12-04). Not on MassIVE and not in
+  the repo: `02-diann-report.auto.pipeline`, `02-LC_separation_methods.csv`,
+  `03_proteinquant_{AoverB,AoverC,BoverC}.tsv`.
+- Other files not held before: the 2021 study proposal, a 2022-10-27 draft of the participant
+  instructions, a 2023-11 participant summary (xlsx, in the private repo), talks (2019, 2021,
+  2022), `HumanCowTrout_RefSeq.fasta` (2022 DIA test; not the study FASTA), and 2021-11 and
+  2022-06 preliminary single-species raw files. The study proposal and the instructions draft do
+  not contain "PRTC", "7x5" or "-20".
+
 ### Repository
 - `gh api repos/lindsaypino/2024_abrf_sprg` (2026-12-03): visibility "public"; Ben's
   permissions: pull true, push false.

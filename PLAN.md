@@ -6,13 +6,14 @@
   done. `manuscript/` has the outline prose plus `[DRAFT PROSE]` for Reported results, method
   quality, Conclusions and the stability paragraph. 68 HOLE markers remain
   (`grep -o '\[\[HOLE' manuscript/0*.md`). `REPRODUCE.md` maps every paper input to its location.
-- **Data:** all inputs are located except `42/DIANN_out/`, the SDRF and the 01–06 methods
-  documents. The site-42 runs are on public MassIVE. Seven unredacted identity files are public
+- **Data:** all inputs are located except `42/DIANN_out/` and the SDRF. Ben's drive folder
+  `2021 sPRG Material` has neither (FINDINGS → Ben's drive folder). The 01–06 and 12 methods
+  documents came from that drive (private repo). The site-42 runs are on public MassIVE. Seven unredacted identity files are public
   on MassIVE; removal is requested (Ben). No more files go to MassIVE.
 - **Identity and authorship:** in the private repo `neely/sprg-2022-private`
   (`ignoreSprgData/confidential/TRUTH.md`). Ben decides authorship and the open conflicts there.
-- **Next action:** Ben sends the MassIVE removal email, cleans the account folder, and finds the
-  Drive of sPRG data (look there for DIANN_out, the SDRF and the 01–06 methods documents).
+- **Next action:** Ben sends the MassIVE removal email and cleans the account folder. Ask
+  Lindsay for `DIANN_out` and the SDRF (not on Ben's drive).
   Then: Ben reviews the `[DRAFT PROSE]`; Lindsay adds the organizer DIA-NN output; Brian runs
   the Fig 6 reanalysis into `data/reanalysis/`.
 - **Push:** Ben has push access. Push to `main` after the blinding grep. Old local branches
@@ -34,7 +35,7 @@ for co-author rounds.
 ## Part A: data
 - [x] MassIVE manifest (path, size): `ignoreSprgData/manifest/`.
 - [ ] Get the site-42 DIA-NN output `42/DIANN_out/` (Figs 2, 5 and two supps read it). It is
-      not on MassIVE or in the account folder. Lindsay's `D:/` copy, or re-run DIA-NN.
+      not on MassIVE, in the account folder or on Ben's drive. Lindsay's `D:/` copy, or re-run DIA-NN.
 - [x] Download the study FASTA from MassIVE `search/` (`tools/fetch_fasta.py`, checksum-checked).
 - [x] Replace the hard-coded `D:/` paths (`SPRG_DATA_DIR`). Add `requirements.txt`.
 - [ ] Verify-regenerate Figs 2–5 and the supps. Figs 3–4 and two supps reproduce Lindsay's outputs exactly (15 submissions); Figs 2, 5 and two supps wait for `DIANN_out`.
@@ -56,7 +57,7 @@ for co-author rounds.
 - [x] Re-run `supp_shared_peptide_labels` with the default paths (no symlink folder).
 - [ ] fig3 and `supp_reported_sample_ratios` need a newer matplotlib than 3.9.4 (see
       `paper_figures/requirements.txt`). Get Lindsay's version and pin it.
-- [ ] Validate the SDRF and add it to `tables/`. Blocked: the outline link (Drive id 1OjVVf8c...) returns "not found" for Ben's account, and Drive search finds no SDRF. Ask Lindsay.
+- [ ] Validate the SDRF and add it to `tables/`. Blocked: the outline link (Drive id 1OjVVf8c...) returns "not found" for Ben's account, and Drive search finds no SDRF. Not on Ben's drive. Ask Lindsay.
 - [ ] Refresh the printed outputs stored in `supp_participant_demographics.ipynb` (they show the
       6-questionnaire run; the figure file is current). Needs Jupyter.
 
@@ -104,6 +105,15 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
 - Site 05: lab unconfirmed; supplement has no Data Analysis section.
 - Site 03: supplement appendix is full, but Table 1 says "docx = template".
 - Site 05: Table 1 lists it, but the notebooks exclude it as a fake site. Which is correct?
+  Ben's drive shows that site 05 sent raw files (on MassIVE) and a methods docx, and no results.
+  So 05 is out of the reported view. Does it enter the reanalysis? (Ben)
+- Site 03: the ratio table in the 03 methods docx differs from `03-sampleRatios_completed.tsv`
+  (values in FINDINGS). Which one did site 03 report? (Ben or Lindsay)
+- Site 12: `12_Method.txt` (Ben's drive) names the search software. Table 1 says "not reported".
+  Update Table 1 from it? (Ben)
+- Ben's drive has three participant files not in the repo or on MassIVE:
+  `02-diann-report.auto.pipeline`, `02-LC_separation_methods.csv`, `03_proteinquant_*.tsv`.
+  Add them to `data/reported/`? Ben reads each one first (paths, names, serials).
 - Participant identities and affiliations are not in committed files (blinding rule in `AGENTS.md`).
   Table 1 has no Institution or Country column.
 - Does Brian add the "intentionally bad" DIA window data and the single-GPF-fraction data?

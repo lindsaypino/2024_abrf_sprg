@@ -11,6 +11,7 @@ Facts come from listings and checksums made on 2026-12-03 (commands at the end).
 | MV-U | The MassIVE update folder `updates/2026-12-03_sprg_6e5e58e1/` inside MV | Anonymous FTPS |
 | GH | This repository | Public |
 | PRIV | Private repo `neely/sprg-2022-private` (identities, authorship) | Organizers only |
+| DRV | Ben's external drive, folder `2021 sPRG Material` (inventory: `tools/drive_inventory.py`, output in `ignoreSprgData/manifest/`) | Ben only |
 
 ## Inputs by figure and section
 
@@ -23,13 +24,14 @@ Facts come from listings and checksums made on 2026-12-03 (commands at the end).
 | `supp_homology_overlap` | Human, cow and lake trout UniProt FASTA (2022_04) | MV `search/` | SHA-256 in `design/fasta_sha256.txt` (`tools/fetch_fasta.py --all`) |
 | `supp_stability_homogeneity`, stability text | EncyclopeDIA quant report of the site-42 runs | GH `data/site42/sPRG_stability_homogeneity_QuantReport.elib.peptides.txt`; same file at MV-U `search/` | SHA-256 `0dd0c5d2…` matches in both places |
 | `supp_participant_demographics`, Table 1 | Participant methods table; redacted questionnaires | GH `tables/Table1_participant_methods.tsv`; GH `data/reported/<site>/*generalQuestion*` | MANIFEST (questionnaires) |
-| Fig 2, Fig 5, `fig5_homology_saav_helper`, `supp_ortholog_abundance` | Organizer DIA-NN output `42/DIANN_out/report.pr_matrix.tsv` | **NOT FOUND** in MV, MV-U or the account folder | Lindsay |
+| Fig 2, Fig 5, `fig5_homology_saav_helper`, `supp_ortholog_abundance` | Organizer DIA-NN output `42/DIANN_out/report.pr_matrix.tsv` | **NOT FOUND** in MV, MV-U, the account folder or DRV (2026-12-04) | Lindsay |
 | Fig 6 (reanalysis) | Raw files of all submissions and site 42 | MV `raw/` (participants); MV-U `raw/` (site 42) | Byte size vs account listing |
 | Fig 6 (reanalysis) | Reanalysis output | GH `data/reanalysis/` (slot; empty) | Brian |
-| Methods (SDRF) | `sPRG2022_participants_sdrf.tsv` | **NOT FOUND** (outline link not reachable) | Lindsay |
+| Methods (SDRF) | `sPRG2022_participants_sdrf.tsv` | **NOT FOUND** (outline link not reachable; not in DRV, 2026-12-04) | Lindsay |
 | Methods (instructions) | Participant instructions docx | MV `methods/` | Holds the FTP login; do not copy it |
 | Methods (participant search settings) | Parameter files (sites 01, 02, 04, 11) | MV `search/`; site 11 also MV-U `search/` | — |
-| Authorship, identities | Site key, author list, original questionnaires and methods docx | PRIV `sources/` | PRIV `TRUTH.md` |
+| Authorship, identities | Site key, author list, original questionnaires and methods docx | PRIV `sources/`; methods for 01–06 and 12 from DRV in PRIV `sources/drive_2021_sPRG_Material/` | PRIV `TRUTH.md`; SHA-256 in PRIV `notes/drive_2021_sPRG_Material_copies.tsv` |
+| Not yet placed (Ben decides) | `02-diann-report.auto.pipeline`, `02-LC_separation_methods.csv`, `03_proteinquant_*.tsv` | DRV only | SHA-256 in the DRV inventory |
 
 ## Contents of MV-U (added 2026-12-03, 142 files, about 207 GB)
 
