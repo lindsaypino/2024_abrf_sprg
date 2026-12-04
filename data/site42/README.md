@@ -39,3 +39,61 @@ file names `RT` and `neg20` is from the names and the panel order; the poster do
 Check the real storage conditions with the data owner before the paper states them.
 
 Used by `paper_figures/supp_stability_homogeneity.ipynb`.
+
+## DIANN_out/
+
+Organizer DIA-NN output for the three site-42 Exploris 480 runs (`42_exploris480_DIA_A/B/C`).
+Read by `fig2_single_dataset_example`, `fig5_homology`, `fig5_homology_saav_helper` and
+`supp_ortholog_abundance` (as `42/DIANN_out/report.pr_matrix.tsv`; `fig5_homology_saav_helper`
+also reads `report.tsv`, which is not here).
+
+### Source and run
+
+- Source: a local copy of `/2022 Multi-Species Standard Study/42/DIANN_out/`. The run logs
+  give the run date as 2026-07-07 (validation run) and 2026-07-08 (full run).
+- DIA-NN 1.8.1. Inputs: the mzML files in `/2022 Multi-Species Standard Study/42/EncyclopeDIA/`.
+  FASTA: `LakeTrout-Human-Cow-Contaminants-sPRG2022.fasta`.
+- Two steps. (1) Validation run (`validation_report.*`, `validation_log.txt`): file A only, with
+  `--fasta-search --predictor --met-excision` (command on line 7 of `validation_report.log.txt`).
+  It makes the predicted library `report-lib.predicted.speclib`. (2) Full run (`report.*`, `report-first-pass.*`,
+  `full_run_log.txt`): uses that library, with MBR (`--reanalyse`). The full command is in
+  `run_diann.bat` and on line 7 of `report.log.txt`.
+- Full-run settings (from `run_diann.bat`): `--qvalue 0.01`, `--cut K*,R*`, `--missed-cleavages 1`,
+  peptide length 7–30, precursor 400–1000 m/z, charge 2–4, fragment 200–1800 m/z, `--unimod4`,
+  `--var-mods 1 --var-mod UniMod:35,15.994915,M`, `--reanalyse --relaxed-prot-inf --smart-profiling
+  --peak-center --no-ifs-removal`.
+
+### Files
+
+Copied without change. Git stores the files with LF line endings (the source files have CRLF), so
+the SHA-256 and size below are for the file as stored in the repo.
+
+| File | Bytes | Lines | SHA-256 |
+|---|---|---|---|
+| `full_run_log.txt` | 11682 | 192 | `504294d801be38dd030803c64e5ebc575b8a8419c3cdee7ad61703ac982177da` |
+| `report-first-pass.gg_matrix.tsv` | 84453 | 2815 | `e36f924a500f61ac3a3a1c09669168793e05c3c4d4df5d7ec8ad432115ca2b88` |
+| `report-first-pass.pg_matrix.tsv` | 395237 | 3681 | `e0c7a01a52636787db38d16bbc092895e4f421ac0f191178d92b0e0c8ccd1d79` |
+| `report-first-pass.pr_matrix.tsv` | 4006298 | 25263 | `80aa704fae4439c78105e824a3068453d0ab287cf9bfc5a105ae219ac4d34845` |
+| `report-first-pass.stats.tsv` | 995 | 4 | `9fd9c79454814e5b9a3376dd268fbd570637ad6abe088960a94146157c68d222` |
+| `report-first-pass.unique_genes_matrix.tsv` | 68725 | 2439 | `b4a1e7bcc6a67484ddbfca0846d22e4ecfb2b01b9c6456f34332e57d299fc244` |
+| `report.gg_matrix.tsv` | 89033 | 2813 | `cfa14505541c189572f34a73c7e8d1db86f0e0b49730faa7b517da08b52ffba7` |
+| `report.log.txt` | 12577 | 194 | `cb88b391b66730b6e0f433f96cbb8c89a92d59de0937352c6b18508d7c44d12d` |
+| `report.pg_matrix.tsv` | 402815 | 3678 | `cf2bfff65e40d00df3967468c60de1d4e079e4cabf4cd01a66101c6fd4b0d383` |
+| `report.pr_matrix.tsv` | 4080560 | 25230 | `221eb72e32ac176afc3af2345c574514a9558320bce04b582b458b159883554a` |
+| `report.stats.tsv` | 1000 | 4 | `8fa4d18a95b09dcc874554814fdeef62f0627e2a28ae16b78993705990b904d6` |
+| `report.unique_genes_matrix.tsv` | 73303 | 2436 | `408cc2125f04d05b31b1f0bbb1e6048d7b3c0cecfa3e041d7dc2ec870ac0be18` |
+| `run_diann.bat` | 1639 | 45 | `e09d62c00b75768413ef16d94ec412463d9157363cd3a78c17f2ad817e244e57` |
+| `validation_log.txt` | 6550 | 104 | `732aa7bdb7ff53b9ade43d24fc7e554d8f954fee171d21281e7562cf4eeffe44` |
+| `validation_report.gg_matrix.tsv` | 39063 | 2362 | `0adb431e1a93ac8572b5141b0664573df41267e37725a45ec1fbdd072c639599` |
+| `validation_report.log.txt` | 7093 | 101 | `f0107aa746c867b69a06670dac30dc91c59e74d5f9e65404b9b72c807ed22ab7` |
+| `validation_report.pg_matrix.tsv` | 268711 | 2710 | `f4fc7be4f158abac36cc30a9b7c4f08ea59751b3cdeecbfdd412fe0606a61459` |
+| `validation_report.pr_matrix.tsv` | 2839581 | 18631 | `085b371e91ce1a9080dc0adec358d767d8b14bc551c0e0fc5410d660f2753b63` |
+| `validation_report.stats.tsv` | 564 | 2 | `2d8a8ed9c7428fca588db3fc0b8680a95103f222a97c237f77ccaf4d7afcb1c0` |
+| `validation_report.unique_genes_matrix.tsv` | 30914 | 2027 | `6a874cb18e4f343eec254dbd420e708c522790c12b91058b34997e2440eece5b` |
+
+### Not here (5 MB or larger)
+
+Source sizes in bytes: `report.tsv` 51680673, `report-first-pass.tsv` 44460128,
+`validation_report.tsv` 15775135, `report-lib.tsv` 70660939, `report-lib.tsv.speclib` 6738149,
+`report-empirical-lib.tsv` 93577559, `report-empirical-lib.tsv.speclib` 8795858,
+`report-lib.predicted.speclib` 2407739337. They stay on the local copy.
