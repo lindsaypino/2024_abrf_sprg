@@ -2,6 +2,28 @@
 
 Newest entry first.
 
+## 2026-12-15: site-42 DIA-NN output merged
+- Lindsay pushed `add-site42-diann-out`: the site-42 `DIANN_out` files under 5 MB. Blinding grep
+  clean (organizer names only). Four SHA-256 values match her README. Fast-forward merged to `main`.
+- Pointed the four DIA-NN notebooks at `data/site42/` and the fetched FASTA (targeted edits to
+  Lindsay's notebooks). Fig 2, Fig 5 and the ortholog supp reproduce her stored output.
+- Only `report.tsv` (51.7 MB) of the large files is read by a notebook (the SAAV helper).
+  Ben chose to have Lindsay commit it gzipped. Results: see `FINDINGS.md`.
+
+### Debrief
+1. Least confident:
+   - The PNG comparison was visual. Pixel diffs were attributed to the renderer, not checked
+     cell by cell. The printed numbers are equal, which would catch a data change.
+   - `report.tsv.gz` size is not known yet. If it is near 50 MB the rule needs a new decision.
+2. Unstated assumptions:
+   - Lindsay's local `DIANN_out` is the copy used for her committed renders. The equal printed
+     numbers support this.
+3. Biggest thing missed: the Fig 5 and ortholog numbers are reproduced, not blind-verified.
+   A blind verifier must recompute them before the manuscript uses them.
+4. Could have been better: a stored notebook-run environment (lock file) would remove the
+   venv setup step.
+5. Suggest: add the matplotlib version that reproduces the renders to `requirements.txt`.
+
 ## 2026-12-04 (late): MassIVE identity files removed
 - Ben had MassIVE remove the seven unredacted identity files. A fresh anonymous listing confirms
   none of the seven paths is public. Updated PLAN, FINDINGS, REPRODUCE, README and the private

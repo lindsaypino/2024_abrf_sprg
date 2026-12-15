@@ -42,10 +42,10 @@ by a README for the paper (`PLAN.md`, final step).
 | Design (Fig 1) | drawn; tube A/C order unconfirmed | outline text | nearly done |
 | Participant approaches | Table 1, demographics supp | one paragraph | blocked: what counts as a lab |
 | Reported results (Figs 3, 4, supp) | reproduce from `data/reported/` (15 submissions; numbers blind-verified) | draft prose | strongest part |
-| Fig 2 (single-dataset example) | Lindsay's render; cannot rebuild without `DIANN_out` | none | figure only |
+| Fig 2 (single-dataset example) | reproduces from `data/site42/DIANN_out/` | none | figure only |
 | Reanalysis (Fig 6) | none | none | **empty** |
 | What makes a method good | none (the points-per-peak example data is not in the repo) | framing only | **no evidence yet** |
-| Homology (Fig 5, supps) | Fig 5 is Lindsay's render (no rebuild); in-silico supp done | one verified paragraph | partial; Brian's DIA-window figure missing |
+| Homology (Fig 5, supps) | Fig 5 and ortholog supp reproduce from `data/site42/DIANN_out/`; in-silico supp done | one verified paragraph | partial; Brian's DIA-window figure missing |
 | Stability (supp) | done, blind-verified | draft | nearly done; condition meanings (Lindsay) |
 | Abstract, Conclusions | n/a | Abstract 110 words, no results; Conclusions bullets | wait for the parts above |
 
@@ -72,7 +72,7 @@ by a README for the paper (`PLAN.md`, final step).
   preparation versus the participant instructions; analysis of reported results
   (`data/curation.tsv`); data availability (`REPRODUCE.md`).
 - Results: Fig 3A observations (site 04 saturation, site 12 spread) from the rendered figure;
-  a qualitative Fig 5 description from Lindsay's render (numbers wait for `DIANN_out`).
+  a Fig 5 description (Fig 5 now reproduces from the repo; its numbers are Lindsay's, not yet blind-verified).
 - Abstract: extend to 150–250 words with the reported-results sentences.
 - Conclusions, "How do you get the standard?": the NIST successor fish SRM (SRM 1947a) is now
   available (`manuscript/04_conclusions.md`).
@@ -85,7 +85,7 @@ by a README for the paper (`PLAN.md`, final step).
 
 ## To do (details and status in `PLAN.md`)
 **Lindsay**
-- Organizer DIA-NN output (`42/DIANN_out/`): Figs 2 and 5 and two supps need it.
+- Organizer DIA-NN `report.tsv` as `report.tsv.gz` (only the SAAV helper reads it).
 - Mixing records: is the delivered human A/C 15? (Big hole 2.)
 - Methods details: trypsin and digestion protocol, PRTC/7x5 spike-ins (added or not), the
   stability runs (neg20, "initial", any −80 °C set), DIA-NN version and settings.

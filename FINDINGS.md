@@ -9,7 +9,8 @@
 - **Recorded figure numbers (recorded, not re-verified on this machine).** Source:
   `paper_figures/README.md` (Lindsay Pino), notebook descriptions for
   `fig5_homology.ipynb`, `supp_shared_peptide_labels.ipynb` and `supp_ortholog_abundance.ipynb`.
-  A verify-regenerate must reproduce them before the manuscript uses them.
+  A verify-regenerate must reproduce them before the manuscript uses them. Done for all three
+  (Notebook verify-regenerate).
 
 ### Rebuilt justRatios (verified, 15 submissions)
 - `data/justRatios/recalculated_ratios.tsv` (from `scripts/build_just_ratios.py`) covers all 15
@@ -31,6 +32,12 @@
   notebooks exactly: fig3 137,056 peptide points; fig4 137,595 rows; supp_reported 135 points;
   supp_shared all 8 sequence-class counts and all 30 summary rows (label x species: n,
   fractions, ratios at 3 decimals). So `paper_figures/output/` is reproducible from this repo.
+- Fig 2, `fig5_homology` and `supp_ortholog_abundance` run from `data/site42/DIANN_out/` (Lindsay's
+  files, merged 2026-12-15) with default paths. Their printed text output equals the output
+  stored in Lindsay's committed notebooks (only temp paths and path slashes differ), and the
+  `paper_figures/README.md` ortholog numbers match. The PNGs differ in pixels (other OS and
+  renderer) but look the same side by side. Run: matplotlib 3.9.4, pandas 2.3.3, numpy 2.0.2.
+  The committed renders were kept. These are reproductions, not blind verifications.
 - The README ranges are now checked: human+bovine shared fraction of "Human" peptides is
   40.8–44.2 % in 09, 04, 02, 07A, 07B; their unique-human A/C is 9.30–17.97.
 
@@ -160,7 +167,12 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   but failed to load the following files" for `230109_RT_01A/B/C.raw`, and "0 precursors saved".
 - Figs 2 and 5, `fig5_homology_saav_helper` and `supp_ortholog_abundance` read
   `42/DIANN_out/report.pr_matrix.tsv` (path in the notebooks). No `DIANN_out` path is in the
-  sprg account listing or the public MassIVE manifest (grep count 0, 2026-12-03).
+  sprg account listing or the public MassIVE manifest (grep count 0, 2026-12-03). Lindsay
+  added her local copy (files under 5 MB) as `data/site42/DIANN_out/` (run dates, commands and
+  SHA-256 in `data/site42/README.md`). Of the larger files, only `report.tsv` is read by a
+  notebook (`fig5_homology_saav_helper`: columns `Stripped.Sequence`, `RT`, `Protein.Ids`). The
+  libraries are read by no notebook; the 2.4 GB predicted speclib is remade by the validation
+  step in `validation_report.log.txt`.
 - `08/` has 33 raw files dated 20260626 (Astral 2x and 3x GPF-DIA, Orbitrap 6x GPF-DIA; about
   172 GB). Table 1 has no site 08. Since 2026-12-03 these runs are on public MassIVE.
 - `42/` has the A/B/C runs, the stability runs (`230109_RT_01/06/11`, `230109_neg20_06`), an
@@ -278,6 +290,9 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   deposit. Identities never go here. The organizer raw files were deposited on MassIVE
   (update of 2026-12-03). No more files go to MassIVE (Ben, 2026-12-03).
   Rejected: keep paper inputs only on personal drives.
+- **DIA-NN `report.tsv` (51.7 MB):** commit it gzipped as `data/site42/DIANN_out/report.tsv.gz`,
+  with the SHA-256 of the original (Ben, 2026-12-15). Do not deposit the libraries. Rejected:
+  a Zenodo deposit; a column-subset extract; leaving it out.
 - **MassIVE identity files:** ask MassIVE to remove the 7 unredacted files of the 2026-12-03
   update; send no replacement (the redacted copies are in `data/reported/`, the originals in the
   private repo). Rejected: upload redacted copies to MassIVE (no more files go to MassIVE).

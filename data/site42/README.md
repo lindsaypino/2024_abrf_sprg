@@ -45,7 +45,7 @@ Used by `paper_figures/supp_stability_homogeneity.ipynb`.
 Organizer DIA-NN output for the three site-42 Exploris 480 runs (`42_exploris480_DIA_A/B/C`).
 Read by `fig2_single_dataset_example`, `fig5_homology`, `fig5_homology_saav_helper` and
 `supp_ortholog_abundance` (as `42/DIANN_out/report.pr_matrix.tsv`; `fig5_homology_saav_helper`
-also reads `report.tsv`, which is not here).
+also reads `report.tsv`, which is not here yet; it will be `report.tsv.gz`, read as is by pandas).
 
 ### Source and run
 

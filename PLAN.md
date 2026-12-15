@@ -8,7 +8,8 @@
   (`grep -o '\[\[HOLE' manuscript/0*.md`). `REPRODUCE.md` maps every paper input to its location.
   The README "Manuscript status" section is the working plan for collaborators and their agents:
   big holes, unblocked writing, blocking decisions.
-- **Data:** all inputs are located except `42/DIANN_out/` and the SDRF. Ben's drive folder
+- **Data:** all inputs are located except the SDRF and the DIA-NN `report.tsv`. Lindsay added
+  `data/site42/DIANN_out/` (files under 5 MB); Ben asks her for `report.tsv.gz`. Ben's drive folder
   `2021 sPRG Material` has neither (FINDINGS → Ben's drive folder). Every file from that drive
   that the project uses is now in this repo, the private repo or on MassIVE; the drive is not
   needed. Per-site status: `data/site_status.tsv`. The site-42 runs are on public MassIVE. The seven unredacted identity files are removed
@@ -16,10 +17,10 @@
 - **Identity and authorship:** in the private repo `neely/sprg-2022-private`
   (`ignoreSprgData/confidential/TRUTH.md`). Ben decides authorship and the open conflicts there.
 - **Next action:** Ben cleans the account folder. Ask
-  Lindsay for the mixing records (is the delivered human A/C 15?), `DIANN_out`, the SDRF and
+  Lindsay for the mixing records (is the delivered human A/C 15?), `report.tsv.gz`, the SDRF and
   the site-42 methods. Any agent may start the unblocked writing in the README list. Chase the methods of sites 14 and
   41; put the site-12 note into the supplement. Settle the README "Unresolved conflicts".
-  Then: Ben reviews the `[DRAFT PROSE]`; Lindsay adds the organizer DIA-NN output; Brian runs
+  Then: Ben reviews the `[DRAFT PROSE]`; Brian runs
   the Fig 6 reanalysis into `data/reanalysis/`.
 - **Push:** Ben has push access. Push to `main` after the blinding grep. Old local branches
   with participant names were deleted; they were never pushed.
@@ -39,11 +40,13 @@ for co-author rounds.
 
 ## Part A: data
 - [x] MassIVE manifest (path, size): `ignoreSprgData/manifest/`.
-- [ ] Get the site-42 DIA-NN output `42/DIANN_out/` (Figs 2, 5 and two supps read it). It is
-      not on MassIVE, in the account folder or on Ben's drive. Lindsay's `D:/` copy, or re-run DIA-NN.
+- [x] Get the site-42 DIA-NN output `42/DIANN_out/`: Lindsay added the files under 5 MB in
+      `data/site42/DIANN_out/` (merged to `main`).
+- [ ] Get `report.tsv.gz` from Lindsay (gzip of `report.tsv`, 51,680,673 bytes; only
+      `fig5_homology_saav_helper` reads it). Then run the helper and diff `output/fig5_saav_candidates.csv`.
 - [x] Download the study FASTA from MassIVE `search/` (`tools/fetch_fasta.py`, checksum-checked).
 - [x] Replace the hard-coded `D:/` paths (`SPRG_DATA_DIR`). Add `requirements.txt`.
-- [ ] Verify-regenerate Figs 2–5 and the supps. Figs 3–4 and two supps reproduce Lindsay's outputs exactly (15 submissions); Figs 2, 5 and two supps wait for `DIANN_out`.
+- [ ] Verify-regenerate Figs 2–5 and the supps. Figs 2–5 and three supps reproduce Lindsay's outputs (FINDINGS → Notebook verify-regenerate); `fig5_homology_saav_helper` waits for `report.tsv.gz`.
 - [ ] EncyclopeDIA run environment: Brian runs the reanalysis (no macOS smoke test needed unless Brian asks).
 - [ ] Fig 6 reanalysis (Brian; Lindsay's machine lacked memory): run the 52-file queue; outputs to `data/reanalysis/` (README there). Then write `fig6_reanalysis.ipynb`.
 - [x] Stability and homogeneity supp: `paper_figures/supp_stability_homogeneity.ipynb`.
@@ -86,11 +89,11 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
 | Fig 1: sample design, experiment design | `fig1_sample_design` | draft; tube A/C order to confirm |
 | Supp: participant breakdown, demographics | `supp_participant_demographics` | draft; singleton categories may need merging (blinding) |
 | Table 1: participant methods | `tables/Table1_participant_methods.tsv` | done; gaps in `tables/README.md` |
-| Fig 2: example blowup of what results should look like | `fig2_single_dataset_example` | needs site-42 `DIANN_out` |
+| Fig 2: example blowup of what results should look like | `fig2_single_dataset_example` | reproduces from `data/site42/DIANN_out/` |
 | Fig 3: expected versus observed of reported values | `fig3_expected_vs_observed` (participant labels and quant) | reproduces (15 submissions) |
 | Fig 4: summary of reported ratios | `supp_reported_sample_ratios` (a supp in the repo) | covered |
 | Fig 5: [something about reanalysis?] | Fig 6 reanalysis (EncyclopeDIA) in repo | not run; Brian; slot `data/reanalysis/` |
-| Fig 6: human vs bovine homology (and trout) | `fig5_homology` in repo | needs site-42 `DIANN_out` |
+| Fig 6: human vs bovine homology (and trout) | `fig5_homology` in repo | reproduces from `data/site42/DIANN_out/` |
 | (not in outline list) | `supp_shared_peptide_labels`, `supp_ortholog_abundance`, `supp_stability_homogeneity` | supps; stability kept by Ben's decision |
 
 - **Resolved (Ben):** keep the repo figures and order (Lindsay and Brian's work is newer than
