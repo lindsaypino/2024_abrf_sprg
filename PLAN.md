@@ -4,15 +4,21 @@
 - **State:** All work is on `main` (public). All 15 curated submissions are in `data/reported/`;
   justRatios and Figs 3–4 (and two supps) reproduce Lindsay's outputs. Fig 1 and supp drafts are
   done. `manuscript/` has the outline prose plus `[DRAFT PROSE]` for Reported results, method
-  quality, Conclusions and the stability paragraph. 68 HOLE markers remain
+  quality, Conclusions and the stability paragraph. 70 HOLE markers remain
   (`grep -o '\[\[HOLE' manuscript/0*.md`). `REPRODUCE.md` maps every paper input to its location.
-- **Data:** all inputs are located except `42/DIANN_out/`, the SDRF and the 01–06 methods
-  documents. The site-42 runs are on public MassIVE. Seven unredacted identity files are public
-  on MassIVE; removal is requested (Ben). No more files go to MassIVE.
+  The README "Manuscript status" section is the working plan for collaborators and their agents:
+  big holes, unblocked writing, blocking decisions.
+- **Data:** all inputs are located except `42/DIANN_out/` and the SDRF. Ben's drive folder
+  `2021 sPRG Material` has neither (FINDINGS → Ben's drive folder). Every file from that drive
+  that the project uses is now in this repo, the private repo or on MassIVE; the drive is not
+  needed. Per-site status: `data/site_status.tsv`. The site-42 runs are on public MassIVE. The seven unredacted identity files are removed
+  from MassIVE (checked 2026-12-04). No more files go to MassIVE.
 - **Identity and authorship:** in the private repo `neely/sprg-2022-private`
   (`ignoreSprgData/confidential/TRUTH.md`). Ben decides authorship and the open conflicts there.
-- **Next action:** Ben sends the MassIVE removal email, cleans the account folder, and finds the
-  Drive of sPRG data (look there for DIANN_out, the SDRF and the 01–06 methods documents).
+- **Next action:** Ben cleans the account folder. Ask
+  Lindsay for the mixing records (is the delivered human A/C 15?), `DIANN_out`, the SDRF and
+  the site-42 methods. Any agent may start the unblocked writing in the README list. Chase the methods of sites 14 and
+  41; put the site-12 note into the supplement. Settle the README "Unresolved conflicts".
   Then: Ben reviews the `[DRAFT PROSE]`; Lindsay adds the organizer DIA-NN output; Brian runs
   the Fig 6 reanalysis into `data/reanalysis/`.
 - **Push:** Ben has push access. Push to `main` after the blinding grep. Old local branches
@@ -34,7 +40,7 @@ for co-author rounds.
 ## Part A: data
 - [x] MassIVE manifest (path, size): `ignoreSprgData/manifest/`.
 - [ ] Get the site-42 DIA-NN output `42/DIANN_out/` (Figs 2, 5 and two supps read it). It is
-      not on MassIVE or in the account folder. Lindsay's `D:/` copy, or re-run DIA-NN.
+      not on MassIVE, in the account folder or on Ben's drive. Lindsay's `D:/` copy, or re-run DIA-NN.
 - [x] Download the study FASTA from MassIVE `search/` (`tools/fetch_fasta.py`, checksum-checked).
 - [x] Replace the hard-coded `D:/` paths (`SPRG_DATA_DIR`). Add `requirements.txt`.
 - [ ] Verify-regenerate Figs 2–5 and the supps. Figs 3–4 and two supps reproduce Lindsay's outputs exactly (15 submissions); Figs 2, 5 and two supps wait for `DIANN_out`.
@@ -56,7 +62,7 @@ for co-author rounds.
 - [x] Re-run `supp_shared_peptide_labels` with the default paths (no symlink folder).
 - [ ] fig3 and `supp_reported_sample_ratios` need a newer matplotlib than 3.9.4 (see
       `paper_figures/requirements.txt`). Get Lindsay's version and pin it.
-- [ ] Validate the SDRF and add it to `tables/`. Blocked: the outline link (Drive id 1OjVVf8c...) returns "not found" for Ben's account, and Drive search finds no SDRF. Ask Lindsay.
+- [ ] Validate the SDRF and add it to `tables/`. Blocked: the outline link (Drive id 1OjVVf8c...) returns "not found" for Ben's account, and Drive search finds no SDRF. Not on Ben's drive. Ask Lindsay.
 - [ ] Refresh the printed outputs stored in `supp_participant_demographics.ipynb` (they show the
       6-questionnaire run; the figure file is current). Needs Jupyter.
 
@@ -69,6 +75,9 @@ for co-author rounds.
 - [ ] Draft sections. Done: Introduction, Methods (outline prose), Results (outline prose + draft prose for Reported results and method quality), Conclusions (draft prose). Open: Reanalysis (Brian), homology prose, stability sentence, Abstract results.
 - [ ] Blind verifier checks every number in the draft
 - [x] Holes list by owner (README "To do"; HOLE markers in `manuscript/`)
+- [x] Big-picture review of the manuscript against the repo (README "Manuscript status").
+- [ ] Final step: clean up the repo and replace `README.md` with a README for the paper
+      (what the paper is, data, how to reproduce each figure). Move the working plan out of it.
 
 ## Outline map (the outline sets what is shown, where and how)
 Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
@@ -91,7 +100,7 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
   reanalysis result must be reported against that sentence; do not reframe it.
 
 - [x] Deposit the organizer raw files (site-42 A/B/C and stability runs) on MassIVE (update of 2026-12-03; map in `REPRODUCE.md`).
-- [ ] MassIVE: remove the 7 unredacted identity files listed in `REPRODUCE.md` (email to MassIVE drafted; Ben).
+- [x] MassIVE: remove the 7 unredacted identity files listed in `REPRODUCE.md` (done; absent from the 2026-12-04 listing).
 
 ## Open questions
 - Site 08: 33 runs (June 2026) are on public MassIVE (`REPRODUCE.md`). Site 08 has no results,
@@ -99,11 +108,22 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
   not used) is open. Ask Brian.
 - Why are six reported human A/C ratios far below the participants' own peptide medians (most
   for 06 and 03)? HOLE in `manuscript/03_results.md`.
-- Methods still owed: site 14 ("Coming" in the supplement), site 41 (no Data Analysis section),
-  site 12 (supplement says "Coming"; punch list says done).
+- Methods still owed (table in `README.md`): 14 and 41 (none), 12 (note on Ben's drive, not yet
+  in the supplement), 42 organizer acquisition and processing, 05 data analysis and all of 08 if
+  those sites stay in.
+- Data and document conflicts (site 03 ratios, site 14 software, site 10 A/B order, supplement
+  version): listed in `README.md` → Unresolved conflicts.
 - Site 05: lab unconfirmed; supplement has no Data Analysis section.
 - Site 03: supplement appendix is full, but Table 1 says "docx = template".
 - Site 05: Table 1 lists it, but the notebooks exclude it as a fake site. Which is correct?
+  Ben's drive shows that site 05 sent raw files (on MassIVE) and a methods docx, and no results.
+  So 05 is out of the reported view. Does it enter the reanalysis? (Ben)
+- Site 12: `12_Method.txt` (Ben's drive) names the search software. Table 1 says "not reported".
+  Update Table 1 from it? (Ben)
+- Four participant files are only in the private repo (copied from Ben's drive; not in this
+  repo or on MassIVE): `02-diann-report.auto.pipeline`, `02-LC_separation_methods.csv`,
+  `02-speciesRatios.xlsx`, `03_proteinquant_*.tsv`. Add any to `data/reported/`? Ben reads each
+  one first (paths, names, serials).
 - Participant identities and affiliations are not in committed files (blinding rule in `AGENTS.md`).
   Table 1 has no Institution or Country column.
 - Does Brian add the "intentionally bad" DIA window data and the single-GPF-fraction data?
@@ -111,10 +131,11 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
 - A co-author says Fig 1 must use the version with tubes A and C switched. The poster tube picture
   and `design/mixture_design.tsv` differ in A/C order (see `poster/README.md`). Confirm the
   design table is correct and only the picture needs the swap.
-- Site 14 software: poster says EncyclopeDIA, Table 1 says Scaffold DIA v3.3.1.
-- Site 10 A/B order: poster 10A = Fusion; `fig3` curated map 10A = QEx.
 - Stability image in the pptx has two panels titled "Batch 06". Which is which?
 - What is the exact MassIVE snapshot date to pin?
+- Does the study FASTA fit the successor fish material SRM 1947a ("Lake Ontario trout" on the
+  NIST page)? The organizers expect so; not confirmed. Also: the form of RM 8461 and SRM 1577c
+  for the Abstract. (Both are still available: Ben, 2026-12-04.)
 - Why are site 10's reported ratios lower than the medians of its own peptide ratios? HOLE in
   `manuscript/03_results.md`.
 - References with no PMID: ProteoBench paper, the 2018 sPRG phosphopeptide standard, and the

@@ -136,8 +136,10 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   DIA-NN run. All 93 account-folder files that were missing from MassIVE now match an update
   file by byte size. File-by-file map: `REPRODUCE.md`.
 - The same update made public the unredacted questionnaires of sites 07 (two), 09, 10, 11 and 14
-  and the site 07 methods docx. They contain names and emails next to site IDs. Removal was
-  requested from MassIVE (Ben, 2026-12-03). The originals are in the private repo.
+  and the site 07 methods docx. They contain names and emails next to site IDs. They are now
+  removed: none of the seven paths is in the anonymous MassIVE listing of 2026-12-04 (`ignoreSprgData/manifest/massive_manifest_20261204b.tsv`, 1,089 rows). The questionnaire files still public
+  (`other/08-generalQuestion.tsv`, `raw/08/08-generalQuestion.tsv`, `search/42/generalQuestion.tsv`)
+  are 679-byte blank templates. The originals are in the private repo.
 - File accounting (2026-12-03): the dataset page says "Number of Files: 1,065", "Total Size:
   291.54 GB". The FTPS listing has 953 files outside `ccms_peak`. The files page filtered to
   collection `ccms_peak` says "Hits 1 ~ 30 out of 112" (MassIVE-made mzML). 953 + 112 = 1,065,
@@ -183,6 +185,53 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   up to 5 MB were compared by SHA-256; larger files by name and size only.
 - The notebooks read from `D:/2022 Multi-Species Standard Study/`. This path is on Lindsay's
   Windows machine. It does not exist on Ben's Mac.
+
+### Ben's drive folder `2021 sPRG Material` (checked 2026-12-04)
+- Source: Ben's external drive, folder `2021 sPRG Material` (269 GB, 1,409 files). Inventory:
+  `tools/drive_inventory.py`; output `ignoreSprgData/manifest/drive_2021_sPRG_Material.tsv`
+  (path, size, SHA-256 for files under 200 MB, SHA-256 without CR bytes, local match, MassIVE size
+  match). MassIVE listing used: `ignoreSprgData/manifest/massive_manifest_now.tsv` (anonymous
+  FTPS, 2026-12-04, 1,096 rows).
+- **No `DIANN_out` and no SDRF.** A search of the whole folder for `*sdrf*`, `*pr_matrix*`,
+  `report*.tsv`, `*.parquet`, `*.speclib` and `*diann*` finds only `02-diann-report.auto.pipeline`
+  and `04-diann-report.auto.pipeline`. The folder `otherFiles/2022-6-3 DIA Test/2022-6-6 DIA-NN/`
+  is empty.
+- Already held: the site 01–06 result files and the original questionnaires equal the repo and
+  private-repo copies after CR removal. The files of sites 07–14 and 41, the five FASTA files
+  and the stability report have the same SHA-256 as the repo or `ignoreSprgData/fasta/` copies.
+  All raw files and all `.d` bundle files of the participant sites and site 42 have a byte-size
+  match on public MassIVE.
+- Blank templates only: `otherFiles/42Folders/` (01–42), `otherFiles/chatgpt/`,
+  `otherFiles/user files/` and `02/02-sampleRatios.tsv` ("FAKEPEPTIDE" or "this is fake data").
+- Methods documents not held before (copied to the private repo,
+  `sources/drive_2021_sPRG_Material/`, with SHA-256 in `notes/drive_2021_sPRG_Material_copies.tsv`):
+  01, 02, 03, 04, 06; two versions for 05 (16,114 and 16,605 bytes); `12/12_Method.txt`. The site
+  14 and 41 methods docx on the drive are the blank template (20,393 bytes).
+- `manu/Supplemental File - Participant Methods.docx` (drive copy, 51,315 bytes, 2025-02-27; in
+  the private repo): appendices 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12 and 41. Appendix 12 says
+  "Coming" and Appendix 41 says "coming". Appendix 5 has no Data Analysis section. There is no
+  Appendix 8, 13, 14 or 42.
+- Site 08 holdings (all sources checked): 33 raw files on public MassIVE, blank templates in the
+  account folder and on the drive. No results, no questionnaire, no methods, no Table 1 row.
+- The site 05 methods docx has LC-MS/MS sections for QE and timsTOF Pro2, and no data-analysis
+  section. A site-05 note in the folder states that site 05 sent no results. Its raw files are
+  on public MassIVE.
+- `12/12_Method.txt` (dated 2025-03-03) gives TMT labelling, high-pH fractionation, an Orbitrap
+  Eclipse with FAIMS Pro, Real-Time Search, and "Thermo Discoverer 3.0" for the search.
+- The site 03 methods docx has a table of median ratios (cow A/B 0.22, B/C 0.62, A/C 0.14;
+  human 3.12, 0.66, 0.29; trout 1.33, 0.87, 1.19). `data/reported/03/03-sampleRatios_completed.tsv`
+  has other values (cow 0.89, 0.99, 0.88; human 1.43, 1.55, 2.22; trout 0.95, 1.11, 1.05).
+- Participant settings files: `01_Spectronaut_directDIA_Parameter_Settings.prop`,
+  `02-fragger.params`, `04-fragger.params` and `04-diann-report.auto.pipeline` are byte-identical
+  to the MassIVE `search/` copies (downloaded and compared 2026-12-04). Not on MassIVE and not in
+  the repo: `02-diann-report.auto.pipeline`, `02-LC_separation_methods.csv`,
+  `03_proteinquant_{AoverB,AoverC,BoverC}.tsv`. These and `02-speciesRatios.xlsx` are copied
+  byte-identical to the private repo (`sources/drive_2021_sPRG_Material/`).
+- Other files not held before: the 2021 study proposal, a 2022-10-27 draft of the participant
+  instructions, a 2023-11 participant summary (xlsx, in the private repo), talks (2019, 2021,
+  2022), `HumanCowTrout_RefSeq.fasta` (2022 DIA test; not the study FASTA), and 2021-11 and
+  2022-06 preliminary single-species raw files. The study proposal and the instructions draft do
+  not contain "PRTC", "7x5" or "-20".
 
 ### Repository
 - `gh api repos/lindsaypino/2024_abrf_sprg` (2026-12-03): visibility "public"; Ben's
@@ -232,6 +281,7 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
 - **MassIVE identity files:** ask MassIVE to remove the 7 unredacted files of the 2026-12-03
   update; send no replacement (the redacted copies are in `data/reported/`, the originals in the
   private repo). Rejected: upload redacted copies to MassIVE (no more files go to MassIVE).
+  Done: removed by 2026-12-04 (Data provenance).
 - **History:** the first push was squashed into six commits from `main`, authored as
   benjamin.neely@nist.gov; old local branches with names in their history were deleted, never
   pushed. Rejected: push the 40-commit working history.
@@ -243,4 +293,20 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   in the reported view. Its runs may be included in the reanalysis, and they already feed
   Figs 2 and 5 and the stability supp (Ben, 2026-12-03). It stays excluded in `data/curation.tsv`.
   Rejected: count the organizer dataset as a participant submission.
+- **NIST materials are not used for certified values.** The study relies on their homogeneity
+  and availability (Ben, 2026-12-04). The fish material is described as SRM 1947a is
+  ("homogenized frozen fish tissue"), because SRM 1947a replaced SRM 1947 and no SRM 1947
+  certificate can be found. Rejected: keep the outline word "freeze-dried" for the fish. The
+  study FASTA is expected to fit SRM 1947a; this is not confirmed (open in `PLAN.md`).
+  RM 8461 and SRM 1577c are still available from NIST (Ben, 2026-12-04).
+- **Provenance of the trout material (not for the paper).** The SRM 1947 lake trout used in
+  the study was surplus stock in a freezer in Charleston that was going to be discarded. Ben
+  took it for the study (Ben, 2026-12-04).
+- **Drive-only participant files** (02 pipeline, LC methods and speciesRatios; 03 protein
+  quant) go to the private repo, not to `data/reported/`, until Ben reads each one. Rejected:
+  add them to the public repo now. Reason: settings files can hold names, paths or serials that
+  `blinding_terms.txt` does not list; no figure reads them.
+- **Per-site status table** is public (`data/site_status.tsv`, site IDs only); the authorship
+  column is only in the private copy. Rejected: keep the whole table private. Reason: it is a
+  working table for the three organizers, and site-to-author links break blinding.
 - **Protocol docs at the repo root** (not in `_dev_neely/`), so Lindsay and Brian see them.

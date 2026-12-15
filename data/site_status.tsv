@@ -1,0 +1,17 @@
+site	raw_on_massive	questionnaire	pepquant	reported_ratios	in_figures	table1	supp_appendix	methods_doc
+01	3	filled	yes	yes	01	yes; software: Spectronaut v15 (directDIA)	full	filled
+02	6	filled	yes	yes	02	yes; software: FragPipe v19 + DIA-NN 1.8.2b11	full	filled
+03	8	filled	yes	yes	03	yes; software: EncyclopeDIA/Walnut v1.12.31 + Skyline 22.2	full	filled
+04	6	filled	yes	yes	04	yes; software: FragPipe v19 + DIA-NN 1.8.1	full	filled
+05	24	none	no data (see data/curation.tsv)	no	excluded	yes; software: not reported	no data analysis	filled
+06	9	filled	yes	yes	06	yes; software: DIA-NN v1.8	full	filled
+07	17	filled	yes	yes	07A,07B	yes; software: Spectronaut Pulsar v16	full	filled
+08	33	blank template	no data (see data/curation.tsv)	no	excluded	no row	none	none or blank
+09	10	filled	yes	yes	09	yes; software: DIA-NN 1.8.1 (+ MaxQuant)	full	filled
+10	18	filled	yes	yes	10A,10B	yes; software: Proteome Discoverer v2.5	full	filled
+11	9	filled	yes	yes	11	yes; software: MetaMorpheus v0.0.320	full	filled
+12	9	blank template	yes	yes	12	yes; software: not reported	coming	filled
+13	0	blank template	no data (see data/curation.tsv)	no	excluded	no row	none	none or blank
+14	12	filled	yes	yes	14A,14B	yes; software: Scaffold DIA v3.3.1	none	none or blank
+41	9	filled	yes	yes	41	yes; software: Trans-Proteomic Pipeline v6.1.0	coming	none or blank
+42	15	blank template	no data (see data/curation.tsv)	no	excluded	yes; software: EncyclopeDIA + DIA-NN + Skyline	none	none or blank

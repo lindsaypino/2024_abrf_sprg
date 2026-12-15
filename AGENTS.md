@@ -50,6 +50,12 @@ This project's credibility rests on this rule. It is not a style preference.
 - Before every push, grep the tracked files for every term in
   `ignoreSprgData/confidential/blinding_terms.txt`. The push waits until the grep is clean
   (organizer author lists and literature citations are allowed).
+- Before every public deposit (MassIVE, Zenodo, a shared folder or any other public place),
+  check each file that goes out. Grep the text of every file (extract the text of docx, xlsx
+  and pdf files first) for every term in `blinding_terms.txt` and for email and ORCID
+  patterns. Never deposit a participant's original `generalQuestion` file; deposit the
+  redacted copy from `data/reported/` or nothing. A participant's methods document goes out
+  only after a person reads it. Report the hits to Ben. The deposit waits for his OK.
 
 ## Reproducibility is locked
 - **External data is pinned.** The raw and participant data is MassIVE MSV000097233

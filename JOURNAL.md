@@ -2,6 +2,74 @@
 
 Newest entry first.
 
+## 2026-12-04 (late): MassIVE identity files removed
+- Ben had MassIVE remove the seven unredacted identity files. A fresh anonymous listing confirms
+  none of the seven paths is public. Updated PLAN, FINDINGS, REPRODUCE, README and the private
+  `TRUTH.md`. Results: see `FINDINGS.md` (Data provenance).
+
+## 2026-12-04 (later): manuscript review, NIST SRM 1947a, hand-off
+- Reviewed the manuscript against the repo. The status table, the big holes, the unblocked
+  writing and the blocking decisions are in the README "Manuscript status" section. The README
+  is the working plan until the paper README replaces it (PLAN final step).
+- Added draft Conclusions prose on NIST SRM 1947a, the successor fish SRM, with page quotes in
+  `manuscript/refs.md`. The Abstract now describes the fish as SRM 1947a is described.
+- Recorded (Ben): RM 8461 and SRM 1577c are still available; certified values are not used;
+  the SRM 1947 trout provenance (not for the paper).
+- Results: see `FINDINGS.md` (Decisions).
+
+### Debrief
+1. Least confident:
+   - Big hole 2 (is the delivered human A/C 15?). It rests on the organizers' stability medians
+     and three participants' peptide medians. Lindsay's mixing records would settle it.
+   - The README part-status table is a judgement from reading the drafts. A collaborator who
+     owns a part may rate it differently.
+   - The SRM 1947a sentences rest on one NIST news page. NIST SP 260-260 was not read.
+2. Unstated assumptions:
+   - Collaborators' agents read `AGENTS.md` and the README first.
+   - "Figure exists" for Figs 2 and 5 means Lindsay's renders are current. They cannot be rebuilt here.
+3. Biggest thing missed: no one has yet compared the delivered mixture with the design. The
+   main Results claim depends on it.
+4. Done differently: the review should have come before the data housekeeping. It shows which
+   gaps matter for the paper.
+5. Suggestions: send Lindsay one message with the mixing records, `DIANN_out`, the SDRF and the
+   site-42 methods. Give the PMID lookups to a cheap subagent first; they are the largest
+   unblocked task.
+
+## 2026-12-04: Ben's drive folder, per-site status, conflicts list
+- Ben found the folder `2021 sPRG Material` on his drive. Scope was that folder only.
+- Wrote `tools/drive_inventory.py` and compared every file with the repo, the private repo and
+  a fresh MassIVE listing. The drive has no `DIANN_out` and no SDRF.
+- The drive gave the methods documents of sites 01–06, a site-12 methods note, a site-05 note
+  (no results sent), the participant-methods supplement and four drive-only participant files
+  (sites 02 and 03). All went to the private repo. The four MassIVE parameter files are
+  byte-identical to the drive copies.
+- Wrote `tools/site_status.py` and `data/site_status.tsv` (per-site working table). The private
+  copy adds the proposed authorship column.
+- Moved the data conflicts to a README section. Pushed both repos.
+- Results: see `FINDINGS.md` (Ben's drive folder; Decisions).
+
+### Debrief
+1. Least confident:
+   - The site-03 ratio conflict. The methods document and the reported file may be two
+     analyses by the participant. Site 03 or Lindsay can say which they submitted.
+   - The supplement version. The drive copy and the Google Doc may differ in more than
+     Appendix 14. A text diff of the two would show it.
+   - `tools/site_status.py` finds filled methods documents by file name and size. A renamed
+     or partly filled template would be miscounted. Reading each document would prove it.
+   - Raw-run counts use name prefixes. A file with an unusual name would be missed.
+2. Unstated assumptions:
+   - The "Ben's drive" copy of the supplement is older than the Google Doc.
+   - The 2025 site-12 note is the participant's own text, not an organizer summary.
+   - A size match on MassIVE means the same raw file (raw files were not hashed).
+3. Biggest thing missed: methods, not data. Sites 14, 41 and the organizer runs (42) have no
+   methods text, and site 12's questionnaire is blank (no author data). These block
+   publication more than `DIANN_out` does.
+4. Done differently: read the unified supplement first. It answered most methods questions
+   before the file-by-file comparison.
+5. Suggestions: run `tools/site_status.py` at the start of each session as a tripwire. Diff the
+   drive supplement against the Google Doc. Ask Lindsay for `DIANN_out`, the SDRF and the
+   site-42 methods in one message.
+
 ## 2026-12-03 (late evening): data locations, MassIVE update, poster PDF
 - Recorded site 42's role: organizer data, not reported ratios.
 - Ported the homology overlap supp and drafted the stability paragraph. The SDRF link is not
