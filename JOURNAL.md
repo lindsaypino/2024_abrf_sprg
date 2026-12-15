@@ -7,8 +7,11 @@ Newest entry first.
   clean (organizer names only). Four SHA-256 values match her README. Fast-forward merged to `main`.
 - Pointed the four DIA-NN notebooks at `data/site42/` and the fetched FASTA (targeted edits to
   Lindsay's notebooks). Fig 2, Fig 5 and the ortholog supp reproduce her stored output.
-- Only `report.tsv` (51.7 MB) of the large files is read by a notebook (the SAAV helper).
-  Ben chose to have Lindsay commit it gzipped. Results: see `FINDINGS.md`.
+- Checked which large DIA-NN files the notebooks need. Ben chose to have Lindsay commit
+  `report.tsv` gzipped, and asked her. Results: see `FINDINGS.md` (Data provenance, Decisions).
+- Later: audited PLAN, FINDINGS and JOURNAL for role leakage. Moved open questions out of
+  FINDINGS, history and numbers out of PLAN, and fixed stale claims (push permission,
+  manuscript branch, `D:/` paths).
 
 ### Debrief
 1. Least confident:

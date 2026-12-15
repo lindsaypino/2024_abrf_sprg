@@ -6,7 +6,7 @@
 - **Expected species ratios.** Source: `design/expected_ratios.tsv`, made by
   `design/expected_ratios.py` from `design/mixture_design.tsv`. Do not copy the values here.
   Trout is 1 in all comparisons, by design.
-- **Recorded figure numbers (recorded, not re-verified on this machine).** Source:
+- **Recorded figure numbers (reproduced here; not blind-verified).** Source:
   `paper_figures/README.md` (Lindsay Pino), notebook descriptions for
   `fig5_homology.ipynb`, `supp_shared_peptide_labels.ipynb` and `supp_ortholog_abundance.ipynb`.
   A verify-regenerate must reproduce them before the manuscript uses them. Done for all three
@@ -60,7 +60,7 @@
   06) and "-20 °C" (Batch 06), after storage "for a period of ~6 months". The match to the file
   names `RT` and `neg20` comes from the names and the panel order (`data/site42/README.md`).
 - The poster prints different human A/C medians than this repo: 8.283 (Batch 01), 8.096 (11),
-  8.11 (06), 7.453 (-20 °C), against 8.13, 7.93, 7.95 and 7.32 here. The cause is not known.
+  8.11 (06), 7.453 (-20 °C), against 8.13, 7.93, 7.95 and 7.32 here.
 - Site 42 searched a database with NCBI RefSeq (`XP_`, `YP_`) trout entries. 3,179 of 23,474
   peptides are not in the study FASTA digest. So trout-unique counts from the study FASTA
   undercount trout for site 42.
@@ -87,7 +87,7 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   ratio lines equal `design/expected_ratios.tsv` (human 3/45, 3/20, 20/45; cow 5/47, 5/30, 30/47;
   "Min ratio 1:1.5, max ratio 1:15").
 - It plans "+ PRTCs/7by5s (or equivalents)" in each mix. The participant instructions do not
-  mention them. Whether they were added is open (ask Lindsay).
+  mention them.
 
 ### Participant-reported ratios (read from file, 15 submissions)
 - Source: `data/justRatios/reported_sample_ratios.tsv` (values as the participants typed them).
@@ -103,8 +103,8 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   peptides" (`data/justRatios/reported_notes.tsv`).
 
 ### Repository branches
-- `origin/participant-ratio-figures` (Lindsay) is fully contained in `main` (0 commits ahead,
-  checked 2026-12-03). It holds nothing that is not already used.
+- `origin/participant-ratio-figures` and `origin/add-site42-diann-out` (Lindsay) are fully
+  contained in `main` (0 commits ahead, checked 2026-12-15).
 
 ### In-silico homology overlap (study FASTA)
 - `paper_figures/supp_homology_overlap.ipynb`: unique tryptic peptides from the three species
@@ -195,8 +195,9 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   81 to 100 bytes, cannot be read over FTP, and each has the name of a file in the 2026-12-03
   MassIVE update (199.22 GB at those paths in the morning). No file is unaccounted for. Files
   up to 5 MB were compared by SHA-256; larger files by name and size only.
-- The notebooks read from `D:/2022 Multi-Species Standard Study/`. This path is on Lindsay's
-  Windows machine. It does not exist on Ben's Mac.
+- Lindsay's notebooks read from `D:/2022 Multi-Species Standard Study/` (her Windows machine).
+  Now every notebook defaults to repo paths; no code line defaults to `D:/` (checked
+  2026-12-15). The `D:\...mzML` strings that remain are DIA-NN column names.
 
 ### Ben's drive folder `2021 sPRG Material` (checked 2026-12-04)
 - Source: Ben's external drive, folder `2021 sPRG Material` (269 GB, 1,409 files). Inventory:
@@ -246,8 +247,8 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   not contain "PRTC", "7x5" or "-20".
 
 ### Repository
-- `gh api repos/lindsaypino/2024_abrf_sprg` (2026-12-03): visibility "public"; Ben's
-  permissions: pull true, push false.
+- `gh api repos/lindsaypino/2024_abrf_sprg`: visibility "public" (2026-12-03); Ben's
+  permission push true (2026-12-15).
 
 ### Reference
 - Outline Google Doc: `18QJtDgi5L8HefKBkEs1rrhlIS3402VlTWjUlQeZ_ISM`.
@@ -256,7 +257,8 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
 - Figure placeholder deck: `1EmCl5VZGhjlGGun6zTMh0unkcnsr2JbpljRb0r77QSE`.
 
 ## Decisions
-- **Manuscript format:** Markdown on branch `manuscript-draft`. Rejected: write directly in the
+- **Manuscript format:** Markdown in `manuscript/` on `main` (the `manuscript-draft` branch
+  is gone). Rejected: write directly in the
   Google Doc. Reason: the Drive connector cannot make targeted edits, and a full replace breaks
   comment anchors.
 - **Outline stays in Google Docs** as the human-checkable source. Agents do not edit it.
