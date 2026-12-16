@@ -45,7 +45,7 @@ Used by `paper_figures/supp_stability_homogeneity.ipynb`.
 Organizer DIA-NN output for the three site-42 Exploris 480 runs (`42_exploris480_DIA_A/B/C`).
 Read by `fig2_single_dataset_example`, `fig5_homology`, `fig5_homology_saav_helper` and
 `supp_ortholog_abundance` (as `42/DIANN_out/report.pr_matrix.tsv`; `fig5_homology_saav_helper`
-also reads `report.tsv`, which is not here yet; it will be `report.tsv.gz`, read as is by pandas).
+also reads `report.tsv`, stored here as `report.tsv.gz` and read as is by pandas).
 
 ### Source and run
 
@@ -91,9 +91,21 @@ the SHA-256 and size below are for the file as stored in the repo.
 | `validation_report.stats.tsv` | 564 | 2 | `2d8a8ed9c7428fca588db3fc0b8680a95103f222a97c237f77ccaf4d7afcb1c0` |
 | `validation_report.unique_genes_matrix.tsv` | 30914 | 2027 | `6a874cb18e4f343eec254dbd420e708c522790c12b91058b34997e2440eece5b` |
 
+### `report.tsv` (gzipped)
+
+`report.tsv` is stored as `report.tsv.gz` (gzip level 9, Python `gzip`). The .gz holds the source
+bytes without change (CRLF line endings). Decompress it to get the original file.
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `report.tsv` (source, before gzip) | 51680673 | `472c7d83a666bbfc1f92eccdcc70cff4e711730a79d4ef4e697c494224007e25` |
+| `report.tsv.gz` (as stored in the repo) | 13578258 | `0d97d6b7128bd0f2577ceb6ea92ee5b9ffefb72e1928ffa5b02bc7a333fd6621` |
+
+The .gz was checked: it decompresses to the source SHA-256 above.
+
 ### Not here (5 MB or larger)
 
-Source sizes in bytes: `report.tsv` 51680673, `report-first-pass.tsv` 44460128,
+Source sizes in bytes: `report-first-pass.tsv` 44460128,
 `validation_report.tsv` 15775135, `report-lib.tsv` 70660939, `report-lib.tsv.speclib` 6738149,
 `report-empirical-lib.tsv` 93577559, `report-empirical-lib.tsv.speclib` 8795858,
 `report-lib.predicted.speclib` 2407739337. They stay on the local copy.
