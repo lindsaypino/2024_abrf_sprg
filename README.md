@@ -54,11 +54,11 @@ by a README for the paper (`PLAN.md`, final step).
    exists. The outline claim "Reanalysis does not make results exponentially better" cannot be
    tested until Brian's run. The Abstract and Conclusions need it.
 2. **Is the expected human A/C of 15 what is in the tubes?** The organizers' own stability data
-   gives human A/C of about 8 in all batches (`FINDINGS.md`, Site-42 stability). Three
-   participants' own peptide medians reach 13 to 15.5. The draft calls low reported values
-   "compression". If the delivered mix is not 15:1, the main finding changes. Mixing used TIC
-   normalisation of preliminary runs. Ask Lindsay for the mixing records before more Results text
-   uses the word "underestimated". This is a question, not a new analysis.
+   gives human A/C of about 8 in all batches (`FINDINGS.md`, Site-42 stability). The
+   peptide medians of five submissions (four sites) are 13.3 to 15.5. The draft calls low reported values
+   "compression". If the delivered mix is not 15:1, the main finding changes. The mixing records
+   give the design only, with no as-mixed amounts (`FINDINGS.md`, Mixing records). The draft
+   keeps 15 as the expected value and gives the organizer medians next to it. Ben to confirm.
 3. **Outline and data disagree.** The outline concludes "most labs performed well". The data:
    every submission has the right direction; every human A/C is low. "Performed well" needs a
    criterion (authors).
