@@ -68,7 +68,7 @@ by a README for the paper (`PLAN.md`, final step).
 
 **Writing that is unblocked now (no new data needed)**
 - Introduction: the reference lookups are done (`manuscript/refs.md`). Authors check each row, and
-  settle the ratio-compression sentence in the Results. Lindsay is choosing the label-free versus
+  settle the ratio-compression sentence in the Results (marked for Brian). Lindsay is choosing the label-free versus
   labeling reference.
 - Methods: participant-methods paragraph (Table 1 and the nine full appendices); sample
   preparation versus the participant instructions.
@@ -92,6 +92,7 @@ by a README for the paper (`PLAN.md`, final step).
 
 **Brian**
 - Fig 6 EncyclopeDIA reanalysis: outputs go to `data/reanalysis/` (its README says what is needed).
+- Feedback on the ratio-compression claim (HOLE in `manuscript/03_results.md`).
 - DIA-window binning figure for the homology section.
 - Confirm the EncyclopeDIA reanalysis settings in `paper_figures/README.md`.
 - Include the "intentionally bad" DIA-window and single-GPF-fraction data or not.
