@@ -33,5 +33,5 @@ repo file covers it; needs a source or an author).
 | Results | Human and cow share more tryptic peptides than either does with trout | unchecked | Homology supp not yet ported (`PLAN.md`). |
 | Methods | ~25 µg aliquots per vial | match | Participant instructions: "25 μg dried down peptides" per tube. The 2022 planning doc's 20 µg/vial was not used. |
 | Methods | Peptides mixed at the peptide level | match, add detail | Instructions: concentrations "normalized based on total ion current of preliminary LC-MS/MS runs", then mixed. Methods should say TIC-based, not gravimetric. |
-| Methods | Digestion details | add detail | Instructions: S-Trap midi protocol long v4.1, 1 h at 47 °C, bulk grade trypsin. The outline says TPCK-treated Worthington trypsin "following manufacturer guidance". Lindsay to reconcile. |
-| Methods | Spike-ins | open | 2021 planning notes plan PRTC/7x5 in each mix; the instructions and FASTA have none. Ask Lindsay. |
+| Methods | Digestion details | resolved: Worthington trypsin, S-Trap protocol (Lindsay, 2026-12-22) | Instructions: S-Trap midi protocol long v4.1, 1 h at 47 °C, bulk grade trypsin. The outline says TPCK-treated Worthington trypsin "following manufacturer guidance". Lindsay to reconcile. |
+| Methods | Spike-ins | resolved: none (Lindsay, 2026-12-22) | 2021 planning notes plan PRTC/7x5 in each mix; the instructions and FASTA have none. Ask Lindsay. |

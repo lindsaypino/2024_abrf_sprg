@@ -54,8 +54,7 @@ for co-author rounds.
 - [x] Stability and homogeneity supp: `paper_figures/supp_stability_homogeneity.ipynb`.
 - [x] Blind-verify the site-42 stability medians (study-FASTA labels; FINDINGS → Site-42 stability).
 - [ ] Ask Lindsay: what `neg20` and the "initial" exploris480 runs are; is there a −80 °C set?
-- [ ] Ask Lindsay: were PRTC or 7x5 peptides added to the mixes? (Planned in the 2021 notes; not
-      in the participant instructions or the FASTA.)
+- [x] Ask Lindsay: were PRTC or 7x5 peptides added to the mixes? No (FINDINGS → Participant instructions).
 - [x] Homology supp: `paper_figures/supp_homology_overlap.ipynb` (study FASTA; counts blind-verified).
 - [x] Table 1 copied to `tables/`.
 - [ ] Resolve the Table 1 gaps listed in `tables/README.md`.

@@ -78,6 +78,9 @@ do not copy it. It says:
 - "Peptide concentrations were normalized based on total ion current of preliminary LC-MS/MS
   runs. The digests were mixed in prescribed ratios, aliquoted into tubes, and dried down."
 - No spike-in (PRTC or 7x5) is mentioned. The study FASTA has no PRTC or 7x5 entries.
+  Lindsay confirmed (2026-12-22) that none were added.
+- Digestion: Worthington TPCK-treated trypsin; all protein prep followed the S-Trap protocol
+  (Lindsay, 2026-12-22). Protocol version, 47 °C and 1 h come from the instructions.
 - 24 h total instrument time limit. Proteotypic peptides are recommended for quantification.
 - Co-authorship "is dependent on depositing data and providing these detailed manuscript-ready methods."
 
@@ -87,7 +90,7 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   ratio lines equal `design/expected_ratios.tsv` (human 3/45, 3/20, 20/45; cow 5/47, 5/30, 30/47;
   "Min ratio 1:1.5, max ratio 1:15").
 - It plans "+ PRTCs/7by5s (or equivalents)" in each mix. The participant instructions do not
-  mention them.
+  mention them. Lindsay confirmed (2026-12-22, project thread) that no spike-ins were added.
 
 ### Participant-reported ratios (read from file, 15 submissions)
 - Source: `data/justRatios/reported_sample_ratios.tsv` (values as the participants typed them).
