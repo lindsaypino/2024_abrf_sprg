@@ -2,6 +2,37 @@
 
 Newest entry first.
 
+## 2026-12-23 (later): manuscript holes
+- Filled the holes that the repo or a public source can answer. Lindsay settled the 2018 standard
+  count and withdrew the label-free versus labeling citation.
+- Found how sites 01 and 03 summarized their peptides, and a probable log2 error at site 06.
+  A blind verifier recomputed the numbers. Results: `FINDINGS.md` (How reported ratios were summarized).
+- The site 12 example from the outline does not agree with the data. It is a question in `PLAN.md`.
+- Did not touch the holes that the open pull request on the Methods and the SDRF changes.
+
+### Debrief
+1. Least confident: the site 06 reading. The participant can prove it right or wrong.
+2. Unstated assumption: "laboratories" in the Abstract means the reporting sites.
+3. Biggest thing missed: if site 06 is a calculation error, it sets the low end of the reported range.
+4. Could have been better: the study FASTA was not reachable, so the shared-label numbers are
+   still not blind-verified.
+5. Suggest: ask the site 06 participant before the next draft round.
+
+## 2026-12-23: reference lookups
+- Filled the reference holes in the Introduction, Results and Conclusions. Sources, quotes and
+  open checks: `manuscript/refs.md` (Added 2026-12-23).
+- NCBI E-utilities was blocked at first. PubMed page titles and the NCBI PMC open-data bucket
+  replaced it. After access was allowed, all rows were checked with efetch.
+- Two claims do not fully match their sources. The questions are in `PLAN.md`.
+
+### Debrief
+1. Least confident: the 2012 review cited for label-free versus labeling. Its abstract names
+   no method. Read the full text to prove it right or wrong.
+2. Unstated assumption: a classic paper or a review is the preferred citation for a method.
+3. Biggest thing missed: the co-authors may already have preferred references in a library.
+4. Could have been better: ask for E-utilities access before the first lookup.
+5. Suggest: compare `manuscript/refs.md` with a co-author's reference library.
+
 ## 2026-12-15: site-42 DIA-NN output merged
 - Lindsay pushed `add-site42-diann-out`: the site-42 `DIANN_out` files under 5 MB. Blinding grep
   clean (organizer names only). Four SHA-256 values match her README. Fast-forward merged to `main`.

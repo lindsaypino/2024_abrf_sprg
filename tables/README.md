@@ -64,7 +64,7 @@ Table 1 has no A/B key column. Add A/B rows or an A/B note before the paper uses
 
 - Same on both: site 07 "Spectronaut Pulsar v16"; site 10 "Proteome Discoverer v2.5"; site 11 "MetaMorpheus v0.0.320".
 - Site 02, 04: poster says DIANN v1.8. Table 1 gives patch versions (1.8.2b11, 1.8.1). Site 04 and 02 share the poster text but differ in Table 1.
-- Site 14: the poster says EncyclopeDIA. Table 1 says Scaffold DIA. This is a real mismatch, not only a version difference.
+- Site 14: the poster says EncyclopeDIA. Table 1 says Scaffold DIA. The participant's own questionnaire (`data/reported/14/14-generalQuestion.txt`) says "Scaffold DIA v3.3.1", so Table 1 is right.
 
 ### Acquisition method wording
 

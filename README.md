@@ -67,13 +67,13 @@ by a README for the paper (`PLAN.md`, final step).
 5. **Methods texts owed** (table below): sites 14, 41, 12 and the organizer runs (42).
 
 **Writing that is unblocked now (no new data needed)**
-- Introduction: 16 of 19 holes are PubMed lookups (mechanical; `manuscript/refs.md` rules).
+- Introduction: the reference lookups are done (`manuscript/refs.md`). Authors check each row, and
+  settle the ratio-compression sentence in the Results (marked for Brian). Lindsay is choosing the label-free versus
+  labeling reference.
 - Methods: participant-methods paragraph (Table 1 and the nine full appendices); sample
-  preparation versus the participant instructions; analysis of reported results
-  (`data/curation.tsv`); data availability (`REPRODUCE.md`).
+  preparation versus the participant instructions.
 - Results: Fig 3A observations (site 04 saturation, site 12 spread) from the rendered figure;
   a Fig 5 description (Fig 5 now reproduces from the repo; its numbers are Lindsay's, not yet blind-verified).
-- Abstract: extend to 150–250 words with the reported-results sentences.
 - Conclusions, "How do you get the standard?": the NIST successor fish SRM (SRM 1947a) is now
   available (`manuscript/04_conclusions.md`).
 
@@ -92,6 +92,7 @@ by a README for the paper (`PLAN.md`, final step).
 
 **Brian**
 - Fig 6 EncyclopeDIA reanalysis: outputs go to `data/reanalysis/` (its README says what is needed).
+- Feedback on the ratio-compression claim (HOLE in `manuscript/03_results.md`).
 - DIA-window binning figure for the homology section.
 - Confirm the EncyclopeDIA reanalysis settings in `paper_figures/README.md`.
 - Include the "intentionally bad" DIA-window and single-GPF-fraction data or not.
@@ -99,11 +100,11 @@ by a README for the paper (`PLAN.md`, final step).
 **Ben**
 - Review the `[DRAFT PROSE]` in `manuscript/` and keep or cut the passages marked
   "NOT IN OUTLINE BULLETS".
-- Explain why six reported human A/C ratios sit far below the participants' own peptide data
-  (HOLE in `manuscript/03_results.md`; with Lindsay and Brian).
+- Explain the reported human A/C ratios of sites 06 and 10, which sit far below the participants'
+  own peptide data (HOLEs in `manuscript/03_results.md`; with Lindsay and Brian).
 - Authorship decisions.
 - Results and Discussion combined or separate.
-- Fig 1 tube A/C order; Abstract claim about the 2003 standard.
+- Abstract claim about the 2003 standard.
 - Decide the role of sites 05 and 08 (in the paper or not); each one changes the methods owed below.
 
 **Methods needed to publish (by site; details in `FINDINGS.md` → Ben's drive folder)**
@@ -116,7 +117,7 @@ Every site that appears in the paper needs a methods text, organizers included.
 | 01–04, 06, 07, 09–11 | Supplemental methods appendix | Nothing |
 | 05 | Appendix has LC-MS/MS only | Data analysis; needed only if 05 stays in (no results sent) |
 | 12 | Appendix says "Coming"; a separate methods note exists (private repo) | Put the note in the appendix |
-| 14 | None (no appendix; methods docx is the blank template) | All; also the software conflict |
+| 14 | None (no appendix; methods docx is the blank template) | All |
 | 41 | None (appendix says "coming"; methods docx is the blank template) | All |
 | 42 (organizers) | None for the A/B/C and stability acquisitions | LC-MS/MS, DIA-NN and EncyclopeDIA settings (Lindsay) |
 | 08 | None; no results, no questionnaire, not in Table 1 | All, if 08 is in the paper |
@@ -126,7 +127,6 @@ Every site that appears in the paper needs a methods text, organizers included.
 - Site 03 ratios: the ratio table in the site 03 methods document differs from
   `data/reported/03/03-sampleRatios_completed.tsv` (values in `FINDINGS.md`). Which did site 03
   report? (Ben or Lindsay)
-- Site 14 software: the poster says EncyclopeDIA; Table 1 says Scaffold DIA v3.3.1.
 - Site 10 A/B order: the poster has 10A = Fusion; the `fig3` curated map has 10A = QEx.
 - Participant methods supplement: the copy from Ben's drive (2025-02-27) has no Appendix 14;
   the Google Doc version read earlier has "Appendix 14 / Coming". Which version is current?
