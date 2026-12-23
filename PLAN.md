@@ -68,7 +68,7 @@ for co-author rounds.
       `paper_figures/requirements.txt`). Get Lindsay's version and pin it.
 - [x] Deposit the organizer raw files (site-42 A/B/C and stability runs) on MassIVE (update of 2026-12-03; map in `REPRODUCE.md`).
 - [x] MassIVE: remove the 7 unredacted identity files listed in `REPRODUCE.md` (FINDINGS → Data provenance).
-- [ ] Validate the SDRF and add it to `tables/`. Blocked: the outline link (Drive id 1OjVVf8c...) returns "not found" for Ben's account, and Drive search finds no SDRF. Not on Ben's drive. Ask Lindsay.
+- [x] Validate the SDRF and add it to `tables/` (from Lindsay's Drive; checks in `tables/README.md`).
 - [ ] Refresh the printed outputs stored in `supp_participant_demographics.ipynb` (they show the
       6-questionnaire run; the figure file is current). Needs Jupyter.
 
