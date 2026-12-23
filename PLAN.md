@@ -4,7 +4,7 @@
 - **State:** All work is on `main` (public). All 15 curated submissions are in `data/reported/`;
   justRatios, Figs 2–5 and three supps reproduce Lindsay's outputs. Fig 1 and supp drafts are
   done. `manuscript/` has the outline prose plus `[DRAFT PROSE]` for Reported results, method
-  quality, Conclusions and the stability paragraph. 35 HOLE markers remain
+  quality, Conclusions and the stability paragraph. 36 HOLE markers remain
   (`grep -o '\[\[HOLE' manuscript/0*.md`). `REPRODUCE.md` maps every paper input to its location.
   The README "Manuscript status" section is the working plan for collaborators and their agents:
   big holes, unblocked writing, blocking decisions.
@@ -143,7 +143,8 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
 - Which paper compares label-free and labeled quantification (Introduction)? Lindsay is choosing one.
 - Supplementary figure numbers S1 to S6 are provisional: demographics, reported ratios, shared
   labels, homology overlap, ortholog abundance, stability (order of first use in the Results).
-  S1 is not in the text yet; add it to the participant paragraph of the Results.
+  S1 (Results, participant paragraph) and S6 (Methods, stability paragraph) are not in the text
+  yet. Add them after the open Methods and SDRF pull request is merged.
 - Is ratio compression well described for label-free data? The Results say so. One cited abstract
   says that label-free data do not have this bias (`manuscript/refs.md`, RatioCompression2013).
 - Is the Anal Chem paper the published version of the Doellinger preprint in the outline?
