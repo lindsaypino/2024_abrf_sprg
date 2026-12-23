@@ -67,7 +67,8 @@ by a README for the paper (`PLAN.md`, final step).
 5. **Methods texts owed** (table below): sites 14, 41, 12 and the organizer runs (42).
 
 **Writing that is unblocked now (no new data needed)**
-- Introduction: 16 of 19 holes are PubMed lookups (mechanical; `manuscript/refs.md` rules).
+- Introduction: the reference lookups are done (`manuscript/refs.md`). Authors check each row, and
+  settle the 2018 standard count (131 or 147) and the reanalysis citation.
 - Methods: participant-methods paragraph (Table 1 and the nine full appendices); sample
   preparation versus the participant instructions; analysis of reported results
   (`data/curation.tsv`); data availability (`REPRODUCE.md`).

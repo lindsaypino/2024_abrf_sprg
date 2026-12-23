@@ -2,6 +2,19 @@
 
 Newest entry first.
 
+## 2026-12-23: reference lookups
+- Filled the reference holes in the Introduction, Results and Conclusions. Sources, quotes and
+  open checks: `manuscript/refs.md` (Added 2026-12-23).
+- NCBI E-utilities was blocked. PubMed page titles and the NCBI PMC open-data bucket replaced it.
+- Two claims do not match their best source. They stay as HOLEs, and the questions are in `PLAN.md`.
+
+### Debrief
+1. Least confident: the rows marked "Title only". Read each abstract to prove them right or wrong.
+2. Unstated assumption: a classic paper or a review is the preferred citation for a method.
+3. Biggest thing missed: the co-authors may already have preferred references in a library.
+4. Could have been better: access to E-utilities gives DOIs and abstracts in one step.
+5. Suggest: compare `manuscript/refs.md` with a co-author's reference library.
+
 ## 2026-12-15: site-42 DIA-NN output merged
 - Lindsay pushed `add-site42-diann-out`: the site-42 `DIANN_out` files under 5 MB. Blinding grep
   clean (organizer names only). Four SHA-256 values match her README. Fast-forward merged to `main`.
