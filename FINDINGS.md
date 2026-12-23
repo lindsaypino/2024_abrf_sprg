@@ -59,6 +59,10 @@
   The ASMS 2024 poster PDF labels the four stability panels "Room Temperature" (Batch 01, 11,
   06) and "-20 °C" (Batch 06), after storage "for a period of ~6 months". The match to the file
   names `RT` and `neg20` comes from the names and the panel order (`data/site42/README.md`).
+  Lindsay confirmed it (2026-12-22): `RT_01/06/11` are room-temperature batches and `neg20_06` is
+  the −20 °C set. No −80 °C run is in the deposit; Lindsay is not sure one existed. The "initial"
+  runs are the files `42_exploris480_DIA_A/B/C` (same names as the DIA-NN input); their role in
+  the stability design is not confirmed.
 - The poster prints different human A/C medians than this repo: 8.283 (Batch 01), 8.096 (11),
   8.11 (06), 7.453 (-20 °C), against 8.13, 7.93, 7.95 and 7.32 here.
 - Site 42 searched a database with NCBI RefSeq (`XP_`, `YP_`) trout entries. 3,179 of 23,474

@@ -25,7 +25,7 @@ repo file covers it; needs a source or an author).
 | Methods | "two labs collecting both DDA and DIA" | conflict | Table 1: 05 (DDA and DIA), 02 (DDA library), 04 (DDA library), 09 ("DDA also collected"). Count depends on the definition. |
 | Methods | One TMT lab with offline high-pH fractionation on an Eclipse | match (partial) | Table 1 row 12: TMT, 9 fractions, Eclipse. "high-pH" not in Table 1. |
 | Methods | One lab used FAIMS | match | Table 1 row 10. |
-| Methods | Stability/homogeneity: early, middle, late batches; RT, −20 °C, −80 °C | unchecked | Site-42 run names show RT_01/06/11 and neg20_06 only (`bin/02_Stability_homogeneity/02_stability_homogeneity.R`). No −80 °C run name seen. |
+| Methods | Stability/homogeneity: early, middle, late batches; RT, −20 °C, −80 °C | resolved in part: RT and −20 °C confirmed; −80 °C not found (Lindsay, 2026-12-22) | Site-42 run names show RT_01/06/11 and neg20_06 only (`bin/02_Stability_homogeneity/02_stability_homogeneity.R`). No −80 °C run name seen. |
 | Methods | Data availability paragraph | **do not copy** | It gives the private FTP account login. Cite the public deposit MSV000097233 / PXD061455 instead (`AGENTS.md`). |
 | Results | Fold changes span "1.56 - 15" | conflict (rounding) | `design/expected_ratios.tsv`: smallest is bovine B/C 0.6383 (1/0.6383 = 1.567, i.e. 1.57); largest is human A/C 15. |
 | Results | "14 labs across 7 countries returned data" | unchecked | Country is in the private repo only. 14 = Table 1 rows; 10 submissions have reported files in `data/reported/`. Define "returned data". |
