@@ -63,6 +63,10 @@
   the −20 °C set. No −80 °C run is in the deposit; Lindsay is not sure one existed. The "initial"
   runs are the files `42_exploris480_DIA_A/B/C` (same names as the DIA-NN input); their role in
   the stability design is not confirmed.
+- Search settings (metadata table of `230109_RT_01B.mzML.elib`, Lindsay's Drive folder
+  "stability"; SHA-256 `323fac76...792c4c`): EncyclopeDIA 1.12.31, library `humancowtrout.dlib`,
+  ptol/ftol/lftol 10 ppm, trypsin, CID, 5 quantitative peaks (minimum 3), Percolator 3.01 at 0.01,
+  quantify across samples true. One of 15 per-run files was read.
 - The poster prints different human A/C medians than this repo: 8.283 (Batch 01), 8.096 (11),
   8.11 (06), 7.453 (-20 °C), against 8.13, 7.93, 7.95 and 7.32 here.
 - Site 42 searched a database with NCBI RefSeq (`XP_`, `YP_`) trout entries. 3,179 of 23,474
