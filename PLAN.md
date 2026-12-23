@@ -4,7 +4,7 @@
 - **State:** All work is on `main` (public). All 15 curated submissions are in `data/reported/`;
   justRatios, Figs 2–5 and three supps reproduce Lindsay's outputs. Fig 1 and supp drafts are
   done. `manuscript/` has the outline prose plus `[DRAFT PROSE]` for Reported results, method
-  quality, Conclusions and the stability paragraph. 53 HOLE markers remain
+  quality, Conclusions and the stability paragraph. 52 HOLE markers remain
   (`grep -o '\[\[HOLE' manuscript/0*.md`). `REPRODUCE.md` maps every paper input to its location.
   The README "Manuscript status" section is the working plan for collaborators and their agents:
   big holes, unblocked writing, blocking decisions.
@@ -141,7 +141,7 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
   `manuscript/03_results.md`.
 - How many phosphopeptides are in the 2018 sPRG standard? The outline says 147. The sPRG paper on
   it gives a different number (`manuscript/refs.md`, 2018 standard).
-- Which paper shows that a common reanalysis recovers part of the variation between laboratories?
-  The Introduction claims it. The cited review does not show it.
+- Is ratio compression well described for label-free data? The Results say so. One cited abstract
+  says that label-free data do not have this bias (`manuscript/refs.md`, RatioCompression2013).
 - Is the Anal Chem paper the published version of the Doellinger preprint in the outline?
   See `manuscript/refs.md`.

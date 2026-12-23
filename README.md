@@ -68,7 +68,7 @@ by a README for the paper (`PLAN.md`, final step).
 
 **Writing that is unblocked now (no new data needed)**
 - Introduction: the reference lookups are done (`manuscript/refs.md`). Authors check each row, and
-  settle the 2018 standard count (131 or 147) and the reanalysis citation.
+  settle the 2018 standard count (131 or 147) and the ratio-compression sentence in the Results.
 - Methods: participant-methods paragraph (Table 1 and the nine full appendices); sample
   preparation versus the participant instructions; analysis of reported results
   (`data/curation.tsv`); data availability (`REPRODUCE.md`).
