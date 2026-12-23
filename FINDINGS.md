@@ -64,6 +64,12 @@
 - Site 42 searched a database with NCBI RefSeq (`XP_`, `YP_`) trout entries. 3,179 of 23,474
   peptides are not in the study FASTA digest. So trout-unique counts from the study FASTA
   undercount trout for site 42.
+- **Mixing records.** No record of the as-mixed amounts was found. The planning doc "sPRG 2022
+  Whole-Proteome mix" (Drive id `1_4eRlP5-_0Wipsl7F6z8fwT9FmVMk4WQV2Uc0irUJH0`; it also holds a
+  login, do not copy it) gives the design percentages of `design/mixture_design.tsv`. It gives no
+  weights, no measured peptide concentrations and no digestion correction. The "empirical" ratios
+  are the site-42 medians above. No separate record of them exists (Lindsay, 2026-12-23).
+  Search scope: the shared Drive folder, 2026-12-23; not every page of search results was read.
 - The R script's correlation and heatmap block does not run (it uses undefined `col_groups`
   and `mat`). It was not ported.
 

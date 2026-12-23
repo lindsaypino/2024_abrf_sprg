@@ -17,8 +17,8 @@
 - **Identity and authorship:** in the private repo `neely/sprg-2022-private`
   (`ignoreSprgData/confidential/TRUTH.md`). Ben decides authorship and the open conflicts there.
 - **Next action:** Ben cleans the account folder. Ask
-  Lindsay for the mixing records (is the delivered human A/C 15?), the SDRF and the site-42
-  methods. When `report.tsv.gz` arrives, check it and run the SAAV helper (Part A). Any agent may start the unblocked writing in the README list. Chase the methods of sites 14 and
+  Lindsay for the SDRF and the site-42
+  methods. Ben confirms the expected human A/C (Open questions). When `report.tsv.gz` arrives, check it and run the SAAV helper (Part A). Any agent may start the unblocked writing in the README list. Chase the methods of sites 14 and
   41; put the site-12 note into the supplement. Settle the README "Unresolved conflicts".
   Then: Ben reviews the `[DRAFT PROSE]`; Brian runs
   the Fig 6 reanalysis into `data/reanalysis/`.
@@ -131,6 +131,9 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
   and `design/mixture_design.tsv` differ in A/C order (see `poster/README.md`). Confirm the
   design table is correct and only the picture needs the swap.
 - Stability image in the pptx has two panels titled "Batch 06". Which is which?
+- Does 15 stay the expected human A/C, with the organizer medians given next to it? The draft does
+  this (`manuscript/03_results.md`, Stability and homogeneity). The mixing records do not give the
+  as-mixed amounts (FINDINGS → Mixing records). (Ben)
 - What is the exact MassIVE snapshot date to pin?
 - Why do the poster's stability medians differ from the repo's (FINDINGS → Site-42 stability)?
   Lindsay's poster processing would show it.
