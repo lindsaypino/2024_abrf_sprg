@@ -141,10 +141,8 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
 - Why are site 10's reported ratios lower than the medians of its own peptide ratios? HOLE in
   `manuscript/03_results.md`.
 - Which paper compares label-free and labeled quantification (Introduction)? Lindsay is choosing one.
-- Number of sample sets: not recorded (FINDINGS → Sample distribution). Proposed Methods text: sets
-  were handed out at a conference to volunteers, 41 people are on the contact list, and numbers
-  were assigned later. Lindsay or Ben to confirm. Edit the sentence after the open Methods pull
-  request is merged.
+- Number of sample sets: not recorded (FINDINGS → Sample distribution). It stays a HOLE in
+  the Methods for a co-author to fill (Lindsay, 2026-12-23).
 - Supplementary figure numbers S1 to S6 are provisional: demographics, reported ratios, shared
   labels, homology overlap, ortholog abundance, stability (order of first use in the Results).
   S1 (Results, participant paragraph) and S6 (Methods, stability paragraph) are not in the text
