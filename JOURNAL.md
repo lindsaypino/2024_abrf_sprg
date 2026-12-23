@@ -2,6 +2,22 @@
 
 Newest entry first.
 
+## 2026-12-23 (later): manuscript holes
+- Filled the holes that the repo or a public source can answer. Lindsay settled the 2018 standard
+  count and withdrew the label-free versus labeling citation.
+- Found how sites 01 and 03 summarized their peptides, and a probable log2 error at site 06.
+  A blind verifier recomputed the numbers. Results: `FINDINGS.md` (How reported ratios were summarized).
+- The site 12 example from the outline does not agree with the data. It is a question in `PLAN.md`.
+- Did not touch the holes that the open pull request on the Methods and the SDRF changes.
+
+### Debrief
+1. Least confident: the site 06 reading. The participant can prove it right or wrong.
+2. Unstated assumption: "laboratories" in the Abstract means the reporting sites.
+3. Biggest thing missed: if site 06 is a calculation error, it sets the low end of the reported range.
+4. Could have been better: the study FASTA was not reachable, so the shared-label numbers are
+   still not blind-verified.
+5. Suggest: ask the site 06 participant before the next draft round.
+
 ## 2026-12-23: reference lookups
 - Filled the reference holes in the Introduction, Results and Conclusions. Sources, quotes and
   open checks: `manuscript/refs.md` (Added 2026-12-23).

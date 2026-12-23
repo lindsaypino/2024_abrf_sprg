@@ -26,6 +26,18 @@
 - Site 07 human A/C is about 2.6 in both the reported and the recalculated values. The bovine
   and trout values are near expected.
 
+### How reported ratios were summarized
+- Convention for this section: all pepQuant rows with a mapped species; zero counts as a value.
+  Blind-verified 2026-12-23 from `data/reported/` (a verifier recomputed them without the docs).
+- Sites 01 and 03: all 9 reported ratios equal the ratio of summed quantities, after rounding.
+- Sites 02 and 04: the same sum over rows with a value in both samples is close (within 3.3 %)
+  but not equal.
+- Site 06 (log2 quantities): each reported ratio is within 3 % of the ratio of mean log2 values.
+  Only 1 of 9 is equal after rounding. So this is an indication, not proof.
+- Interquartile range of log2(A/C), 13 submissions (no 14B, no 41): site 12 is 1.24 (human, rank
+  3 from narrowest), 0.80 (bovine, rank 3) and 0.19 (trout, rank 1). Site 12 is not a broad one.
+  Rows are not the same unit in all submissions (07 is precursors).
+
 ### Notebook verify-regenerate (repo data, 15 submissions)
 - fig3, fig4, `supp_reported_sample_ratios` and `supp_shared_peptide_labels` run from
   `data/reported/` with default paths and reproduce the outputs recorded in Lindsay's committed
@@ -264,6 +276,8 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
 - **Outline stays in Google Docs** as the human-checkable source. Agents do not edit it.
 - **Citations:** `[PMID:########]` in brackets for now. Rejected: a `.bib` file. Reason: Ben
   wants each reference easy to check by hand.
+- **2018 sPRG standard:** use 131 phosphopeptides, the final count in the published paper
+  (PMID 37657519) (Lindsay, 2026-12-23). Rejected: 147, from the outline and the MassIVE record.
 - **Figure order:** repo order (4 density, 5 homology, 6 reanalysis). Rejected: the outline order
   (4 reported summary, 5 reanalysis, 6 homology). Reason: the repo figures are Lindsay and
   Brian's newer work. Every outline figure item must still exist (main or supp); see the
