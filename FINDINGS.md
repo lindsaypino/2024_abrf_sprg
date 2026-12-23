@@ -59,6 +59,14 @@
   The ASMS 2024 poster PDF labels the four stability panels "Room Temperature" (Batch 01, 11,
   06) and "-20 °C" (Batch 06), after storage "for a period of ~6 months". The match to the file
   names `RT` and `neg20` comes from the names and the panel order (`data/site42/README.md`).
+  Lindsay confirmed it (2026-12-22): `RT_01/06/11` are room-temperature batches and `neg20_06` is
+  the −20 °C set. No −80 °C run is in the deposit; Lindsay is not sure one existed. The "initial"
+  runs are the files `42_exploris480_DIA_A/B/C` (same names as the DIA-NN input); their role in
+  the stability design is not confirmed.
+- Search settings (metadata table of `230109_RT_01B.mzML.elib`, Lindsay's Drive folder
+  "stability"; SHA-256 `323fac76...792c4c`): EncyclopeDIA 1.12.31, library `humancowtrout.dlib`,
+  ptol/ftol/lftol 10 ppm, trypsin, CID, 5 quantitative peaks (minimum 3), Percolator 3.01 at 0.01,
+  quantify across samples true. One of 15 per-run files was read.
 - The poster prints different human A/C medians than this repo: 8.283 (Batch 01), 8.096 (11),
   8.11 (06), 7.453 (-20 °C), against 8.13, 7.93, 7.95 and 7.32 here.
 - Site 42 searched a database with NCBI RefSeq (`XP_`, `YP_`) trout entries. 3,179 of 23,474
@@ -78,6 +86,9 @@ do not copy it. It says:
 - "Peptide concentrations were normalized based on total ion current of preliminary LC-MS/MS
   runs. The digests were mixed in prescribed ratios, aliquoted into tubes, and dried down."
 - No spike-in (PRTC or 7x5) is mentioned. The study FASTA has no PRTC or 7x5 entries.
+  Lindsay confirmed (2026-12-22) that none were added.
+- Digestion: Worthington TPCK-treated trypsin; all protein prep followed the S-Trap protocol
+  (Lindsay, 2026-12-22). Protocol version, 47 °C and 1 h come from the instructions.
 - 24 h total instrument time limit. Proteotypic peptides are recommended for quantification.
 - Co-authorship "is dependent on depositing data and providing these detailed manuscript-ready methods."
 
@@ -87,7 +98,7 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   ratio lines equal `design/expected_ratios.tsv` (human 3/45, 3/20, 20/45; cow 5/47, 5/30, 30/47;
   "Min ratio 1:1.5, max ratio 1:15").
 - It plans "+ PRTCs/7by5s (or equivalents)" in each mix. The participant instructions do not
-  mention them.
+  mention them. Lindsay confirmed (2026-12-22, project thread) that no spike-ins were added.
 
 ### Participant-reported ratios (read from file, 15 submissions)
 - Source: `data/justRatios/reported_sample_ratios.tsv` (values as the participants typed them).

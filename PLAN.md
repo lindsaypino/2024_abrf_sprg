@@ -53,9 +53,9 @@ for co-author rounds.
 - [ ] Fig 6 reanalysis (Brian; Lindsay's machine lacked memory): run the 52-file queue; outputs to `data/reanalysis/` (README there). Then write `fig6_reanalysis.ipynb`.
 - [x] Stability and homogeneity supp: `paper_figures/supp_stability_homogeneity.ipynb`.
 - [x] Blind-verify the site-42 stability medians (study-FASTA labels; FINDINGS → Site-42 stability).
-- [ ] Ask Lindsay: what `neg20` and the "initial" exploris480 runs are; is there a −80 °C set?
-- [ ] Ask Lindsay: were PRTC or 7x5 peptides added to the mixes? (Planned in the 2021 notes; not
-      in the participant instructions or the FASTA.)
+- [x] Ask Lindsay: what `neg20` is; is there a −80 °C set? (FINDINGS → Site-42 stability.)
+- [ ] Ask Lindsay: what the "initial" exploris480 runs represent in the stability design.
+- [x] Ask Lindsay: were PRTC or 7x5 peptides added to the mixes? No (FINDINGS → Participant instructions).
 - [x] Homology supp: `paper_figures/supp_homology_overlap.ipynb` (study FASTA; counts blind-verified).
 - [x] Table 1 copied to `tables/`.
 - [ ] Resolve the Table 1 gaps listed in `tables/README.md`.
@@ -69,7 +69,7 @@ for co-author rounds.
       `paper_figures/requirements.txt`). Get Lindsay's version and pin it.
 - [x] Deposit the organizer raw files (site-42 A/B/C and stability runs) on MassIVE (update of 2026-12-03; map in `REPRODUCE.md`).
 - [x] MassIVE: remove the 7 unredacted identity files listed in `REPRODUCE.md` (FINDINGS → Data provenance).
-- [ ] Validate the SDRF and add it to `tables/`. Blocked: the outline link (Drive id 1OjVVf8c...) returns "not found" for Ben's account, and Drive search finds no SDRF. Not on Ben's drive. Ask Lindsay.
+- [x] Validate the SDRF and add it to `tables/` (from Lindsay's Drive; checks in `tables/README.md`).
 - [ ] Refresh the printed outputs stored in `supp_participant_demographics.ipynb` (they show the
       6-questionnaire run; the figure file is current). Needs Jupyter.
 
