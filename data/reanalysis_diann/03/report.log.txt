@@ -1,0 +1,193 @@
+DIA-NN 1.8.1 (Data-Independent Acquisition by Neural Networks)
+Compiled on Apr 14 2022 15:31:19
+Current date and time: Thu Dec 24 09:10:59 2026
+CPU: AuthenticAMD AMD Ryzen 9 5950X 16-Core Processor
+SIMD instructions: AVX AVX2 FMA SSE4.1 SSE4.2 SSE4a 
+Logical CPU cores: 32
+D:\sprg2022_diann\tools\DIA-NN-1.8.1\DiaNN.exe --f D:\sprg2022_diann\mzml\03\03_fusion_DIA_A_20mzwindow.mzML --f D:\sprg2022_diann\mzml\03\03_fusion_DIA_B_20mzwindow.mzML --f D:\sprg2022_diann\mzml\03\03_fusion_DIA_C_20mzwindow.mzML --lib D:\sprg2022_diann\library\report-lib.predicted.speclib --threads 16 --temp D:\sprg2022_diann\results\03 --verbose 1 --out D:\sprg2022_diann\results\03\report.tsv --qvalue 0.01 --matrices --gen-spec-lib --out-lib D:\sprg2022_diann\results\03\report-empirical-lib.tsv --fasta D:\sprg2022_diann\LakeTrout-Human-Cow-Contaminants-sPRG2022.fasta --min-fr-mz 200 --max-fr-mz 1800 --cut K*,R* --missed-cleavages 1 --min-pep-len 7 --max-pep-len 30 --min-pr-mz 400 --max-pr-mz 1000 --min-pr-charge 2 --max-pr-charge 4 --unimod4 --var-mods 1 --var-mod UniMod:35,15.994915,M --reanalyse --relaxed-prot-inf --smart-profiling --peak-center --no-ifs-removal 
+
+Thread number set to 16
+Output will be filtered at 0.01 FDR
+Precursor/protein x samples expression level matrices will be saved along with the main report
+A spectral library will be generated
+Min fragment m/z set to 200
+Max fragment m/z set to 1800
+In silico digest will involve cuts at K*,R*
+Maximum number of missed cleavages set to 1
+Min peptide length set to 7
+Max peptide length set to 30
+Min precursor m/z set to 400
+Max precursor m/z set to 1000
+Min precursor charge set to 2
+Max precursor charge set to 4
+Cysteine carbamidomethylation enabled as a fixed modification
+Maximum number of variable modifications set to 1
+Modification UniMod:35 with mass delta 15.9949 at M will be considered as variable
+A spectral library will be created from the DIA runs and used to reanalyse them; .quant files will only be saved to disk during the first step
+Highly heuristic protein grouping will be used, to reduce the number of protein groups obtained; this mode is recommended for benchmarking protein ID numbers; use with caution for anything else
+When generating a spectral library, in silico predicted spectra will be retained if deemed more reliable than experimental ones
+Fixed-width center of each elution peak will be used for quantification
+Interference removal from fragment elution curves disabled
+DIA-NN will optimise the mass accuracy automatically using the first run in the experiment. This is useful primarily for quick initial analyses, when it is not yet known which mass accuracy setting works best for a particular acquisition scheme.
+
+3 files will be processed
+[0:00] Loading spectral library D:\sprg2022_diann\library\report-lib.predicted.speclib
+[0:07] Library annotated with sequence database(s): D:\sprg2022_diann\LakeTrout-Human-Cow-Contaminants-sPRG2022.fasta
+[0:09] Spectral library loaded: 80201 protein isoforms, 160000 protein groups and 8443247 precursors in 4565353 elution groups.
+[0:09] Loading protein annotations from FASTA D:\sprg2022_diann\LakeTrout-Human-Cow-Contaminants-sPRG2022.fasta
+[0:11] Annotating library proteins with information from the FASTA database
+[0:11] Gene names missing for some isoforms
+[0:11] Library contains 80201 proteins, and 48922 genes
+[0:11] Initialising library
+
+[0:15] First pass: generating a spectral library from DIA data
+[0:15] File #1/3
+[0:15] Loading run D:\sprg2022_diann\mzml\03\03_fusion_DIA_A_20mzwindow.mzML
+[0:44] 8443232 library precursors are potentially detectable
+[0:45] Processing...
+[6:21] RT window set to 7.62223
+[6:21] Peak width: 5.564
+[6:21] Scan window radius set to 12
+[6:22] Recommended MS1 mass accuracy setting: 4.58747 ppm
+[15:28] Optimised mass accuracy: 11.454 ppm
+[22:08] Removing low confidence identifications
+[22:08] Removing interfering precursors
+[22:10] Training neural networks: 26518 targets, 19420 decoys
+[22:12] Number of IDs at 0.01 FDR: 10900
+[22:12] Calculating protein q-values
+[22:13] Number of genes identified at 1% FDR: 1577 (precursor-level), 1391 (protein-level) (inference performed using proteotypic peptides only)
+[22:13] Quantification
+[22:14] Quantification information saved to D:\sprg2022_diann\results\03/D__sprg2022_diann_mzml_03_03_fusion_DIA_A_20mzwindow_mzML.quant.
+
+[22:15] File #2/3
+[22:15] Loading run D:\sprg2022_diann\mzml\03\03_fusion_DIA_B_20mzwindow.mzML
+[22:46] 8443232 library precursors are potentially detectable
+[22:47] Processing...
+[27:55] RT window set to 7.88218
+[27:56] Recommended MS1 mass accuracy setting: 5.211 ppm
+[34:07] Removing low confidence identifications
+[34:07] Removing interfering precursors
+[34:09] Training neural networks: 29022 targets, 20939 decoys
+[34:10] Number of IDs at 0.01 FDR: 11645
+[34:10] Calculating protein q-values
+[34:11] Number of genes identified at 1% FDR: 1622 (precursor-level), 1358 (protein-level) (inference performed using proteotypic peptides only)
+[34:12] Quantification
+[34:12] Quantification information saved to D:\sprg2022_diann\results\03/D__sprg2022_diann_mzml_03_03_fusion_DIA_B_20mzwindow_mzML.quant.
+
+[34:13] File #3/3
+[34:13] Loading run D:\sprg2022_diann\mzml\03\03_fusion_DIA_C_20mzwindow.mzML
+[34:34] 8443232 library precursors are potentially detectable
+[34:35] Processing...
+[39:56] RT window set to 7.87513
+[39:57] Recommended MS1 mass accuracy setting: 5.09317 ppm
+[46:14] Removing low confidence identifications
+[46:15] Removing interfering precursors
+[46:16] Training neural networks: 26564 targets, 19354 decoys
+[46:18] Number of IDs at 0.01 FDR: 10936
+[46:18] Calculating protein q-values
+[46:19] Number of genes identified at 1% FDR: 1682 (precursor-level), 1342 (protein-level) (inference performed using proteotypic peptides only)
+[46:19] Quantification
+[46:20] Quantification information saved to D:\sprg2022_diann\results\03/D__sprg2022_diann_mzml_03_03_fusion_DIA_C_20mzwindow_mzML.quant.
+
+[46:20] Cross-run analysis
+[46:20] Reading quantification information: 3 files
+[46:20] Quantifying peptides
+[46:21] Assembling protein groups
+[46:27] Quantifying proteins
+[46:27] Calculating q-values for protein and gene groups
+[46:27] Calculating global q-values for protein and gene groups
+[46:27] Writing report
+[46:29] Report saved to D:\sprg2022_diann\results\03\report-first-pass.tsv.
+[46:29] Saving precursor levels matrix
+[46:29] Precursor levels matrix (1% precursor and protein group FDR) saved to D:\sprg2022_diann\results\03\report-first-pass.pr_matrix.tsv.
+[46:29] Saving protein group levels matrix
+[46:29] Protein group levels matrix (1% precursor FDR and protein group FDR) saved to D:\sprg2022_diann\results\03\report-first-pass.pg_matrix.tsv.
+[46:29] Saving gene group levels matrix
+[46:29] Gene groups levels matrix (1% precursor FDR and protein group FDR) saved to D:\sprg2022_diann\results\03\report-first-pass.gg_matrix.tsv.
+[46:29] Saving unique genes levels matrix
+[46:29] Unique genes levels matrix (1% precursor FDR and protein group FDR) saved to D:\sprg2022_diann\results\03\report-first-pass.unique_genes_matrix.tsv.
+[46:29] Stats report saved to D:\sprg2022_diann\results\03\report-first-pass.stats.tsv
+[46:29] Generating spectral library:
+[46:29] 15441 precursors passing the FDR threshold are to be extracted
+[46:29] Loading run D:\sprg2022_diann\mzml\03\03_fusion_DIA_A_20mzwindow.mzML
+[46:51] 8443232 library precursors are potentially detectable
+[46:52] 2702 spectra added to the library
+[46:52] Loading run D:\sprg2022_diann\mzml\03\03_fusion_DIA_B_20mzwindow.mzML
+[47:08] 8443232 library precursors are potentially detectable
+[47:09] 1882 spectra added to the library
+[47:09] Loading run D:\sprg2022_diann\mzml\03\03_fusion_DIA_C_20mzwindow.mzML
+[47:25] 8443232 library precursors are potentially detectable
+[47:26] 1494 spectra added to the library
+[47:26] Saving spectral library to D:\sprg2022_diann\results\03\report-empirical-lib.tsv
+[47:27] 15441 precursors saved
+[47:27] Loading the generated library and saving it in the .speclib format
+[47:27] Loading spectral library D:\sprg2022_diann\results\03\report-empirical-lib.tsv
+[47:28] Spectral library loaded: 7613 protein isoforms, 5340 protein groups and 15441 precursors in 14303 elution groups.
+[47:28] Loading protein annotations from FASTA D:\sprg2022_diann\LakeTrout-Human-Cow-Contaminants-sPRG2022.fasta
+[47:30] Gene names missing for some isoforms
+[47:30] Library contains 7613 proteins, and 4385 genes
+[47:30] Saving the library to D:\sprg2022_diann\results\03\report-empirical-lib.tsv.speclib
+
+[47:34] Second pass: using the newly created spectral library to reanalyse the data
+[47:34] File #1/3
+[47:34] Loading run D:\sprg2022_diann\mzml\03\03_fusion_DIA_A_20mzwindow.mzML
+[47:50] 15441 library precursors are potentially detectable
+[47:50] Processing...
+[47:50] RT window set to 1.99838
+[47:50] Recommended MS1 mass accuracy setting: 5.58781 ppm
+[47:51] Removing low confidence identifications
+[47:51] Removing interfering precursors
+[47:51] Training neural networks: 13495 targets, 4702 decoys
+[47:51] Number of IDs at 0.01 FDR: 12615
+[47:51] Calculating protein q-values
+[47:51] Number of genes identified at 1% FDR: 1748 (precursor-level), 1146 (protein-level) (inference performed using proteotypic peptides only)
+[47:51] Quantification
+
+[47:52] File #2/3
+[47:52] Loading run D:\sprg2022_diann\mzml\03\03_fusion_DIA_B_20mzwindow.mzML
+[48:07] 15441 library precursors are potentially detectable
+[48:07] Processing...
+[48:08] RT window set to 2.04082
+[48:08] Recommended MS1 mass accuracy setting: 5.73051 ppm
+[48:09] Removing low confidence identifications
+[48:09] Removing interfering precursors
+[48:09] Training neural networks: 14949 targets, 5140 decoys
+[48:09] Number of IDs at 0.01 FDR: 14620
+[48:09] Calculating protein q-values
+[48:09] Number of genes identified at 1% FDR: 1897 (precursor-level), 1333 (protein-level) (inference performed using proteotypic peptides only)
+[48:09] Quantification
+
+[48:10] File #3/3
+[48:10] Loading run D:\sprg2022_diann\mzml\03\03_fusion_DIA_C_20mzwindow.mzML
+[48:25] 15441 library precursors are potentially detectable
+[48:25] Processing...
+[48:26] RT window set to 2.06192
+[48:26] Recommended MS1 mass accuracy setting: 5.50537 ppm
+[48:26] Removing low confidence identifications
+[48:26] Removing interfering precursors
+[48:26] Training neural networks: 13376 targets, 5153 decoys
+[48:27] Number of IDs at 0.01 FDR: 12306
+[48:27] Calculating protein q-values
+[48:27] Number of genes identified at 1% FDR: 1770 (precursor-level), 1223 (protein-level) (inference performed using proteotypic peptides only)
+[48:27] Quantification
+
+[48:27] Cross-run analysis
+[48:27] Reading quantification information: 3 files
+[48:27] Quantifying peptides
+[48:28] Quantifying proteins
+[48:28] Calculating q-values for protein and gene groups
+[48:28] Calculating global q-values for protein and gene groups
+[48:28] Writing report
+[48:30] Report saved to D:\sprg2022_diann\results\03\report.tsv.
+[48:30] Saving precursor levels matrix
+[48:30] Precursor levels matrix (1% precursor and protein group FDR) saved to D:\sprg2022_diann\results\03\report.pr_matrix.tsv.
+[48:30] Saving protein group levels matrix
+[48:30] Protein group levels matrix (1% precursor FDR and protein group FDR) saved to D:\sprg2022_diann\results\03\report.pg_matrix.tsv.
+[48:30] Saving gene group levels matrix
+[48:30] Gene groups levels matrix (1% precursor FDR and protein group FDR) saved to D:\sprg2022_diann\results\03\report.gg_matrix.tsv.
+[48:30] Saving unique genes levels matrix
+[48:30] Unique genes levels matrix (1% precursor FDR and protein group FDR) saved to D:\sprg2022_diann\results\03\report.unique_genes_matrix.tsv.
+[48:30] Stats report saved to D:\sprg2022_diann\results\03\report.stats.tsv
+
+Finished
+
