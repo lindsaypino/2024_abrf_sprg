@@ -106,6 +106,10 @@ by a README for the paper (`PLAN.md`, final step).
 - Fig 1 tube A/C order; Abstract claim about the 2003 standard.
 - Decide the role of sites 05 and 08 (in the paper or not); each one changes the methods owed below.
 
+**All authors**
+- Add your own generative AI use (tool and purpose) to the declaration at the end of
+  `manuscript/02_methods.md`, or confirm that you used none.
+
 **Methods needed to publish (by site; details in `FINDINGS.md` → Ben's drive folder)**
 Full per-site status (raw data, questionnaire, results, figures, Table 1, methods):
 `data/site_status.tsv`, made by `tools/site_status.py`. Internal working table, not for the paper.
