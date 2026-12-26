@@ -31,3 +31,6 @@ DRAFT NOTES (delete before submission)
 
 **Data and code availability.** All raw data are available on MassIVE (MSV000097233) and ProteomeXchange (PXD061455). Code to reproduce figures is available on GitHub at https://github.com/lindsaypino/2024_abrf_sprg. [[HOLE: participant reported files and organizer search outputs are in the GitHub repository (data/). The organizer raw files (site-42 A/B/C and stability runs, about 0.5 GB each) are not on public MassIVE; they must be deposited before submission]]
 <!-- Edit: replaced the FTP login with the public accessions (AGENTS.md pins MSV000097233 / PXD061455). -->
+
+**Declaration of generative AI use.** During the preparation of this work, the authors used Claude (Anthropic) [[HOLE: other generative AI tools used, if any, and model versions; all authors]] to draft and edit parts of the manuscript text, to improve its language and readability, and to help write and refine the code used for data analysis and figures. After using these tools, the authors reviewed and edited the content as needed and take full responsibility for the content of the published article.
+<!-- Not in the outline. Placed in Methods because the journal asks for LLM use to be documented there (JOURNAL_RULES.md, "LLM use"). All authors must confirm the list of tools and uses before submission. -->
