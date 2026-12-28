@@ -14,6 +14,19 @@ Newest entry first.
 3. Biggest thing missed: the figure covers Orbitrap data only until sites 01 and 04 are searched.
 4. Could have been better: test the memory need of the largest file before the full download.
 5. Suggest: get a computer with more memory for the two timsTOF sites.
+## 2026-12-28: organizer ratios depend on the search
+- Ben asked on the pull request if the organizer human A/C of about 8 is a property of the mix.
+  It is not only that. The two searches of the same files disagree. Results: `FINDINGS.md`
+  (Site-42 stability). The Results and Conclusions drafts now name the data and the search.
+
+### Debrief
+1. Least confident: why the EncyclopeDIA-only peptides have low ratios. Raw signal in sample C at
+   those peptides would show it.
+2. Unstated assumption: the "initial" files are the same in both searches. File names are equal.
+3. Biggest thing missed: the first draft compared one search with the design and did not check the
+   DIA-NN output that was already in the repo.
+4. Could have been better: check every organizer dataset before a Conclusions claim.
+5. Suggest: name the search next to every organizer ratio.
 
 ## 2026-12-28: one set of terms, and the open pull requests
 - Merged PRs 6, 7, 9 and 10. PR 8 stays open with a question to Lindsay on the organizer ratio.
