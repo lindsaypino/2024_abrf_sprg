@@ -362,10 +362,8 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
     (`data/justRatios/recalculated_ratios.tsv`).
   - The organizer values of 7.1 to 8.1 come from the EncyclopeDIA search. The same three "initial"
     files give 7.14 there and 14.0 with DIA-NN. So they are not evidence of a different mix.
-  - Limit: the amounts that went into the tubes were not recorded, as far as we know. The paper
-    says this once, as a limitation. Lindsay mixed the samples (Ben, 2026-12-28), so she is the
-    source for this. She is asked on PR #8.
-  - Reopen only if a mixing record with measured amounts is found. Rejected: a measured
+  - Lindsay mixed the samples (Ben, 2026-12-28). Do not ask her for proof of the mix.
+  - Rejected: a measured
     organizer value as the expected ratio, because it changes with the search.
 - **Participants and data (Ben, 2026-12-28).** Use these terms and counts everywhere:
   - Participating laboratory: returned raw data or results. 13.

@@ -48,8 +48,8 @@ other code, with I and L treated as equal, gives 52 to 75% and 9.5 to 18.0.
 - 02, 04, 07A, 07B and 09 show a second group of human peptides near a ratio of 1 (cause B).
 
 ## 4. Check before you write
-- The AI draft says that site 09 is the most compressed for both species. Wrong: site 06 is (1.12 and 0.88).
-- The AI draft calls the errors "consistently compressed". True for A/C only (section 1).
+- The most compressed submission is 06 (human 1.12, bovine 0.88), not 09. Corrected in the draft.
+- "Compressed" is true for all 15 in A/C only (section 1). Corrected in the draft.
 - Saturation at site 04 (outline): not clear in A/C. The human-only median still rises toward 15 at the highest abundance. Whoever saw it must say where.
 - Is ratio compression "well described" for label-free data? Brian. Causes A and B may explain most of it without that claim.
 - What counts as "performed well"? Within 2-fold gives 5 of 15 (human) and 7 of 15 (bovine), as an example only.
