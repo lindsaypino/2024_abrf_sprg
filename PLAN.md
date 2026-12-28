@@ -106,14 +106,17 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
   reanalysis result must be reported against that sentence; do not reframe it.
 
 ## Open questions
-- Site 08: 33 runs (June 2026) are on public MassIVE (`REPRODUCE.md`). Site 08 has no results,
-  no methods and no Table 1 row. Its role (participant, organizer data, reanalysis input or
-  not used) is open. Ask Brian.
-- Site 06: did the participant divide log2 values? The reported ratios look like it (FINDINGS →
-  How reported ratios were summarized). Ask the participant before the Results say so. (Ben)
-- Site 12: the outline names it as the example of a broad ratio spread. The data do not agree
-  (FINDINGS, same section). Name another site or cut the example. (authors)
-- Does the Abstract count labs as the 12 reporting sites? The outline says 14 labs in 7 countries. (Ben)
+- **Sites 08 and 13: participant data or only "data"? (Ask Brian.)** Site 08 has 33 runs (June
+  2026) on public MassIVE (`REPRODUCE.md`), but no results, no methods and no Table 1 row. No
+  figure uses the runs. Site 13 sent nothing. Ask: who acquired the site 08 runs, how many data
+  sets are they, and is site 13 only an unused ID? Proposed rule (Ben): a site with no reported
+  ratios is not in the participant results. Its runs are only "data". The manuscript does not
+  mention site 08 until this is settled.
+- Which data sets enter the reanalysis (Fig 6)? The scope is all deposited A/B/C raw data without
+  the site-42 homogeneity and stability runs (FINDINGS → Decisions). Do the site-42 A/B/C runs
+  stay in Fig 6? Does site 05 enter? State why any data set is left out.
+- Do the demographics counts include the organizer row? The figure counts all 14 Table 1 rows,
+  but there are 13 participating laboratories. A change needs a new render. (Ben)
 - Site 12: its methods note also names FAIMS. The Methods text says that one participant used it.
   Check. (Ben)
 - Methods still owed (table in `README.md`): 14 and 41 (none), 12 (note on Ben's drive, not yet
@@ -122,8 +125,8 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
 - Data and document conflicts (site 03 ratios, site 10 A/B order, supplement
   version): listed in `README.md` → Unresolved conflicts.
 - Site 03: supplement appendix is full, but Table 1 says "docx = template".
-- Site 05: lab unconfirmed. It is out of the reported view (no results; FINDINGS → Ben's drive
-  folder). Does it enter the reanalysis? Does Table 1 keep its row? (Ben)
+- Site 05: its data-analysis methods are missing. It is a participating laboratory with raw data
+  only (FINDINGS → Decisions).
 - Site 12: `12_Method.txt` (Ben's drive) names the search software. Table 1 says "not reported".
   Update Table 1 from it? (Ben)
 - Four participant files are only in the private repo (copied from Ben's drive; not in this

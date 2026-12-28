@@ -40,7 +40,7 @@ by a README for the paper (`PLAN.md`, final step).
 | Part | Figures | Prose | State |
 |---|---|---|---|
 | Design (Fig 1) | drawn; tube A/C order unconfirmed | outline text | nearly done |
-| Participant approaches | Table 1, demographics supp | one paragraph | blocked: what counts as a lab |
+| Participant approaches | Table 1, demographics supp | one paragraph | counts settled (13 laboratories; 12 reported 15 result sets); site 08 open |
 | Reported results (Figs 3, 4, supp) | reproduce from `data/reported/` (15 submissions; numbers blind-verified) | draft prose | strongest part |
 | Fig 2 (single-dataset example) | reproduces from `data/site42/DIANN_out/` | none | figure only |
 | Reanalysis (Fig 6) | none | none | **empty** |
@@ -78,7 +78,7 @@ by a README for the paper (`PLAN.md`, final step).
   available (`manuscript/04_conclusions.md`).
 
 **Decisions that block writing (Ben)**
-- What counts as a lab or submission (sites 05, 08, 42). This sets "14 labs across 7 countries".
+- The role of site 08 (ask Brian; `PLAN.md`). The other counts are settled: `FINDINGS.md` → Decisions (Participants and data).
 - Results and Discussion combined or separate.
 - The criterion for "performed well".
 - Keep or cut the `[DRAFT PROSE]` passages marked "NOT IN OUTLINE BULLETS".
@@ -100,12 +100,12 @@ by a README for the paper (`PLAN.md`, final step).
 **Ben**
 - Review the `[DRAFT PROSE]` in `manuscript/` and keep or cut the passages marked
   "NOT IN OUTLINE BULLETS".
-- Explain the reported human A/C ratios of sites 06 and 10, which sit far below the participants'
-  own peptide data (HOLEs in `manuscript/03_results.md`; with Lindsay and Brian).
+- Explain the reported human A/C ratios of site 10, which sit far below the participant's
+  own peptide data (HOLE in `manuscript/03_results.md`; with Lindsay and Brian).
 - Authorship decisions.
 - Results and Discussion combined or separate.
 - Abstract claim about the 2003 standard.
-- Decide the role of sites 05 and 08 (in the paper or not); each one changes the methods owed below.
+- Ask Brian about site 08 (participant data or only "data"); the answer changes the methods owed below.
 
 **Methods needed to publish (by site; details in `FINDINGS.md` → Ben's drive folder)**
 Full per-site status (raw data, questionnaire, results, figures, Table 1, methods):
