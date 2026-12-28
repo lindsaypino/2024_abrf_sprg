@@ -153,8 +153,6 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
   It stays a HOLE in the Methods, if a co-author has it.
 - Supplementary figure numbers S1 to S6 are provisional: demographics, reported ratios, shared
   labels, homology overlap, ortholog abundance, stability (order of first use in the Results).
-  S1 (Results, participant paragraph) and S6 (Methods, stability paragraph) are not in the text
-  yet. That pull request is merged, so they can be added.
 - Is ratio compression well described for label-free data? The Results say so. One cited abstract
   says that label-free data do not have this bias (`manuscript/refs.md`, RatioCompression2013).
   Marked in the Results for Brian's feedback (Lindsay, 2026-12-23).
