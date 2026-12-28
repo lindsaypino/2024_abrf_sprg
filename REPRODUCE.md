@@ -27,7 +27,7 @@ Facts come from listings and checksums made on 2026-12-03 (commands at the end).
 | Fig 2, Fig 5, `fig5_homology_saav_helper`, `supp_ortholog_abundance` | Organizer DIA-NN output `42/DIANN_out/report.pr_matrix.tsv` | GH `data/site42/DIANN_out/` (files under 5 MB; SHA-256 in `data/site42/README.md`). Not in MV, MV-U, the account folder or DRV (2026-12-04). `report.tsv` (for `fig5_homology_saav_helper`) is not in GH yet; it will be committed as `report.tsv.gz` | Lindsay |
 | Fig 6 (reanalysis) | Raw files of all submissions and site 42 | MV `raw/` (participants); MV-U `raw/` (site 42) | Byte size vs account listing |
 | Fig 6 (reanalysis) | Reanalysis output | GH `data/reanalysis/` (slot; empty) | Brian |
-| Methods (SDRF) | `sPRG2022_participants_sdrf.tsv` | **NOT FOUND** (outline link not reachable; not in DRV, 2026-12-04) | Lindsay |
+| Methods (SDRF) | `sPRG2022_participants_sdrf.tsv` | GH `tables/sPRG2022_participants_sdrf.tsv` (source and checks: `tables/README.md`) | Lindsay |
 | Methods (instructions) | Participant instructions docx | MV `methods/` | Holds the FTP login; do not copy it |
 | Methods (participant search settings) | Parameter files (sites 01, 02, 04, 11) | MV `search/`; site 11 also MV-U `search/` | — |
 | Authorship, identities | Site key, author list, original questionnaires and methods docx | PRIV `sources/`; methods for 01–06 and 12 from DRV in PRIV `sources/drive_2021_sPRG_Material/` | PRIV `TRUTH.md`; SHA-256 in PRIV `notes/drive_2021_sPRG_Material_copies.tsv` |

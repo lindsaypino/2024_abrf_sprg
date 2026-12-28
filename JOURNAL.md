@@ -16,6 +16,21 @@ Newest entry first.
 4. Could have been better: check every organizer dataset before a Conclusions claim.
 5. Suggest: name the search next to every organizer ratio.
 
+## 2026-12-28: one set of terms, and the open pull requests
+- Merged PRs 6, 7, 9 and 10. PR 8 stays open with a question to Lindsay on the organizer ratio.
+- Settled the terms and counts for participants (`FINDINGS.md`, Decisions). Re-rendered the
+  demographics supp for the 13 laboratories. Its reader had missed one questionnaire.
+- Listed the AI-written text by section (`PLAN.md`, Part B). The tags had not marked all of it.
+
+### Debrief
+1. Least confident: the list of AI-written text comes from the notes in each file. The authors
+   can check it against the outline Google Doc.
+2. Unstated assumption: "all the data" for the reanalysis includes the site-42 A/B/C runs. Ben
+   then confirmed that they stay in Fig 6.
+3. Biggest thing missed: untagged agent prose looked like author text since the first draft.
+4. Could have been better: tag every agent paragraph, not only the first of a section.
+5. Suggest: settle the use of AI-written text before more prose is edited.
+
 ## 2026-12-23 (later): manuscript holes
 - Filled the holes that the repo or a public source can answer. Lindsay settled the 2018 standard
   count and withdrew the label-free versus labeling citation.

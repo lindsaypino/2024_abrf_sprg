@@ -40,7 +40,7 @@ by a README for the paper (`PLAN.md`, final step).
 | Part | Figures | Prose | State |
 |---|---|---|---|
 | Design (Fig 1) | drawn; tube A/C order unconfirmed | outline text | nearly done |
-| Participant approaches | Table 1, demographics supp | one paragraph | blocked: what counts as a lab |
+| Participant approaches | Table 1, demographics supp | one paragraph | counts settled (13 laboratories; 12 reported 15 result sets); site 08 open |
 | Reported results (Figs 3, 4, supp) | reproduce from `data/reported/` (15 submissions; numbers blind-verified) | draft prose | strongest part |
 | Fig 2 (single-dataset example) | reproduces from `data/site42/DIANN_out/` | none | figure only |
 | Reanalysis (Fig 6) | none | none | **empty** |
@@ -53,13 +53,8 @@ by a README for the paper (`PLAN.md`, final step).
 1. **No reanalysis.** The study has two views: reported and reanalysis. Only the reported view
    exists. The outline claim "Reanalysis does not make results exponentially better" cannot be
    tested until Brian's run. The Abstract and Conclusions need it.
-2. **Is the expected human A/C of 15 what is in the tubes?** The organizers' own stability data
-   gives human A/C of about 8 with EncyclopeDIA, but the initial runs give 7.1 with EncyclopeDIA
-   and 14.0 with DIA-NN (`FINDINGS.md`, Site-42 stability). So the search explains most of the gap. The
-   peptide medians of five submissions (four sites) are 13.3 to 15.5. The draft calls low reported values
-   "compression". If the delivered mix is not 15:1, the main finding changes. The mixing records
-   give the design only, with no as-mixed amounts (`FINDINGS.md`, Mixing records). The draft
-   keeps 15 as the expected value and gives the organizer medians next to it. Ben to confirm.
+2. **Settled: the expected human A/C is 15**, the design ratio (`FINDINGS.md` → Decisions, locked).
+   The as-mixed amounts were not recorded, as far as we know. The paper says so as a limitation.
 3. **Outline and data disagree.** The outline concludes "most labs performed well". The data:
    every submission has the right direction; every human A/C is low. "Performed well" needs a
    criterion (authors).
@@ -79,15 +74,13 @@ by a README for the paper (`PLAN.md`, final step).
   available (`manuscript/04_conclusions.md`).
 
 **Decisions that block writing (Ben)**
-- What counts as a lab or submission (sites 05, 08, 42). This sets "14 labs across 7 countries".
+- The role of site 08 (ask Brian; `PLAN.md`). The other counts are settled: `FINDINGS.md` → Decisions (Participants and data).
 - Results and Discussion combined or separate.
 - The criterion for "performed well".
 - Keep or cut the `[DRAFT PROSE]` passages marked "NOT IN OUTLINE BULLETS".
 
 ## To do (details and status in `PLAN.md`)
 **Lindsay**
-- Organizer DIA-NN `report.tsv` as `report.tsv.gz` (only the SAAV helper reads it).
-- Mixing records: is the delivered human A/C 15? (Big hole 2.)
 - Methods details: trypsin and digestion protocol, PRTC/7x5 spike-ins (added or not), the
   stability runs (neg20, "initial", any −80 °C set), DIA-NN version and settings.
 
@@ -99,14 +92,18 @@ by a README for the paper (`PLAN.md`, final step).
 - Include the "intentionally bad" DIA-window and single-GPF-fraction data or not.
 
 **Ben**
-- Review the `[DRAFT PROSE]` in `manuscript/` and keep or cut the passages marked
+- Decide on the AI-written text in `manuscript/` (list in `PLAN.md`, Part B), and keep or cut the passages marked
   "NOT IN OUTLINE BULLETS".
-- Explain the reported human A/C ratios of sites 06 and 10, which sit far below the participants'
-  own peptide data (HOLEs in `manuscript/03_results.md`; with Lindsay and Brian).
+- Explain the reported human A/C ratios of site 10, which sit far below the participant's
+  own peptide data (HOLE in `manuscript/03_results.md`; with Lindsay and Brian).
 - Authorship decisions.
 - Results and Discussion combined or separate.
 - Abstract claim about the 2003 standard.
-- Decide the role of sites 05 and 08 (in the paper or not); each one changes the methods owed below.
+- Ask Brian about site 08 (participant data or only "data"); the answer changes the methods owed below.
+
+**All authors**
+- Add your own generative AI use (tool and purpose) to the declaration at the end of
+  `manuscript/02_methods.md`, or confirm that you used none.
 
 **Methods needed to publish (by site; details in `FINDINGS.md` → Ben's drive folder)**
 Full per-site status (raw data, questionnaire, results, figures, Table 1, methods):
@@ -134,5 +131,6 @@ Every site that appears in the paper needs a methods text, organizers included.
 
 **Writing**
 - `manuscript/` has the outline prose in section files with `[[HOLE: ...]]` markers. Draft
-  prose (tagged `[DRAFT PROSE]`) covers reported results, method quality and conclusions.
+  prose covers most sections. It is AI-written proposal text, for the authors to replace with
+  their own. `[DRAFT PROSE]` marks only part of it; the full list is in `PLAN.md`, Part B.
   What is unblocked now: see "Writing that is unblocked now" above.

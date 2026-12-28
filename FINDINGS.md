@@ -45,7 +45,10 @@
 - Sites 02 and 04: the same sum over rows with a value in both samples is close (within 3.3 %)
   but not equal.
 - Site 06 (log2 quantities): each reported ratio is within 3 % of the ratio of mean log2 values.
-  Only 1 of 9 is equal after rounding. So this is an indication, not proof.
+  Only 1 of 9 is equal after rounding. So this is an indication, not proof. Every summary of linear
+  quantities that was tried (sum, mean, median, geometric mean) is wrong by more than 4-fold for at
+  least one ratio. The methods text says that intensities "were divided" and names no log scale.
+  The Results say "consistent with". Do not ask the participant (Ben, 2026-12-28).
 - Interquartile range of log2(A/C), 13 submissions (no 14B, no 41): site 12 is 1.24 (human, rank
   3 from narrowest), 0.80 (bovine, rank 3) and 0.19 (trout, rank 1). Site 12 is not a broad one.
   Rows are not the same unit in all submissions (07 is precursors).
@@ -361,7 +364,34 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   pushed. Rejected: push the 40-commit working history.
 - **Agent-written prose** in `manuscript/` is tagged `[DRAFT PROSE]`; passages beyond the
   outline bullets are marked "NOT IN OUTLINE BULLETS" for Ben to keep or cut. Rejected: untagged
-  prose mixed with the outline text.
+  prose mixed with the outline text. The tag is not complete: some agent-written paragraphs have
+  none (list in `PLAN.md`, Part B). The text was made as a proposal, for the authors to replace
+  with their own (Ben, 2026-12-28).
+- **The expected human A/C ratio is 15 (locked, 2026-12-28).**
+  - "Expected" means the ratio that the mixture design sets: 45 % / 3 % = 15
+    (`design/mixture_design.tsv`). It does not mean a measured value. All expected ratios come from
+    `design/expected_ratios.py`.
+  - The measurements agree with it. The organizer A/B/C runs with DIA-NN
+    (`data/site42/DIANN_out/report.pr_matrix.tsv`; stripped, species-unique peptides with a value in
+    A and C; median) give human 14.0, bovine 0.104 and trout 1.00. The design is 15, 0.106 and 1.
+    The peptide medians of submissions 03, 06, 10A, 10B and 14A are 13.3 to 15.5
+    (`data/justRatios/recalculated_ratios.tsv`).
+  - The organizer values of 7.1 to 8.1 come from the EncyclopeDIA search. The same three "initial"
+    files give 7.14 there and 14.0 with DIA-NN. So they are not evidence of a different mix.
+  - Limit: the amounts that went into the tubes were not recorded, as far as we know. The paper
+    says this once, as a limitation.
+  - Reopen only if a mixing record with measured amounts is found. Rejected: a measured
+    organizer value as the expected ratio, because it changes with the search.
+- **Participants and data (Ben, 2026-12-28).** Use these terms and counts everywhere:
+  - Participating laboratory: returned raw data or results. 13.
+  - Reported result set (= submission): one set of species ratios with its peptide table. 15, from
+    12 laboratories. Sites 07, 10 and 14 sent two each. Site 05 sent raw data only.
+  - Organizer data: site 42. Not a participant.
+  - The paper has two parts. Part 1 uses the reported ratios and peptide quantities. Part 2 is the
+    organizers' own analysis of all deposited A/B/C raw data. It leaves out the site-42 homogeneity
+    and stability runs. The site-42 A/B/C runs stay in Fig 6.
+  Rejected: "14 labs across 7 countries returned data". 14 is the number of Table 1 rows, which
+  include site 42. The poster says that samples were distributed to 14 groups in 7 countries.
 - **Organizer data (site 42):** site 42 is an organizer site. Its role was to contribute data,
   not to report ratios, so its reported files are the blank templates and only participants are
   in the reported view. Its runs may be included in the reanalysis, and they already feed
