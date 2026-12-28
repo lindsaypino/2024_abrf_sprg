@@ -1,6 +1,6 @@
 # References: PubMed verification log
 
-Every PMID below came from an NCBI E-utilities lookup (esearch, then esummary) run on 2026-12-03.
+Every PMID below came from an NCBI E-utilities lookup (esearch, then esummary) run on 2026-12-03, except the rows under "Added 2026-12-23", which name their own source.
 Titles are quoted as PubMed returned them. DOIs are as PubMed returned them unless noted.
 Cite in the manuscript as `[PMID:########]`. Authors must still check each row (AGENTS.md: external claims are flagged for check).
 
@@ -21,6 +21,42 @@ Cite in the manuscript as `[PMID:########]`. Authors must still check each row (
 | Searle2018 | 30510204 | 10.1038/s41467-018-07454-w | "Chromatogram libraries improve peptide detection and quantification by data independent acquisition mass spectrometry." | Nat Commun | 2018 | verified (DOI search) |
 | Searle2020 | 32214105 | 10.1038/s41467-020-15346-1 | "Generating high quality libraries for DIA MS with empirically corrected peptide predictions." | Nat Commun | 2020 | verified (DOI search) |
 
+## Added 2026-12-23
+
+The lookup used the two NCBI sources below first. Every row was then checked with NCBI E-utilities (efetch, 2026-12-23): all PMIDs, titles and DOIs agree. The abstract of every row was read, except 23438204, which has none in PubMed. No record carries a retraction notice. PubMed lists two errata for 12713048.
+- **PMC**: article metadata in the NCBI open-data bucket (`https://pmc-oa-opendata.s3.amazonaws.com/<PMCID>.1/<PMCID>.1.json`). The full text was read for the quote in the last column.
+- **PubMed**: the page title of `https://pubmed.ncbi.nlm.nih.gov/<PMID>/`, as returned by a web search.
+
+All rows need an author check.
+
+| Key | PMID | DOI | Title (as returned) | Source | Used for, and what was read |
+|---|---|---|---|---|---|
+| Liu2016 | 27104977 | 10.1016/j.cell.2016.03.014 | "On the Dependency of Cellular Protein Levels on mRNA Abundance" | PubMed | mRNA is an imperfect proxy. "transcript levels by themselves are not sufficient to predict protein levels in many scenarios" |
+| EnigmaticProteome2022 | 35654359 | 10.1016/j.mcpro.2022.100254 | "New Views of Old Proteins: Clarifying the Enigmatic Proteome" | PMC9256833 | dynamic range, no amplification: "we cannot amplify proteins and their concentrations cover a large dynamic range"; "RNA abundance ranges over ∼4 orders of magnitude in cells, whereas proteoforms range over ∼7 orders of magnitude and even over 10 in body fluids" |
+| Nanopore2025 | 40097683 | 10.1038/s41587-025-02587-y | "Toward single-molecule protein sequencing using nanopores" | PMC12006967 | nanopore techniques: "we analyze the different approaches that have been proposed to measure proteins and peptides using nanopores" |
+| PEA96plex | 24755770 | 10.1371/journal.pone.0095192 | "Homogenous 96-plex PEA immunoassay exhibiting high sensitivity, specificity, and excellent scalability" | PubMed | Olink: "a robust 96-plex immunoassay based on the proximity extension assay (PEA)". The abstract does not name Olink |
+| SOMAmer2010 | 21165148 | 10.1371/journal.pone.0015004 | "Aptamer-Based Multiplexed Proteomic Technology for Biomarker Discovery" | PMC3000457 | SomaScan: "Our current assay measures 813 proteins" |
+| AntibodyValidation2016 | 27595404 | 10.1038/nmeth.3995 | "A proposal for validation of antibodies" | PMC10335836 | "the quality and consistency of data generated through the use of antibodies vary greatly" |
+| Secretome2024 | 39147028 | 10.1016/j.mcpro.2024.100830 | "Secretome Analysis Using Affinity Proteomics and Immunoassays: A Focus on Tumor Biology" | PMC11417252 | FBS interference: "In affinity-based proteomic technologies, cross-reactivity of human protein-targeting reagents with e.g., bovine serum proteins is an additional challenge." |
+| BottomUp2013 | 23438204 | 10.1021/cr3003533 | "Protein Analysis by Shotgun/Bottom-up Proteomics" | PMC3751594 | bottom-up review. No abstract in PubMed |
+| QuantReview2012 | 22772140 | 10.1007/s00216-012-6203-4 | "Quantitative mass spectrometry in proteomics: critical review update from 2007 to the present" | PubMed | label-free versus labeling. The abstract names no method. **Withdrawn 2026-12-23:** no longer cited; Lindsay is choosing a better paper |
+| TMT2003 | 12713048 | 10.1021/ac0262560 | "Tandem mass tags: a novel quantification strategy for comparative analysis of complex protein mixtures by MS/MS" | PubMed | TMT: "isotopomer labels, referred to as "tandem mass tags" (TMTs)" |
+| Dimethyl2003 | 14670044 | 10.1021/ac0348625 | "Stable-isotope dimethyl labeling for quantitative proteomics" | PubMed | dimethyl labeling: uses formaldehyde "to globally label the N-terminus and epsilon-amino group of Lys through reductive amination" |
+| BottomUpOverview2024 | 39193565 | 10.1021/acsmeasuresciau.3c00068 | "Comprehensive Overview of Bottom-Up Proteomics Using Mass Spectrometry" | PMC11348894 | DDA, DIA and PRM. "Data acquisition strategies for proteomics fall into one of two groups." It classes PRM as targeted DIA; the Introduction lists PRM as a third mode |
+| SWATHTutorial2018 | 30104418 | 10.15252/msb.20178126 | "Data‐independent acquisition‐based SWATH‐MS for quantitative proteomics: a tutorial" | PMC6088389 | DIA review: "SWATH-MS is a specific variant of data-independent acquisition (DIA) methods" |
+| sPRG2018 standard | 37657519 | 10.1016/j.mcpro.2023.100639 | "A Multipathway Phosphopeptide Standard for Rapid Phosphoproteomics Assay Development" | PMC10561125 | 2018 sPRG standard; see "2018 standard" below |
+| ABRFReview2020 | 31969795 | 10.7171/jbt.20-3101-003 | "A Review of the Scientific Rigor, Reproducibility, and Transparency Studies Conducted by the ABRF Research Groups" | PMC6959150 (web page) | 2016 PRG study: "when identification files provided by the participants were reanalyzed for validation of self-reported values", "significant differences in participant-reported and study-validated values were found". It does not say that reanalysis recovers the variation; 19448641 does |
+| HUPO2009 | 19448641 | 10.1038/nmeth.1333 | "A HUPO test sample study reveals common problems in mass spectrometry-based proteomics." | PubMed (efetch) | reanalysis recovers part of the variation: "members of only 7 labs initially reported all 20 proteins correctly"; "Centralized analysis of the raw data, however, revealed that all 20 proteins and most of the 1,250 Da peptides had been detected in all 27 labs." It is a HUPO study of identification, not an ABRF study of quantities |
+| Jumel2024 (row above) | 38243904 | see above | see above | PMC10845134 | ratio compression in label-free hybrid proteomes: "prone to significant underestimation of fold changes (ratio compression)", said of the result sets from hybrid instruments with ToF analyzers |
+| RatioCompression2013 | 23768245 | 10.1021/pr400098r | "Measuring and managing ratio compression for accurate iTRAQ/TMT quantification" | PubMed | ratio compression in isobaric labeling: cofragmentation leads "to systematic underestimation of quantitative ratios". **Conflict:** the abstract also says "Label-free quantification strategies do not suffer from such an accuracy bias", but the Results sentence says that compression is well described for label-free data too. 38243904 supports the label-free part. Marked in the Results for Brian's feedback |
+| Doellinger2020 published | 32840101 | see below | see below | PubMed (efetch) | DIA trade-off: "mean coefficient of variations of 4% were obtained even at only 1.5 data points per peak (full width at half-maximum)". The text now cites this paper, not the preprint. Whether it is the published version of the outline's preprint still needs an author check |
+| pQTL-MS2024 | 38307861 | 10.1038/s41467-024-45233-y | "Nanoparticle enrichment mass-spectrometry proteomics identifies protein-altering variants for precise pQTL mapping" | PMC10837160 | sequence-level evidence versus binding: affinity technologies "face challenges, such as uncertainty regarding target identity, non-specific binding, and handling of variants that affect epitope affinity binding. Mass spectrometry-based proteomics can overcome some of these challenges." |
+| PlasmaBenchmark2025 | 41038884 | 10.1038/s41467-025-64501-z | "Multicenter evaluation of label-free quantification in human plasma on a high dynamic range benchmark set." | PMC12491457 | dynamic range: "spanning four orders of magnitude in the case of each species, except for human plasma proteins identified by DIA which cover six orders of magnitude" |
+
+NIST certificates for the liver materials (read 2026-12-23): RM 8461, https://tsapps.nist.gov/srmext/certificates/8461.pdf: "A unit of RM 8461 consists of a single vial containing approximately 0.5 g of freeze-dried human liver material." SRM 1577c, https://tsapps.nist.gov/srmext/certificates/1577c.pdf: "A unit of the SRM consists of one bottle containing 20 g of freeze-dried liver powder."
+
+ProteoBench has a preprint: "ProteoBench: the community-curated platform for comparing proteomics data analysis workflows", bioRxiv, https://www.biorxiv.org/content/10.64898/2025.12.09.692895v1 (title from a web search; not in the PubMed results). The manuscript text does not cite ProteoBench now.
+
 ## Not in PubMed, or DOI mismatch
 
 | Key | PMID | DOI / URL | Title | Status |
@@ -29,9 +65,11 @@ Cite in the manuscript as `[PMID:########]`. Authors must still check each row (
 | Doellinger2020 published version (candidate) | 32840101 | 10.1021/acs.analchem.0c00994 | "Isolation Window Optimization of Data-Independent Acquisition Using Predicted Libraries for Deep and Accurate Proteome Profiling." Anal Chem 2020 Sep 15 | DOI mismatch: the title differs from the preprint title. PubMed returned it for the exact preprint title query. Candidate, needs author check that it is the published version of the preprint. Do not cite the preprint DOI with this PMID without that check |
 | VanPuyvelde2026 (bioRxiv) | none | 10.64898/2026.01.29.702266 | "LFQ Benchmark Dataset - Generation Beta: Assessing Modern Proteomics Instruments and Acquisition Workflows with High-Throughput LC Gradients" (bioRxiv API, dated 2026-02-02) | not in PubMed (DOI search 0 hits). Cite by DOI |
 | NIST-SRM1947a | none | https://www.nist.gov/news-events/news/2026/04/srm-story-srm-1947a-great-lakes-fish-tissue | "SRM Story: SRM 1947a Great Lakes Fish Tissue" (NIST news, "April 28, 2026") | not in PubMed. Fetched 2026-12-04. Page quotes: "designed as the successor to two widely used but now sold-out standards: SRM 1946 Lake Superior Fish Tissue and SRM 1947 Lake Michigan Fish Tissue"; "twice-cryomilled Lake Ontario trout"; "homogenized frozen fish tissue"; "Released in December 2025"; values assigned "for total mercury and persistent organic pollutants". Technical report: NIST SP 260-260 (https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.260-260.pdf), not read. Product page: https://shop.nist.gov/ccrz__ProductDetails?sku=1947a&cclcl=en_US. Cited as `[REF:NIST-SRM1947a]`. Check: species and form. |
-| ProteoBench | none | https://github.com/Proteobench/ProteoBench | n/a | not in PubMed. Searches "ProteoBench", "Proteobench[All Fields]", "ProteoBench[Title/Abstract] OR Proteobench[Title/Abstract]", "Van Puyvelde[Author] AND ProteoBench", and a descriptive-phrase query all returned 0 hits. A ProteoBench paper may exist as a preprint; not looked up. [[HOLE: citation for ProteoBench]] |
+| ProteoBench | none | https://github.com/Proteobench/ProteoBench | n/a | not in PubMed. Searches "ProteoBench", "Proteobench[All Fields]", "ProteoBench[Title/Abstract] OR Proteobench[Title/Abstract]", "Van Puyvelde[Author] AND ProteoBench", and a descriptive-phrase query all returned 0 hits. A bioRxiv preprint exists (see "Added 2026-12-23"). |
 
 ## Counts
+
+These counts are for the 2026-12-03 lookup only.
 
 - 15 references requested.
 - 12 verified in PubMed (11 by DOI or given PMID; the ABRF 2019 DIA row by title, with its pubpub URL match flagged).
@@ -55,4 +93,6 @@ Search terms: `Proteomics Research Group ABRF standard two synthetic peptides 20
 
 Search terms, all 0 hits: `Association of Biomolecular Resource Facilities phosphopeptides 147 synthetic`; `phosphopeptide standard 147 synthetic phosphopeptides`; `ABRF[Title/Abstract] AND phosphopeptide[Title/Abstract] AND 2018[dp]`; `ABRF[Title/Abstract] AND phosphoproteomics`; `phosphopeptide synthetic standard ABRF Proteomics Research Group 2018`; `synthetic phosphopeptide reference standard phosphoproteomics interlaboratory`; `ABRF sPRG phosphopeptide enrichment study`.
 
-No candidate found in PubMed. One unrelated hit (10195453, 1999 peptide synthesis paper) was discarded. [[HOLE: PMID for 2018 sPRG 147 phosphopeptide standard]]. It may be a poster, abstract or a non-PubMed publication; ask the authors for the citation.
+These searches found no candidate. One unrelated hit (10195453, 1999 peptide synthesis paper) was discarded.
+
+Found on 2026-12-23: PMID 37657519 (row "sPRG2018 standard" above). The sPRG wrote it, and WebFetch reports a data link named "sprg2018 multipathway phosphopeptide standard" on its PMC page. PMID 31969795 says "The 2018 sPRG Study delivered a new heavy-labeled phosphopeptide standard". **The count does not match.** The paper says "we performed the synthesis of 150 phosphopeptides" and "a final 131 phosphopeptide standard". 147 is not in its text. The MassIVE record of this study (MSV000097233) also says 147 for the 2018 standard. Decision: use 131 (Lindsay, 2026-12-23).
