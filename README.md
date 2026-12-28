@@ -13,7 +13,8 @@ the participants' reported results, the figure code and the draft paper.
 | `data/reported/` | Participant result files (site IDs only), with `MANIFEST.tsv` checksums |
 | `data/justRatios/` | Reported and recalculated ratios, rebuilt by `scripts/build_just_ratios.py` |
 | `data/site42/` | Organizer stability and homogeneity search output |
-| `data/reanalysis/` | Slot for the organizers' reanalysis (Fig 6); empty until the run |
+| `data/reanalysis_diann/` | DIA-NN reanalysis output (Fig 6), without sites 01 and 04 |
+| `data/reanalysis/` | Slot for an EncyclopeDIA reanalysis; empty until the run |
 | `paper_figures/` | Figure notebooks and outputs (index in `paper_figures/README.md`) |
 | `tables/` | Table 1, participant methods |
 | `poster/` | ASMS 2024 poster summary and panels |
@@ -43,16 +44,17 @@ by a README for the paper (`PLAN.md`, final step).
 | Participant approaches | Table 1, demographics supp | one paragraph | counts settled (13 laboratories; 12 reported 15 result sets); site 08 open |
 | Reported results (Figs 3, 4, supp) | reproduce from `data/reported/` (15 submissions; numbers blind-verified) | draft prose | strongest part |
 | Fig 2 (single-dataset example) | reproduces from `data/site42/DIANN_out/` | none | figure only |
-| Reanalysis (Fig 6) | none | none | **empty** |
+| Reanalysis (Fig 6) | DIA-NN figure (`fig6_reanalysis`); sites 01 and 04 missing (`PLAN.md`) | none | **empty** |
 | What makes a method good | none (the points-per-peak example data is not in the repo) | framing only | **no evidence yet** |
 | Homology (Fig 5, supps) | Fig 5 and ortholog supp reproduce from `data/site42/DIANN_out/`; in-silico supp done | one verified paragraph | partial; Brian's DIA-window figure missing |
 | Stability (supp) | done, blind-verified | draft | nearly done; condition meanings (Lindsay) |
 | Abstract, Conclusions | n/a | Abstract 110 words, no results; Conclusions bullets | wait for the parts above |
 
 **Big holes (these change what the paper says)**
-1. **No reanalysis.** The study has two views: reported and reanalysis. Only the reported view
-   exists. The outline claim "Reanalysis does not make results exponentially better" cannot be
-   tested until Brian's run. The Abstract and Conclusions need it.
+1. **Reanalysis is not complete and has no text.** Fig 6 (DIA-NN) covers the Orbitrap DIA
+   submissions. Sites 01 and 04 are missing (reminder in `PLAN.md`, Part A). The Results text,
+   Abstract and Conclusions need it, reported against the outline claim "Reanalysis does not make
+   results exponentially better".
 2. **Settled: the expected human A/C is 15**, the design ratio (`FINDINGS.md` → Decisions, locked).
 3. **Outline and data disagree.** The outline concludes "most labs performed well". The data:
    every submission has the right direction; every human A/C is low. "Performed well" needs a

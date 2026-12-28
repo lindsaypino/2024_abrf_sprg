@@ -144,6 +144,29 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
 - Site 09's note says it summed "all the peptide intensity" and "did not do any filter for
   peptides" (`data/justRatios/reported_notes.tsv`).
 
+### Fig 6 DIA-NN reanalysis (Orbitrap sites)
+- Input: `data/reanalysis_diann/` (DIA-NN 1.8.1; settings, versions and checksums in its README).
+  Notebook: `paper_figures/fig6_reanalysis.ipynb`. Submissions 02, 03, 06, 07A, 07B, 09, 14A, and
+  organizer data 42.
+- Blind-verified (2026-12-28): a verifier recomputed all 144 ratios and peptide counts from the
+  DIA-NN matrices and the study FASTA, without the notebook. All are equal. The verifier had seen the
+  overall human A/C ranges before, but no value for a single set.
+- Convention: stripped sequence, precursors summed, replicate runs averaged, median of per-peptide
+  ratios, a value in both samples. Species-unique = in the digest of one proteome only (Fig 5 settings).
+- Human A/C (expected 15), 7 submissions: reported 1.12-9.63 (median 2.22). Reanalysis with
+  species-unique peptides 9.51-14.90 (median 14.28). The same search with DIA-NN's own species labels
+  (`Protein.Names`) 1.22-1.51 (median 1.34).
+- Bovine A/C (expected 0.106): reported 0.11-0.88; species-unique 0.103-0.145; DIA-NN labels
+  0.136-0.228. Trout A/C is 0.97-1.05 in the reanalysis.
+- So the new search alone does not bring the human ratio near 15. The choice of species-unique
+  peptides does. The participants' own species-unique peptides give 9.56-17.97 for the same seven
+  submissions (`supp_shared_peptide_labels`, stored output).
+- Sites 01 and 04 (timsTOF) did not finish on a computer with 32 GB of memory, also with 4 threads and
+  15 ppm fixed mass accuracy.
+- The site 04 files `analysis.tdf_bin` on MassIVE have zero-filled blocks (33, 24 and 20 frames in
+  A, B and C, of about 56,944 each; checked 2026-12-24). DIA-NN prints "cannot read frame". The
+  organizer copies are intact.
+
 ### Repository branches
 - `origin/participant-ratio-figures` and `origin/add-site42-diann-out` (Lindsay) are fully
   contained in `main` (0 commits ahead, checked 2026-12-15).
@@ -365,6 +388,12 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   - Lindsay mixed the samples (Ben, 2026-12-28). Do not ask her for proof of the mix.
   - Rejected: a measured
     organizer value as the expected ratio, because it changes with the search.
+- **Fig 6 layout (Lindsay, 2026-12-28):** ratios grouped by analysis (reported; reanalysis with DIA-NN
+  labels; reanalysis with species-unique peptides), one point per submission. Rejected: one row per
+  site with the three values joined; peptide density per site (repeats Fig 5).
+- **Fig 6 without sites 01 and 04 for now (Lindsay, 2026-12-24 and 2026-12-28):** the figure carries a
+  note that says why. Rejected: a smaller library for these two sites, because they would not be
+  searched like the others.
 - **Participants' reported ratios are observations (Ben, 2026-12-28).** We report what they sent. It
   is not our job to explain why a site got its numbers. Rejected: guesses at the cause (sites 07, 10).
 - **Participants and data (Ben, 2026-12-28).** Use these terms and counts everywhere:

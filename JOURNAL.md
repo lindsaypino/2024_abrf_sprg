@@ -2,6 +2,19 @@
 
 Newest entry first.
 
+## 2026-12-28 (later): Fig 6 with DIA-NN
+- Searched the Orbitrap DIA submissions with DIA-NN, because the EncyclopeDIA run was stuck. Lindsay
+  chose the layout. A blind verifier recomputed the ratios. Results: `FINDINGS.md` (Fig 6 DIA-NN reanalysis).
+- The timsTOF searches ran out of memory five times. The reminder is in `PLAN.md` (Part A).
+
+### Debrief
+1. Least confident: the msconvert demultiplexing setting (overlap_only) for the overlapping windows.
+   The repeat of site 42 agrees with the July run, which supports it.
+2. Unstated assumption: one automatic mass accuracy per submission is good enough for all sites.
+3. Biggest thing missed: the figure covers Orbitrap data only until sites 01 and 04 are searched.
+4. Could have been better: test the memory need of the largest file before the full download.
+5. Suggest: get a computer with more memory for the two timsTOF sites.
+
 ## 2026-12-28: one set of terms, and the open pull requests
 - Merged PRs 6, 7, 9 and 10. PR 8 stays open with a question to Lindsay on the organizer ratio.
 - Settled the terms and counts for participants (`FINDINGS.md`, Decisions). Re-rendered the

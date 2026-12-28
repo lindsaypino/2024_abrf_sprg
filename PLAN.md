@@ -1,10 +1,10 @@
 # PLAN
 
 ## Status
-- **State:** Work is on `main` (public), except the Fig 6 draft and PR #8. The 15 submissions are in `data/reported/`;
+- **State:** Work is on `main` (public), except the open pull requests. The 15 submissions are in `data/reported/`;
   justRatios, Figs 2–5 and three supps reproduce Lindsay's outputs. Fig 1 and the supps are done
-  as drafts. Fig 6 is a draft on branch `claude/project-thread-i3zii7` (Lindsay, DIA-NN); no pull
-  request yet. The terms and counts for participants are settled (FINDINGS → Decisions).
+  as drafts. Fig 6 has a figure and notebook (Lindsay, DIA-NN); sites 01 and 04 are not reanalyzed
+  yet (Part A). The terms and counts for participants are settled (FINDINGS → Decisions).
   Most `manuscript/` sections have text, but much of it is AI-written proposal text (Part B, list).
   29 HOLE markers remain (`grep -o '\[\[HOLE' manuscript/0*.md`). `REPRODUCE.md` maps every
   paper input to its location. The README "Manuscript status" section is the working plan.
@@ -16,7 +16,7 @@
   (`ignoreSprgData/confidential/TRUTH.md`). Ben decides authorship and the open conflicts there.
 - **Next action:** The authors decide on the AI-written text (Part B). Lindsay updates PR #8 to
   the settled expected ratio (15; FINDINGS → Decisions). Brian answers on sites 08 and 13. Then:
-  blind-verify Fig 6, run the SAAV helper (Part A), chase the methods of sites 14 and 41, and put
+  reanalyze sites 01 and 04 (Part A, reminder), run the SAAV helper (Part A), chase the methods of sites 14 and 41, and put
   the site-12 note into the supplement. Settle the README "Unresolved conflicts".
 - **Push:** Ben has push access. Push to `main` after the blinding grep.
 
@@ -44,9 +44,15 @@ for co-author rounds.
 - [ ] Verify-regenerate Figs 2–5 and the supps. Figs 2–5 and three supps reproduce Lindsay's outputs (FINDINGS → Notebook verify-regenerate); `fig5_homology_saav_helper` is not run yet.
 - [ ] Blind-verify the Fig 2, Fig 5 and `supp_ortholog_abundance` numbers (reproduced with
       Lindsay's code, not yet independently recomputed).
-- [ ] Fig 6 reanalysis: Lindsay's DIA-NN draft is on branch `claude/project-thread-i3zii7`. Open:
-      blind-verify its numbers; say why sites 01 and 04 are left out; change the Methods text, which
-      still describes an EncyclopeDIA reanalysis.
+- [x] Fig 6 reanalysis with DIA-NN: `paper_figures/fig6_reanalysis.ipynb`, data in
+      `data/reanalysis_diann/`. Ratios blind-verified (FINDINGS → Fig 6 DIA-NN reanalysis).
+- [ ] **REMINDER: sites 01 and 04 are not reanalyzed.** They are the two timsTOF submissions. The
+      searches needed more memory than the computer had. Run them on a computer with more memory
+      (64 GB is an estimate). Use the same DIA-NN version, library and FASTA. For site 04 use intact
+      raw files: the copies on MassIVE have damaged blocks (FINDINGS → Fig 6 DIA-NN reanalysis).
+      Then add both sites to `SITES` in the notebook and remove the note under the figure. If they
+      stay out, the legend and the Methods must say why.
+- [ ] Change the Methods text on the reanalysis. It still describes EncyclopeDIA.
 - [x] Stability and homogeneity supp: `paper_figures/supp_stability_homogeneity.ipynb`.
 - [x] Blind-verify the site-42 stability medians (study-FASTA labels; FINDINGS → Site-42 stability).
 - [x] Ask Lindsay: what `neg20` is; is there a −80 °C set? (FINDINGS → Site-42 stability.)
@@ -105,7 +111,7 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
 | Fig 2: example blowup of what results should look like | `fig2_single_dataset_example` | reproduces from `data/site42/DIANN_out/` |
 | Fig 3: expected versus observed of reported values | `fig3_expected_vs_observed` (participant labels and quant) | reproduces (15 submissions) |
 | Fig 4: summary of reported ratios | `supp_reported_sample_ratios` (a supp in the repo) | covered |
-| Fig 5: [something about reanalysis?] | Fig 6 reanalysis (EncyclopeDIA) in repo | not run; Brian; slot `data/reanalysis/` |
+| Fig 5: [something about reanalysis?] | `fig6_reanalysis` in repo (DIA-NN) | done without sites 01 and 04; EncyclopeDIA run not done (Brian; slot `data/reanalysis/`) |
 | Fig 6: human vs bovine homology (and trout) | `fig5_homology` in repo | reproduces from `data/site42/DIANN_out/` |
 | (not in outline list) | `supp_shared_peptide_labels`, `supp_ortholog_abundance`, `supp_stability_homogeneity` | supps; stability kept by Ben's decision |
 
@@ -124,6 +130,9 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
 - Which data sets enter the reanalysis (Fig 6)? The scope is all deposited A/B/C raw data without
   the site-42 homogeneity and stability runs (FINDINGS → Decisions). The site-42 A/B/C runs
   stay in Fig 6. Ben assumed all sites; the final set is to be decided (Ben, 2026-12-28).
+  The figure now has 02, 03, 06, 07A, 07B, 09, 14A and 42. Sites 01 and 04 are missing for lack of
+  memory. The DDA and TMT data sets and site 05 are not in the search queue
+  (`paper_figures/README.md`).
 - Site 12: its methods note also names FAIMS. The Methods text says that one participant used it.
   Check. (Ben)
 - Methods still owed (table in `README.md`): 14 and 41 (none), 12 (note on Ben's drive, not yet

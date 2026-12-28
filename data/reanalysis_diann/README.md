@@ -14,4 +14,4 @@ was searched on its own. This is separate from `data/reanalysis/`, the slot for 
 - Check: the repeat of site 42 gives 22011, 23552 and 20053 precursors (A, B, C; `report.stats.tsv`),
   against 21882, 23511 and 20123 in `data/site42/DIANN_out/`.
 - Not here: sites 01 and 04 (timsTOF). Their searches ran out of memory on a 32 GB computer.
-- Not blind-verified. Do not use the numbers in the manuscript before that check.
+- The Fig 6 ratios made from these files are blind-verified (`FINDINGS.md`, Fig 6 DIA-NN reanalysis).
