@@ -113,12 +113,6 @@
     14.68 (06), 14.53 (11), 16.59 (neg20). On the other peptides: 4.63, 5.59, 5.23, 5.39, 5.12.
   - DIA-NN has no C value for 3,391 of the 4,894 human peptides that have an A value.
   - Limit: this does not show the cause. Background signal in C is a possible cause, not tested.
-- **Mixing records.** No record of the as-mixed amounts was found. The planning doc "sPRG 2022
-  Whole-Proteome mix" (Drive id `1_4eRlP5-_0Wipsl7F6z8fwT9FmVMk4WQV2Uc0irUJH0`; it also holds a
-  login, do not copy it) gives the design percentages of `design/mixture_design.tsv`. It gives no
-  weights, no measured peptide concentrations and no digestion correction. The "empirical" ratios
-  are the site-42 medians above. No separate record of them exists (Lindsay, 2026-12-23).
-  Search scope: the shared Drive folder, 2026-12-23; not every page of search results was read.
 - The R script's correlation and heatmap block does not run (it uses undefined `col_groups`
   and `mat`). It was not ported.
 
@@ -183,10 +177,6 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   A, B and C, of about 56,944 each; checked 2026-12-24). DIA-NN prints "cannot read frame". The
   organizer copies are intact.
 
-### Repository branches
-- `origin/participant-ratio-figures` and `origin/add-site42-diann-out` (Lindsay) are fully
-  contained in `main` (0 commits ahead, checked 2026-12-15).
-
 ### In-silico homology overlap (study FASTA)
 - `paper_figures/supp_homology_overlap.ipynb`: unique tryptic peptides from the three species
   FASTA files (cleave after K/R, not before P; up to 2 missed cleavages; length 6–50; I and L
@@ -243,23 +233,10 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   gradients), 09, 10 (Fusion, QEx), 11, 12, 14 (two libraries) and 41. Sites 08, 13 and 42 have
   only blank templates (pepQuant 106 bytes, sampleRatios 81 bytes). Folders 15–40 are blank
   templates.
-- `42/DIANN_20260210/report.tsv` is 781 bytes and `report.pr_matrix.tsv` is 325 bytes, so this
-  DIA-NN run has no results. Its log (`report.log.txt`, DIA-NN 1.8.1) says "ERROR: DIA-NN tried
-  but failed to load the following files" for `230109_RT_01A/B/C.raw`, and "0 precursors saved".
-- Figs 2 and 5, `fig5_homology_saav_helper` and `supp_ortholog_abundance` read
-  `42/DIANN_out/report.pr_matrix.tsv` (path in the notebooks). No `DIANN_out` path is in the
-  sprg account listing or the public MassIVE manifest (grep count 0, 2026-12-03). Lindsay
-  added her local copy (files under 5 MB) as `data/site42/DIANN_out/` (run dates, commands and
-  SHA-256 in `data/site42/README.md`). Of the larger files, only `report.tsv` is read by a
-  notebook (`fig5_homology_saav_helper`: columns `Stripped.Sequence`, `RT`, `Protein.Ids`). The
-  libraries are read by no notebook; the 2.4 GB predicted speclib is remade by the validation
-  step in `validation_report.log.txt`.
 - `08/` has 33 raw files dated 20260626 (Astral 2x and 3x GPF-DIA, Orbitrap 6x GPF-DIA; about
   172 GB). Table 1 has no site 08. Since 2026-12-03 these runs are on public MassIVE.
 - `42/` has the A/B/C runs, the stability runs (`230109_RT_01/06/11`, `230109_neg20_06`), an
   EncyclopeDIA folder, an R folder and `abrf_ratio.sky.zip`.
-- Download set 1 (86 files, about 200 MB) from the sprg account folder: every file matches its
-  listed size (check script run 2026-12-03). Local copy: `ignoreSprgData/sprg_account/`.
 - FASTA files are pinned by SHA-256 in `design/fasta_sha256.txt`. Entry counts (`grep -c '^>'`):
   cow 23,844, human 20,607, lake trout 35,813, contaminants 71; the concatenated FASTA has
   80,335, the exact sum. The participant instructions give cow 23,849, human 20,619, lake trout
@@ -269,16 +246,6 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   (19,685), 09 (21,311), 10 (24,754), 11 (16,820). Blank for 08, 12, 13, 14 (`Templates/`), 41, 42.
 - Account-folder `sampleRatios` files for 08, 13 and 42 are the template with the row
   "cow 0.5 2.22 1.11 *this is fake data". The other sampleRatios files hold reported values.
-- Account cleanup check (2026-12-03, afternoon listing by Ben; script and output local in
-  `ignoreSprgData/`): the sPRG study folder has 323 files. 2 have the same SHA-256 as a public
-  MassIVE file; 79 (80.26 GB) have the same name and byte size as a public file; 115 are
-  byte-identical blank templates; 6 have the same SHA-256 as a GitHub file. The other 121 are
-  81 to 100 bytes, cannot be read over FTP, and each has the name of a file in the 2026-12-03
-  MassIVE update (199.22 GB at those paths in the morning). No file is unaccounted for. Files
-  up to 5 MB were compared by SHA-256; larger files by name and size only.
-- Lindsay's notebooks read from `D:/2022 Multi-Species Standard Study/` (her Windows machine).
-  Now every notebook defaults to repo paths; no code line defaults to `D:/` (checked
-  2026-12-15). The `D:\...mzML` strings that remain are DIA-NN column names.
 
 ### Ben's drive folder `2021 sPRG Material` (checked 2026-12-04)
 - Source: Ben's external drive, folder `2021 sPRG Material` (269 GB, 1,409 files). Inventory:
@@ -327,10 +294,6 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   2022-06 preliminary single-species raw files. The study proposal and the instructions draft do
   not contain "PRTC", "7x5" or "-20".
 
-### Repository
-- `gh api repos/lindsaypino/2024_abrf_sprg`: visibility "public" (2026-12-03); Ben's
-  permission push true (2026-12-15).
-
 ### Reference
 - Outline Google Doc: `18QJtDgi5L8HefKBkEs1rrhlIS3402VlTWjUlQeZ_ISM`.
 - Manuscript skeleton Google Doc: `1Cqa1VRWfY8wvQ7yaz6_2uurxziA-ytzOK-OMtN_Uqe0`.
@@ -352,8 +315,6 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   Brian's newer work. Every outline figure item must still exist (main or supp); see the
   outline map in `PLAN.md`.
 - **Target journal:** Communications Biology. Rejected: JBT, J Proteome Res, Scientific Reports.
-- **Data location:** pull MassIVE to this Mac (`ignoreSprgData/`). Rejected: Lindsay runs all
-  reprocessing on her Windows machine.
 - **Participant blinding:** committed files use site IDs only; identities and authorship
   live in the private repo `neely/sprg-2022-private`. Rejected: keep them only in an ignored
   local folder (no backup, no history, collaborators cannot see it).
@@ -373,7 +334,8 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
 - **Data location:** public MassIVE holds the raw files and the search FASTA. Everything else the
   paper needs is committed here with source and SHA-256; files over about 50 MB go to a public
   deposit. Identities never go here. The organizer raw files were deposited on MassIVE
-  (update of 2026-12-03). No more files go to MassIVE (Ben, 2026-12-03).
+  (update of 2026-12-03). No more files go to MassIVE (Ben, 2026-12-03), with one exception: intact
+  copies of the damaged site 04 raw files (Ben, 2026-12-28).
   Rejected: keep paper inputs only on personal drives.
 - **DIA-NN `report.tsv` (51.7 MB):** commit it gzipped as `data/site42/DIANN_out/report.tsv.gz`,
   with the SHA-256 of the original (Ben, 2026-12-15). Do not deposit the libraries. Rejected:
@@ -388,7 +350,7 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
 - **Agent-written prose** in `manuscript/` is tagged `[DRAFT PROSE]`; passages beyond the
   outline bullets are marked "NOT IN OUTLINE BULLETS" for Ben to keep or cut. Rejected: untagged
   prose mixed with the outline text. The tag is not complete: some agent-written paragraphs have
-  none (list in `PLAN.md`, Part B). The text was made as a proposal, for the authors to replace
+  none (list in `PLAN.md`). The text was made as a proposal, for the authors to replace
   with their own (Ben, 2026-12-28).
 - **The expected human A/C ratio is 15 (locked, 2026-12-28).**
   - "Expected" means the ratio that the mixture design sets: 45 % / 3 % = 15
@@ -407,6 +369,9 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
 - **Theoretical and empirical ratios differ: a discussion point, not a bug (Ben, 2026-12-28).** We know
   how the mix was made. The paper discusses the difference as part of "how do you make truth".
   The three points that the paper must make are in `manuscript/04_conclusions.md` (notes at the top).
+- **Fig 6 uses DIA-NN (Ben, 2026-12-28).** Sites 01 and 04 will be searched the same way. Rejected: wait
+  for the EncyclopeDIA run.
+- **Organizer ratio table:** a placeholder in the Results, not in the Discussion (Ben, 2026-12-28).
 - **Fig 6 layout (Lindsay, 2026-12-28):** ratios grouped by analysis (reported; reanalysis with DIA-NN
   labels; reanalysis with species-unique peptides), one point per submission. Rejected: one row per
   site with the three values joined; peptide density per site (repeats Fig 5).

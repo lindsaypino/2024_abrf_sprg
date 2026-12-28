@@ -12,11 +12,11 @@ the participants' reported results, the figure code and the draft paper.
 | `design/` | Mixture design and expected ratios (the only source for expected values); FASTA checksums |
 | `data/reported/` | Participant result files (site IDs only), with `MANIFEST.tsv` checksums |
 | `data/justRatios/` | Reported and recalculated ratios, rebuilt by `scripts/build_just_ratios.py` |
-| `data/site42/` | Organizer stability and homogeneity search output |
+| `data/site42/` | Organizer search output: stability and homogeneity (EncyclopeDIA); samples A, B, C (DIA-NN) |
 | `data/reanalysis_diann/` | DIA-NN reanalysis output (Fig 6), without sites 01 and 04 |
-| `data/reanalysis/` | Slot for an EncyclopeDIA reanalysis; empty until the run |
+| `data/reanalysis/` | Empty slot for an EncyclopeDIA reanalysis; not used by the paper |
 | `paper_figures/` | Figure notebooks and outputs (index in `paper_figures/README.md`) |
-| `tables/` | Table 1, participant methods |
+| `tables/` | Table 1 (participant methods) and the participant SDRF |
 | `poster/` | ASMS 2024 poster summary and panels |
 | `manuscript/` | Draft paper in Markdown, style guide, journal rules, verified references |
 | `tools/` | MassIVE listing and download helpers, FASTA download with checksum check |
@@ -33,76 +33,33 @@ pip install -r paper_figures/requirements.txt
 Run the notebooks from `paper_figures/`. They read `data/reported/` by default; set
 `SPRG_DATA_DIR` to use another data folder.
 
-## Manuscript status: the big picture (review of 2026-12-04)
-While the paper is drafted, this README is the working plan for people and their AI agents.
-Agents: read `AGENTS.md` first. At the end, the repo is cleaned up and this README is replaced
-by a README for the paper (`PLAN.md`, final step).
+## Manuscript status (2026-12-28)
+While the paper is drafted, this README is the entry point for people and their AI agents.
+Agents: read `AGENTS.md` first. At the end, this README is replaced by a README for the paper.
 
-| Part | Figures | Prose | State |
-|---|---|---|---|
-| Design (Fig 1) | drawn; tube A/C order unconfirmed | outline text | nearly done |
-| Participant approaches | Table 1, demographics supp | one paragraph | counts settled (13 laboratories; 12 reported 15 result sets); site 08 open |
-| Reported results (Figs 3, 4, supp) | reproduce from `data/reported/` (15 submissions; numbers blind-verified) | draft prose | strongest part |
-| Fig 2 (single-dataset example) | reproduces from `data/site42/DIANN_out/` | none | figure only |
-| Reanalysis (Fig 6) | DIA-NN figure (`fig6_reanalysis`); sites 01 and 04 missing (`PLAN.md`) | none | **empty** |
-| What makes a method good | none (the points-per-peak example data is not in the repo) | framing only | **no evidence yet** |
-| Homology (Fig 5, supps) | Fig 5 and ortholog supp reproduce from `data/site42/DIANN_out/`; in-silico supp done | one verified paragraph | partial; Brian's DIA-window figure missing |
-| Stability (supp) | done, blind-verified | draft | nearly done; condition meanings (Lindsay) |
-| Abstract, Conclusions | n/a | Abstract 110 words, no results; Conclusions bullets | wait for the parts above |
+**We have what we need to write.** One data step is left: the DIA-NN reanalysis of sites 01 and 04.
+It will update Fig 6, and we do not expect it to change the message.
 
-**Big holes (these change what the paper says)**
-1. **Reanalysis is not complete and has no text.** Fig 6 (DIA-NN) covers the Orbitrap DIA
-   submissions. Sites 01 and 04 are missing (reminder in `PLAN.md`, Part A). The Results text,
-   Abstract and Conclusions need it, reported against the outline claim "Reanalysis does not make
-   results exponentially better".
-2. **Settled: the expected human A/C is 15**, the design ratio (`FINDINGS.md` → Decisions, locked).
-3. **Outline and data disagree.** The outline concludes "most labs performed well". The data:
-   every submission has the right direction; every human A/C is low. "Performed well" needs a
-   criterion (authors).
-4. **"What makes a method good"** promises a points-per-peak versus detection example. No such
-   data is in the repo. Supply it, or the section becomes discussion only.
-5. **Methods texts owed** (table below): sites 14, 41, 12 and the organizer runs (42).
+**The plan** (details, owners and open questions in `PLAN.md`)
+1. Ben: put intact site 04 raw files on MassIVE and run DIA-NN on sites 01 and 04. Then update Fig 6.
+2. AI, then Ben: check the Methods against the participants' methods, our own methods and the raw files.
+3. Lindsay: check that the three points of the paper are clear (`manuscript/04_conclusions.md`).
+4. Authors: replace the AI-written proposal text with our own, and fill the `[[HOLE: ...]]` markers.
+5. Last checks of every number, then submit.
 
-**Writing that is unblocked now (no new data needed)**
-- Introduction: the reference lookups are done (`manuscript/refs.md`). Authors check each row, and
-  settle the ratio-compression sentence in the Results (marked for Brian). Lindsay is choosing the label-free versus
-  labeling reference.
-- Methods: participant-methods paragraph (Table 1 and the nine full appendices); sample
-  preparation versus the participant instructions.
-- Results: Fig 3A observations (site 04 saturation, site 12 spread) from the rendered figure;
-  a Fig 5 description (Fig 5 now reproduces from the repo; its numbers are Lindsay's, not yet blind-verified).
-- Conclusions, "How do you get the standard?": the NIST successor fish SRM (SRM 1947a) is now
-  available (`manuscript/04_conclusions.md`).
+| Part | Figures | Text |
+|---|---|---|
+| Design (Fig 1) | draft | outline text |
+| Participants | Table 1, Fig. S1 | one paragraph; site 08 open (Brian) |
+| Fig 2 (worked example) | done | none yet |
+| Reported results (Figs 3 and 4, Figs. S2 and S3) | done | AI proposal; write from `manuscript/03_reported_results_facts.md` |
+| Reanalysis (Fig 6) | done, except sites 01 and 04 | none yet; numbers in `FINDINGS.md` |
+| What makes a method good | none; the points-per-peak example is not in the repo | AI proposal |
+| Homology (Fig 5, Figs. S4 and S5) | done; Brian's DIA-window figure is open | one paragraph |
+| Stability (Fig. S6) | done | AI proposal; the organizer ratio table is a placeholder |
+| Abstract, Conclusions | n/a | AI proposal; both need the reanalysis result |
 
-**Decisions that block writing (Ben)**
-- The role of site 08 (ask Brian; `PLAN.md`). The other counts are settled: `FINDINGS.md` → Decisions (Participants and data).
-- Results and Discussion combined or separate.
-- The criterion for "performed well".
-- Keep or cut the `[DRAFT PROSE]` passages marked "NOT IN OUTLINE BULLETS".
-
-## To do (details and status in `PLAN.md`)
-**Lindsay**
-- Methods details: trypsin and digestion protocol, PRTC/7x5 spike-ins (added or not), the
-  stability runs (neg20, "initial", any −80 °C set), DIA-NN version and settings.
-
-**Brian**
-- Fig 6 EncyclopeDIA reanalysis: outputs go to `data/reanalysis/` (its README says what is needed).
-- Feedback on the ratio-compression claim (HOLE in `manuscript/03_results.md`).
-- DIA-window binning figure for the homology section.
-- Confirm the EncyclopeDIA reanalysis settings in `paper_figures/README.md`.
-- Include the "intentionally bad" DIA-window and single-GPF-fraction data or not.
-
-**Ben**
-- Decide on the AI-written text in `manuscript/` (list in `PLAN.md`, Part B), and keep or cut the passages marked
-  "NOT IN OUTLINE BULLETS".
-- Authorship decisions.
-- Results and Discussion combined or separate.
-- Abstract claim about the 2003 standard.
-- Ask Brian about site 08 (participant data or only "data"); the answer changes the methods owed below.
-
-**All authors**
-- Add your own generative AI use (tool and purpose) to the declaration at the end of
-  `manuscript/02_methods.md`, or confirm that you used none.
+The expected human A/C ratio is 15 (`FINDINGS.md` → Decisions, locked).
 
 **Methods needed to publish (by site; details in `FINDINGS.md` → Ben's drive folder)**
 Full per-site status (raw data, questionnaire, results, figures, Table 1, methods):
@@ -127,9 +84,3 @@ Every site that appears in the paper needs a methods text, organizers included.
 - Site 10 A/B order: the poster has 10A = Fusion; the `fig3` curated map has 10A = QEx.
 - Participant methods supplement: the copy from Ben's drive (2025-02-27) has no Appendix 14;
   the Google Doc version read earlier has "Appendix 14 / Coming". Which version is current?
-
-**Writing**
-- `manuscript/` has the outline prose in section files with `[[HOLE: ...]]` markers. Draft
-  prose covers most sections. It is AI-written proposal text, for the authors to replace with
-  their own. `[DRAFT PROSE]` marks only part of it; the full list is in `PLAN.md`, Part B.
-  What is unblocked now: see "Writing that is unblocked now" above.
