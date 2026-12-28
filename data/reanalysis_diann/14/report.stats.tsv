@@ -1,0 +1,4 @@
+File.Name	Precursors.Identified	Proteins.Identified	Total.Quantity	MS1.Signal	MS2.Signal	FWHM.Scans	FWHM.RT	Median.Mass.Acc.MS1	Median.Mass.Acc.MS1.Corrected	Median.Mass.Acc.MS2	Median.Mass.Acc.MS2.Corrected	MS2.Mass.Instability	Normalisation.Instability	Median.RT.Prediction.Acc	Average.Peptide.Length	Average.Peptide.Charge	Average.Missed.Tryptic.Cleavages
+D:\sprg2022_diann\mzml\14\14_lumos_DIA_A_8mzStag390-1010.mzML	25467	2120	1.12326e+11	2438041436160	2294081650688	3.591	0.35	2.4171	2.19461	2.03006	1.85889	0.2	0.18447	0.219906	13.374	2.398	0.253
+D:\sprg2022_diann\mzml\14\14_lumos_DIA_B_8mzStag390-1010.mzML	28370	2152	1.1379e+11	2381700136960	2266375127040	3.541	0.345	2.48679	1.97319	2.40283	2.02311	0.2	0.0299375	0.20846	13.488	2.409	0.252
+D:\sprg2022_diann\mzml\14\14_lumos_DIA_C_8mzStag390-1010.mzML	23686	1933	1.17045e+11	2407140687872	2289808179200	3.917	0.381	2.40207	1.9796	2.27738	1.8821	0.2	0.0929851	0.20092	13.343	2.4	0.248

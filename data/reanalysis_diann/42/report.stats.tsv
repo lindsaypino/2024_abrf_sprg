@@ -1,0 +1,4 @@
+File.Name	Precursors.Identified	Proteins.Identified	Total.Quantity	MS1.Signal	MS2.Signal	FWHM.Scans	FWHM.RT	Median.Mass.Acc.MS1	Median.Mass.Acc.MS1.Corrected	Median.Mass.Acc.MS2	Median.Mass.Acc.MS2.Corrected	MS2.Mass.Instability	Normalisation.Instability	Median.RT.Prediction.Acc	Average.Peptide.Length	Average.Peptide.Charge	Average.Missed.Tryptic.Cleavages
+D:\sprg2022_diann\mzml\42\42_exploris480_DIA_A.mzML	22011	2028	7.02031e+10	1149500391424	961748533248	2.294	0.141	2.34647	1.47267	2.43408	1.76828	0.2	0.235261	0.0316737	12.873	2.315	0.243
+D:\sprg2022_diann\mzml\42\42_exploris480_DIA_B.mzML	23552	2003	5.40101e+10	860459958272	756606304256	2.227	0.137	2.36538	1.81625	2.47131	1.73624	0.2	0.0348414	0.0416569	12.895	2.325	0.239
+D:\sprg2022_diann\mzml\42\42_exploris480_DIA_C.mzML	20053	1807	6.2895e+10	996800987136	909484883968	2.249	0.138	2.28188	1.52526	2.35525	1.74763	0.6	0.172474	0.0414113	12.788	2.319	0.236

@@ -26,7 +26,8 @@ Facts come from listings and checksums made on 2026-12-03 (commands at the end).
 | `supp_participant_demographics`, Table 1 | Participant methods table; redacted questionnaires | GH `tables/Table1_participant_methods.tsv`; GH `data/reported/<site>/*generalQuestion*` | MANIFEST (questionnaires) |
 | Fig 2, Fig 5, `fig5_homology_saav_helper`, `supp_ortholog_abundance` | Organizer DIA-NN output `42/DIANN_out/report.pr_matrix.tsv` | GH `data/site42/DIANN_out/` (files under 5 MB; SHA-256 in `data/site42/README.md`). Not in MV, MV-U, the account folder or DRV (2026-12-04). `report.tsv` (for `fig5_homology_saav_helper`) is not in GH yet; it will be committed as `report.tsv.gz` | Lindsay |
 | Fig 6 (reanalysis) | Raw files of all submissions and site 42 | MV `raw/` (participants); MV-U `raw/` (site 42) | Byte size vs account listing |
-| Fig 6 (reanalysis) | Reanalysis output | GH `data/reanalysis/` (slot; empty) | Brian |
+| Fig 6 (reanalysis) | DIA-NN reanalysis output (Orbitrap sites and site 42) | GH `data/reanalysis_diann/` | `SHA256SUMS` in the folder |
+| Fig 6 (EncyclopeDIA, not run) | Reanalysis output | GH `data/reanalysis/` (slot; empty) | Brian |
 | Methods (SDRF) | `sPRG2022_participants_sdrf.tsv` | GH `tables/sPRG2022_participants_sdrf.tsv` (source and checks: `tables/README.md`) | Lindsay |
 | Methods (instructions) | Participant instructions docx | MV `methods/` | Holds the FTP login; do not copy it |
 | Methods (participant search settings) | Parameter files (sites 01, 02, 04, 11) | MV `search/`; site 11 also MV-U `search/` | — |
