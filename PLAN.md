@@ -6,7 +6,7 @@
   as drafts. Fig 6 is a draft on branch `claude/project-thread-i3zii7` (Lindsay, DIA-NN); no pull
   request yet. The terms and counts for participants are settled (FINDINGS → Decisions).
   Most `manuscript/` sections have text, but much of it is AI-written proposal text (Part B, list).
-  36 HOLE markers remain (`grep -o '\[\[HOLE' manuscript/0*.md`). `REPRODUCE.md` maps every
+  29 HOLE markers remain (`grep -o '\[\[HOLE' manuscript/0*.md`). `REPRODUCE.md` maps every
   paper input to its location. The README "Manuscript status" section is the working plan.
 - **Data:** all inputs are in the repo, the private repo or on MassIVE. The SDRF is in `tables/`.
   `report.tsv.gz` is in `data/site42/DIANN_out/` and its checksums match. The site-42 runs are on
@@ -50,7 +50,7 @@ for co-author rounds.
 - [x] Stability and homogeneity supp: `paper_figures/supp_stability_homogeneity.ipynb`.
 - [x] Blind-verify the site-42 stability medians (study-FASTA labels; FINDINGS → Site-42 stability).
 - [x] Ask Lindsay: what `neg20` is; is there a −80 °C set? (FINDINGS → Site-42 stability.)
-- [ ] Ask Lindsay: what the "initial" exploris480 runs represent in the stability design.
+- [x] The "initial" exploris480 runs: made to see how mixing and storage went (Ben, 2026-12-28).
 - [x] Ask Lindsay: were PRTC or 7x5 peptides added to the mixes? No (FINDINGS → Participant instructions).
 - [x] Homology supp: `paper_figures/supp_homology_overlap.ipynb` (study FASTA; counts blind-verified).
 - [x] Table 1 copied to `tables/`.
@@ -123,7 +123,7 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
   mention site 08 until this is settled.
 - Which data sets enter the reanalysis (Fig 6)? The scope is all deposited A/B/C raw data without
   the site-42 homogeneity and stability runs (FINDINGS → Decisions). The site-42 A/B/C runs
-  stay in Fig 6. Does site 05 enter? State why any data set is left out.
+  stay in Fig 6. Ben assumed all sites; the final set is to be decided (Ben, 2026-12-28).
 - Site 12: its methods note also names FAIMS. The Methods text says that one participant used it.
   Check. (Ben)
 - Methods still owed (table in `README.md`): 14 and 41 (none), 12 (note on Ben's drive, not yet
@@ -148,11 +148,9 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
   Lindsay's poster processing would show it.
 - Does the study FASTA fit the successor fish material SRM 1947a ("Lake Ontario trout" on the
   NIST page)? The organizers expect so; not confirmed.
-- Why are site 10's reported ratios lower than the medians of its own peptide ratios? HOLE in
-  `manuscript/03_results.md`.
 - Which paper compares label-free and labeled quantification (Introduction)? Lindsay is choosing one.
-- Number of sample sets: not recorded (FINDINGS → Sample distribution). It stays a HOLE in
-  the Methods for a co-author to fill (Lindsay, 2026-12-23).
+- Number of sample sets: many were handed out; the number may not be known (Ben, 2026-12-28).
+  It stays a HOLE in the Methods, if a co-author has it.
 - Supplementary figure numbers S1 to S6 are provisional: demographics, reported ratios, shared
   labels, homology overlap, ortholog abundance, stability (order of first use in the Results).
   S1 (Results, participant paragraph) and S6 (Methods, stability paragraph) are not in the text

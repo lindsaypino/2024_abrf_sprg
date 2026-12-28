@@ -88,8 +88,8 @@
   names `RT` and `neg20` comes from the names and the panel order (`data/site42/README.md`).
   Lindsay confirmed it (2026-12-22): `RT_01/06/11` are room-temperature batches and `neg20_06` is
   the −20 °C set. No −80 °C run is in the deposit; Lindsay is not sure one existed. The "initial"
-  runs are the files `42_exploris480_DIA_A/B/C` (same names as the DIA-NN input); their role in
-  the stability design is not confirmed.
+  runs are the files `42_exploris480_DIA_A/B/C` (same names as the DIA-NN input); they
+  were made to see how mixing and storage went (Ben, 2026-12-28).
 - Search settings (metadata table of `230109_RT_01B.mzML.elib`, Lindsay's Drive folder
   "stability"; SHA-256 `323fac76...792c4c`): EncyclopeDIA 1.12.31, library `humancowtrout.dlib`,
   ptol/ftol/lftol 10 ppm, trypsin, CID, 5 quantitative peaks (minimum 3), Percolator 3.01 at 0.01,
@@ -378,10 +378,11 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
     (`data/justRatios/recalculated_ratios.tsv`).
   - The organizer values of 7.1 to 8.1 come from the EncyclopeDIA search. The same three "initial"
     files give 7.14 there and 14.0 with DIA-NN. So they are not evidence of a different mix.
-  - Limit: the amounts that went into the tubes were not recorded, as far as we know. The paper
-    says this once, as a limitation.
-  - Reopen only if a mixing record with measured amounts is found. Rejected: a measured
+  - Lindsay mixed the samples (Ben, 2026-12-28). Do not ask her for proof of the mix.
+  - Rejected: a measured
     organizer value as the expected ratio, because it changes with the search.
+- **Participants' reported ratios are observations (Ben, 2026-12-28).** We report what they sent. It
+  is not our job to explain why a site got its numbers. Rejected: guesses at the cause (sites 07, 10).
 - **Participants and data (Ben, 2026-12-28).** Use these terms and counts everywhere:
   - Participating laboratory: returned raw data or results. 13.
   - Reported result set (= submission): one set of species ratios with its peptide table. 15, from

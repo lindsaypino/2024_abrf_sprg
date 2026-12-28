@@ -54,7 +54,6 @@ by a README for the paper (`PLAN.md`, final step).
    exists. The outline claim "Reanalysis does not make results exponentially better" cannot be
    tested until Brian's run. The Abstract and Conclusions need it.
 2. **Settled: the expected human A/C is 15**, the design ratio (`FINDINGS.md` → Decisions, locked).
-   The as-mixed amounts were not recorded, as far as we know. The paper says so as a limitation.
 3. **Outline and data disagree.** The outline concludes "most labs performed well". The data:
    every submission has the right direction; every human A/C is low. "Performed well" needs a
    criterion (authors).
@@ -94,8 +93,6 @@ by a README for the paper (`PLAN.md`, final step).
 **Ben**
 - Decide on the AI-written text in `manuscript/` (list in `PLAN.md`, Part B), and keep or cut the passages marked
   "NOT IN OUTLINE BULLETS".
-- Explain the reported human A/C ratios of site 10, which sit far below the participant's
-  own peptide data (HOLE in `manuscript/03_results.md`; with Lindsay and Brian).
 - Authorship decisions.
 - Results and Discussion combined or separate.
 - Abstract claim about the 2003 standard.
