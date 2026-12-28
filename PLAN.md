@@ -6,7 +6,7 @@
   as drafts. Fig 6 is a draft on branch `claude/project-thread-i3zii7` (Lindsay, DIA-NN); no pull
   request yet. The terms and counts for participants are settled (FINDINGS → Decisions).
   Most `manuscript/` sections have text, but much of it is AI-written proposal text (Part B, list).
-  35 HOLE markers remain (`grep -o '\[\[HOLE' manuscript/0*.md`). `REPRODUCE.md` maps every
+  31 HOLE markers remain (`grep -o '\[\[HOLE' manuscript/0*.md`). `REPRODUCE.md` maps every
   paper input to its location. The README "Manuscript status" section is the working plan.
 - **Data:** all inputs are in the repo, the private repo or on MassIVE. The SDRF is in `tables/`.
   `report.tsv.gz` is in `data/site42/DIANN_out/` and its checksums match. The site-42 runs are on
@@ -155,8 +155,6 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
   the Methods for a co-author to fill (Lindsay, 2026-12-23).
 - Supplementary figure numbers S1 to S6 are provisional: demographics, reported ratios, shared
   labels, homology overlap, ortholog abundance, stability (order of first use in the Results).
-  S1 (Results, participant paragraph) and S6 (Methods, stability paragraph) are not in the text
-  yet. That pull request is merged, so they can be added.
 - Is ratio compression well described for label-free data? The Results say so. One cited abstract
   says that label-free data do not have this bias (`manuscript/refs.md`, RatioCompression2013).
   Marked in the Results for Brian's feedback (Lindsay, 2026-12-23).
