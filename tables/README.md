@@ -4,7 +4,8 @@
 
 - Content: methods, one row per site: 13 participating laboratories and the organizer data (site 42). 14 rows and 13 columns (tab separated).
 - Source: Ben's Downloads copy of the Drive file "Table1_participant_methods_HEADER_VERIFIED.tsv" (`/Users/ben/Downloads/Table1_participant_methods_HEADER_VERIFIED.tsv`).
-- The repo copy is NOT byte-identical to that file. The Institution, Country and Serial columns were removed for participant blinding (a country plus an instrument can identify a lab). Tokens inside "Acquisition method file (header)" cells that held a surname, a lab name or a person's initials are replaced by "[redacted]". All other cells are unchanged. The full original, with Institution, Country and Serial and without the redactions, is kept locally at `ignoreSprgData/confidential/Table1_participant_methods_FULL.tsv` (git-ignored).
+- The repo copy is NOT byte-identical to that file. The Institution, Country and Serial columns were removed for participant blinding (a country plus an instrument can identify a lab). Tokens inside "Acquisition method file (header)" cells that held a surname, a lab name or a person's initials are replaced by "[redacted]". Other cells are unchanged, except the cells corrected on 2026-12-28 (next line). The full original, with Institution, Country and Serial and without the redactions, is kept locally at `ignoreSprgData/confidential/Table1_participant_methods_FULL.tsv` (git-ignored).
+- Corrected 2026-12-28 from the raw file headers and the participants' methods documents: gradient and run time are now separate (sites 02, 03, 04, 05, 09, 10, 11, 12, 41); FAIMS, SPS-MS3 and software for site 12; Detail source for 03, 05, 09 and 12; DDA and MaxQuant removed for site 09 (questionnaire only, no DDA files deposited).
 - Drive file ID or link: not known here. Not checked.
 - Columns: Site, Instrument (header), Acq software (header), Acq date (header), Acquisition mode, Quant strategy, Gradient / LC (header .meth or LC method), RT span (header), Fragmentation, Data-processing software, Acquisition method file (header), Detail source, Data role.
 - `Data role` (added 2026-12-28): 12 rows are "participant, reported ratios", site 05 is "participant, raw data only" and site 42 is "organizer data". The terms are defined in `FINDINGS.md` → Decisions (Participants and data).
@@ -20,13 +21,13 @@ The Institution, Country and Serial columns are removed from the repo copy (blin
 | Site | Data-processing software |
 |------|--------------------------|
 | 05 | "not reported" |
-| 12 | "not reported" |
+| 12 | (filled: "Proteome Discoverer 3.0"; the methods file says "Thermo Discoverer 3.0") |
 | 41 | (filled: "Trans-Proteomic Pipeline v6.1.0") |
 | 42 | (filled: "EncyclopeDIA + DIA-NN + Skyline") |
 
-- Sites 05, 12 and 42 have "Detail source" = "Headers only (questionnaire + docx blank)".
-- Poster row for site 12 has software "NA". Table 1 has "not reported". Same gap, two words.
-- Site 05 and site 12 are the only rows with "not reported" in software.
+- Site 42 has "Detail source" = "Headers only (questionnaire + docx blank)".
+- Poster row for site 12 has software "NA". Table 1 has "Proteome Discoverer 3.0".
+- Site 05 is the only row with "not reported" in software.
 
 ### Site 05
 
@@ -59,7 +60,7 @@ Table 1 has no A/B key column. Add A/B rows or an A/B note before the paper uses
 | 03 | "Walnut v1.12.31" | "EncyclopeDIA/Walnut v1.12.31 + Skyline 22.2" |
 | 04 | "FragPipe v19, DIANN v1.8"; "timsTOF Pro" | "FragPipe v19 + DIA-NN 1.8.1"; "Bruker timsTOF Pro 2" |
 | 06 | "DIANN v1.8" | "DIA-NN v1.8" |
-| 09 | "DIANN v1.8, MaxQuant" | "DIA-NN 1.8.1 (+ MaxQuant)" |
+| 09 | "DIANN v1.8, MaxQuant" | "DIA-NN 1.8.1" |
 | 14 | "EncyclopeDIA" (14A and 14B) | "Scaffold DIA v3.3.1" |
 | 41 | "Trans-Proteomic Pipeline v6.1.0 (Comet + PeptideProphet)" | "Trans-Proteomic Pipeline v6.1.0" |
 
@@ -74,14 +75,14 @@ Table 1 has no A/B key column. Add A/B rows or an A/B note before the paper uses
 | 03 | "GPF + DIA" | "DIA, 20 m/z windows + GPF chromatogram library" |
 | 06 | "DIA" | "DIA, 8 m/z staggered + 6 GPF chrom. library" |
 | 07 | "DDA + DIA" | "DIA, 50 overlapping windows + DDA hybrid library" |
-| 09 | "DDA + DIA" | "DIA, variable isolation windows"; quant: "Label-free DIA (DDA also collected)" |
+| 09 | "DDA + DIA" | "DIA, variable isolation windows"; quant: "Label-free DIA" |
 
 ### Other gaps
 
 - Poster has 12 site numbers. Table 1 has 14. Missing from the poster: 05, 42. The poster says "14 research groups".
 - Site 42: "Acq date (header)" = "2022 (header clock)". Not a full date.
-- Site 14: "Gradient / LC" = "120 min gradient (3-42% B in 120 min; 180 min total method)". "RT span (header)" = "148 min". Not checked against the file.
-- Site 05: Detail source "Headers only". Two instruments in one row.
+- Site 14: "Gradient / LC" = "120 min gradient (3-42% B in 120 min; 180 min total method)". "RT span (header)" = "148 min". The gradient agrees with the file header (2026-12-28).
+- Site 05: the gradients come from the docx only. The header says timsTOF Pro; the docx says Pro 2 and SCP. Two instruments in one row.
 - The EncyclopeDIA queue in `paper_figures/README.md` lists "sites 02, 03, 06, 07, 09, 14, 42" for Orbitrap and "sites 01, 04" for ToF. Table 1 lists site 42 as an "Exploris 480" and site 01 as "Bruker timsTOF HT". These agree.
 
 ## sPRG2022_participants_sdrf.tsv
