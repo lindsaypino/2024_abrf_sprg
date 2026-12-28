@@ -365,6 +365,9 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   - Lindsay mixed the samples (Ben, 2026-12-28). Do not ask her for proof of the mix.
   - Rejected: a measured
     organizer value as the expected ratio, because it changes with the search.
+- **Theoretical and empirical ratios differ: a discussion point, not a bug (Ben, 2026-12-28).** We know
+  how the mix was made. The paper discusses the difference as part of "how do you make truth".
+  The three points that the paper must make are in `manuscript/04_conclusions.md` (notes at the top).
 - **Participants' reported ratios are observations (Ben, 2026-12-28).** We report what they sent. It
   is not our job to explain why a site got its numbers. Rejected: guesses at the cause (sites 07, 10).
 - **Participants and data (Ben, 2026-12-28).** Use these terms and counts everywhere:
