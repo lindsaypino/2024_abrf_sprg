@@ -39,7 +39,7 @@ Facts come from listings and checksums made on 2026-12-03 (commands at the end).
 |---|---|---|
 | `raw/230109_RT_{01,06,11}{A,B,C}.raw`, `raw/230109_neg20_06{A,B,C}.raw`, `raw/42_exploris480_DIA_{A,B,C}.raw` | Site-42 runs (15) | Stability supp; reanalysis |
 | `search/42/*.raw` | A second copy of the same 15 runs | Duplicate |
-| `search/sPRG_combined_library.dlib`, `search/Combined_proteomes.fasta` | EncyclopeDIA library and FASTA of the stability search | Stability supp inputs |
+| `search/sPRG_combined_library.dlib`, `search/Combined_proteomes.fasta` | EncyclopeDIA library and FASTA deposited with the stability runs. The stability search used `humancowtrout.dlib` (per-run elib metadata; FINDINGS → Site-42 stability); it is not the same file: MassIVE `sPRG_combined_library.dlib` is 3,186,954,240 bytes, Drive `humancowtrout.dlib` 3,179,237,376 bytes (FTPS listing, 2026-12-26) | Stability supp inputs |
 | `search/sPRG_stability_homogeneity_QuantReport.elib.peptides.txt` | Stability quant report | Same as GH `data/site42/` |
 | `search/abrf_ratio.sky.zip` (7.85 GB) | Skyline document | Not confirmed (ask Lindsay) |
 | `search/42/R/` | R code and in-silico digest table | Not compared with GH `bin/` |
