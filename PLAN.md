@@ -20,11 +20,9 @@ Draft in Markdown in `manuscript/`. Export to Word or Google Docs for co-author 
        `data/reanalysis_diann/README.md`. 32 GB of memory was not enough; 64 GB is an estimate.
 3. [ ] **Fig 6.** Add both sites to `SITES` in `fig6_reanalysis.ipynb`, remove the note under the
        figure, blind-verify the new ratios. If the sites stay out, the legend and Methods say why.
-4. [ ] **Methods check (AI, then Ben).** Compare `manuscript/02_methods.md` with the methods in the
-       private repo, the organizers' own methods and the raw files. Give Ben a list of mismatches. Do not
-       edit the text first. Known now: the reanalysis paragraph still describes EncyclopeDIA; sites 14
-       and 41 have no methods text; site 12 has a note that is not in the supplement; site 42 has no
-       LC-MS/MS text.
+4. [x] **Methods check (AI, then Ben).** Done 2026-12-28 (`436319f`). The Methods, Table 1 and the
+       Results software list agree with the participants' documents and, where possible, the raw files.
+       Open: sites 14 and 41 have no methods text; the holes for Lindsay below.
 5. [ ] **Points check (Lindsay).** Make sure that the three points of the paper are clear
        (`manuscript/04_conclusions.md`, notes at the top).
 6. [ ] **Writing (authors).** Replace the AI-written text (list below) and fill the holes
@@ -39,8 +37,10 @@ The `[DRAFT PROSE]` tag does not mark all of it.
 - [ ] Introduction: the first sentence, and paragraphs 2 to 4 except the marked outline and
       abstract sentences. NOT TAGGED.
 - [ ] Methods: "Participants, organizer data and the two parts" (NOT TAGGED; wording agreed with Ben
-      in part), the EncyclopeDIA settings, "Analysis of reported results" and "Reanalysis of raw data"
-      (`[FROM REPO]`), and the generative AI declaration.
+      in part), "Participant mass spectrometry acquisition methods" from the LC systems on and "Organizer
+      mass spectrometry acquisition" (NOT TAGGED; Ben approved the wording), the EncyclopeDIA settings,
+      "Analysis of reported results" and "Reanalysis of raw data" (`[FROM REPO]`), and the generative
+      AI declaration.
 - [ ] Results, reported results: all five paragraphs. Only the first is tagged. Write from
       `manuscript/03_reported_results_facts.md`.
 - [ ] Results: method quality; homology from the tag on; stability, with the organizer table. The table is
@@ -55,11 +55,15 @@ The `[DRAFT PROSE]` tag does not mark all of it.
 - [ ] Resolve the Table 1 gaps in `tables/README.md`.
 
 ## Open questions
+**Ben or Lindsay**
+- Site 03: which ratios did the site report? Its methods docx gives human A/C 0.29. The result file that
+  we use gives 2.22, which is the opposite direction (FINDINGS, site 03 methods docx). The text says that
+  all 15 submissions have the right direction, so settle this before submission.
+
 **Ben**
 - Which data sets are in the final Fig 6? It has 02, 03, 06, 07A, 07B, 09, 14A and 42; 01 and 04 are to come.
   Ben assumed all sites. Not in the search queue: DDA sites 10, 11 and 41, TMT site 12, and site 05.
 - Results and Discussion: combined (`STYLE.md`) or separate (`JOURNAL_RULES.md`)?
-- Site 12: update Table 1 from the methods note (it names the search software)?
 - Do any of the four participant files that are only in the private repo go to `data/reported/`
   (FINDINGS → Drive-only participant files)?
 - What is the exact MassIVE snapshot date to pin? Do this after step 1.
@@ -74,6 +78,9 @@ The `[DRAFT PROSE]` tag does not mark all of it.
 - Is ratio compression well described for label-free data (`manuscript/refs.md`, RatioCompression2013)?
 
 **Lindsay**
+- Methods holes: the msconvert version (Fig 6), and the column and peptide load of the organizer runs.
+- `paper_figures/README.md` still gives the old gradient range (35 to 180 minutes). The Methods now say
+  about 25 to 150 min.
 - Which paper compares label-free and labeled quantification (Introduction)?
 - Why do the poster's stability medians differ from the repo's (FINDINGS → Site-42 stability)?
 - Stability image in the pptx has two panels titled "Batch 06". Which is which?
