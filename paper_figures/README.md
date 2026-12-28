@@ -64,7 +64,7 @@ Not in the queue, and why:
 |----------|--------|
 | site 12 | TMT — isobaric, out of scope for this search |
 | sites 10, 11, 41 | DDA only; EncyclopeDIA is a DIA search engine |
-| site 05 | fake site, already excluded from all participant figures |
+| site 05 | raw data only, no reported ratios (its result files are placeholders); not in the participant-result figures |
 | 14 GPF runs | pooled chromatogram-library runs, not A/B/C samples |
 | 12 site-42 runs | stability / homogeneity runs, not the A/B/C submission |
 | 8 DDA runs | DDA library runs from otherwise-DIA sites |

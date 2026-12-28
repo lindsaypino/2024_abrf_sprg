@@ -2,6 +2,52 @@
 
 Newest entry first.
 
+## 2026-12-28: one set of terms, and the open pull requests
+- Merged PRs 6, 7, 9 and 10. PR 8 stays open with a question to Lindsay on the organizer ratio.
+- Settled the terms and counts for participants (`FINDINGS.md`, Decisions). Re-rendered the
+  demographics supp for the 13 laboratories. Its reader had missed one questionnaire.
+- Listed the AI-written text by section (`PLAN.md`, Part B). The tags had not marked all of it.
+
+### Debrief
+1. Least confident: the list of AI-written text comes from the notes in each file. The authors
+   can check it against the outline Google Doc.
+2. Unstated assumption: "all the data" for the reanalysis includes the site-42 A/B/C runs. Ben
+   then confirmed that they stay in Fig 6.
+3. Biggest thing missed: untagged agent prose looked like author text since the first draft.
+4. Could have been better: tag every agent paragraph, not only the first of a section.
+5. Suggest: settle the use of AI-written text before more prose is edited.
+
+## 2026-12-23 (later): manuscript holes
+- Filled the holes that the repo or a public source can answer. Lindsay settled the 2018 standard
+  count and withdrew the label-free versus labeling citation.
+- Found how sites 01 and 03 summarized their peptides, and a probable log2 error at site 06.
+  A blind verifier recomputed the numbers. Results: `FINDINGS.md` (How reported ratios were summarized).
+- The site 12 example from the outline does not agree with the data. It is a question in `PLAN.md`.
+- Did not touch the holes that the open pull request on the Methods and the SDRF changes.
+
+### Debrief
+1. Least confident: the site 06 reading. The participant can prove it right or wrong.
+2. Unstated assumption: "laboratories" in the Abstract means the reporting sites.
+3. Biggest thing missed: if site 06 is a calculation error, it sets the low end of the reported range.
+4. Could have been better: the study FASTA was not reachable, so the shared-label numbers are
+   still not blind-verified.
+5. Suggest: ask the site 06 participant before the next draft round.
+
+## 2026-12-23: reference lookups
+- Filled the reference holes in the Introduction, Results and Conclusions. Sources, quotes and
+  open checks: `manuscript/refs.md` (Added 2026-12-23).
+- NCBI E-utilities was blocked at first. PubMed page titles and the NCBI PMC open-data bucket
+  replaced it. After access was allowed, all rows were checked with efetch.
+- Two claims do not fully match their sources. The questions are in `PLAN.md`.
+
+### Debrief
+1. Least confident: the 2012 review cited for label-free versus labeling. Its abstract names
+   no method. Read the full text to prove it right or wrong.
+2. Unstated assumption: a classic paper or a review is the preferred citation for a method.
+3. Biggest thing missed: the co-authors may already have preferred references in a library.
+4. Could have been better: ask for E-utilities access before the first lookup.
+5. Suggest: compare `manuscript/refs.md` with a co-author's reference library.
+
 ## 2026-12-15: site-42 DIA-NN output merged
 - Lindsay pushed `add-site42-diann-out`: the site-42 `DIANN_out` files under 5 MB. Blinding grep
   clean (organizer names only). Four SHA-256 values match her README. Fast-forward merged to `main`.

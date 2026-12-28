@@ -2,11 +2,12 @@
 
 ## Table1_participant_methods.tsv
 
-- Content: participant methods, one row per site. 14 rows and 13 columns (tab separated).
+- Content: methods, one row per site: 13 participating laboratories and the organizer data (site 42). 14 rows and 13 columns (tab separated).
 - Source: Ben's Downloads copy of the Drive file "Table1_participant_methods_HEADER_VERIFIED.tsv" (`/Users/ben/Downloads/Table1_participant_methods_HEADER_VERIFIED.tsv`).
 - The repo copy is NOT byte-identical to that file. The Institution, Country and Serial columns were removed for participant blinding (a country plus an instrument can identify a lab). Tokens inside "Acquisition method file (header)" cells that held a surname, a lab name or a person's initials are replaced by "[redacted]". All other cells are unchanged. The full original, with Institution, Country and Serial and without the redactions, is kept locally at `ignoreSprgData/confidential/Table1_participant_methods_FULL.tsv` (git-ignored).
 - Drive file ID or link: not known here. Not checked.
-- Columns: Site, Instrument (header), Acq software (header), Acq date (header), Acquisition mode, Quant strategy, Gradient / LC (header .meth or LC method), RT span (header), Fragmentation, Data-processing software, Acquisition method file (header), Detail source.
+- Columns: Site, Instrument (header), Acq software (header), Acq date (header), Acquisition mode, Quant strategy, Gradient / LC (header .meth or LC method), RT span (header), Fragmentation, Data-processing software, Acquisition method file (header), Detail source, Data role.
+- `Data role` (added 2026-12-28): 12 rows are "participant, reported ratios", site 05 is "participant, raw data only" and site 42 is "organizer data". The terms are defined in `FINDINGS.md` → Decisions (Participants and data).
 
 Compared against: the poster methods table (`poster/README.md`) and `paper_figures/README.md` and the header of `paper_figures/fig3_expected_vs_observed.ipynb`.
 
@@ -30,10 +31,10 @@ The Institution, Country and Serial columns are removed from the repo copy (blin
 ### Site 05
 
 - Table 1 has a full row: instrument "Bruker timsTOF Pro AND Thermo Q Exactive".
-- `paper_figures/README.md`: "site 05 | fake site, already excluded from all participant figures".
+- `paper_figures/README.md` said "site 05 | fake site" (corrected 2026-12-28).
 - `fig3_expected_vs_observed.ipynb` header: "EXCLUDED: 05, 42, 14/Templates (placeholder 'FAKEPEPTIDE' data)."
-- Conflict: Table 1 lists site 05 as a real site with header data. The curation notes call it fake. The poster has no site 05.
-- Same conflict for site 42: Table 1 has a row ("Thermo Orbitrap Exploris 480"). The Fig 3 header excludes it. The index says Fig 2 uses site 42. Needs Ben or Lindsay.
+- Resolved (Ben, 2026-12-28): site 05 is a real laboratory that sent raw data and no ratios. Only its result files are placeholders. Table 1 keeps the row. The poster has no site 05.
+- Site 42 is organizer data. Table 1 keeps the row. Figs 3 and 4 do not use it; Figs 2 and 5 do.
 
 ### Site 41
 
@@ -64,7 +65,7 @@ Table 1 has no A/B key column. Add A/B rows or an A/B note before the paper uses
 
 - Same on both: site 07 "Spectronaut Pulsar v16"; site 10 "Proteome Discoverer v2.5"; site 11 "MetaMorpheus v0.0.320".
 - Site 02, 04: poster says DIANN v1.8. Table 1 gives patch versions (1.8.2b11, 1.8.1). Site 04 and 02 share the poster text but differ in Table 1.
-- Site 14: the poster says EncyclopeDIA. Table 1 says Scaffold DIA. This is a real mismatch, not only a version difference.
+- Site 14: the poster says EncyclopeDIA. Table 1 says Scaffold DIA. The participant's own questionnaire (`data/reported/14/14-generalQuestion.txt`) says "Scaffold DIA v3.3.1", so Table 1 is right.
 
 ### Acquisition method wording
 
@@ -82,3 +83,12 @@ Table 1 has no A/B key column. Add A/B rows or an A/B note before the paper uses
 - Site 14: "Gradient / LC" = "120 min gradient (3-42% B in 120 min; 180 min total method)". "RT span (header)" = "148 min". Not checked against the file.
 - Site 05: Detail source "Headers only". Two instruments in one row.
 - The EncyclopeDIA queue in `paper_figures/README.md` lists "sites 02, 03, 06, 07, 09, 14, 42" for Orbitrap and "sites 01, 04" for ToF. Table 1 lists site 42 as an "Exploris 480" and site 01 as "Bruker timsTOF HT". These agree.
+
+## sPRG2022_participants_sdrf.tsv
+
+- Content: SDRF-Proteomics file for the participant runs. 161 rows (runs or TMT channels) and 28 columns.
+- Source: Lindsay's Google Drive file "sPRG2022_participants_sdrf.tsv" (Drive id `1OjVVf8cBITmCtk-M1Rj_jM6pLDdoJmMn`, modified 2026-07-07; the outline links to it). Copied without change.
+- SHA-256: `473c9e6441673b708b7a438f2821731d017f0d39d82d976f1d03427c0d19e5bc`.
+- Blinding: grep for every term in `blinding_terms.txt` and for email and ORCID patterns gives no hits. Labs are named `Lab01` to `Lab42` (site IDs).
+- Checks (2026-12-22): `parse_sdrf validate-sdrf` (sdrf-pipelines 2.0.0, structural only, no ontology check) passes with two warnings (no `comment[sdrf version]` and `comment[sdrf template]` columns). The proportion columns for A, B and C equal `design/mixture_design.tsv`. 14 labs (01-07, 09-12, 14, 41, 42). Lab42 has only the three `42_exploris480_DIA` runs (no stability runs). Lab12 rows give high-pH reversed-phase fractionation.
+- Not checked: that every `comment[data file]` exists on MassIVE.

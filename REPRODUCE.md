@@ -27,7 +27,7 @@ Facts come from listings and checksums made on 2026-12-03 (commands at the end).
 | Fig 2, Fig 5, `fig5_homology_saav_helper`, `supp_ortholog_abundance` | Organizer DIA-NN output `42/DIANN_out/report.pr_matrix.tsv` | GH `data/site42/DIANN_out/` (files under 5 MB; SHA-256 in `data/site42/README.md`). Not in MV, MV-U, the account folder or DRV (2026-12-04). `report.tsv` (for `fig5_homology_saav_helper`) is not in GH yet; it will be committed as `report.tsv.gz` | Lindsay |
 | Fig 6 (reanalysis) | Raw files of all submissions and site 42 | MV `raw/` (participants); MV-U `raw/` (site 42) | Byte size vs account listing |
 | Fig 6 (reanalysis) | Reanalysis output | GH `data/reanalysis/` (slot; empty) | Brian |
-| Methods (SDRF) | `sPRG2022_participants_sdrf.tsv` | **NOT FOUND** (outline link not reachable; not in DRV, 2026-12-04) | Lindsay |
+| Methods (SDRF) | `sPRG2022_participants_sdrf.tsv` | GH `tables/sPRG2022_participants_sdrf.tsv` (source and checks: `tables/README.md`) | Lindsay |
 | Methods (instructions) | Participant instructions docx | MV `methods/` | Holds the FTP login; do not copy it |
 | Methods (participant search settings) | Parameter files (sites 01, 02, 04, 11) | MV `search/`; site 11 also MV-U `search/` | — |
 | Authorship, identities | Site key, author list, original questionnaires and methods docx | PRIV `sources/`; methods for 01–06 and 12 from DRV in PRIV `sources/drive_2021_sPRG_Material/` | PRIV `TRUTH.md`; SHA-256 in PRIV `notes/drive_2021_sPRG_Material_copies.tsv` |
@@ -39,7 +39,7 @@ Facts come from listings and checksums made on 2026-12-03 (commands at the end).
 |---|---|---|
 | `raw/230109_RT_{01,06,11}{A,B,C}.raw`, `raw/230109_neg20_06{A,B,C}.raw`, `raw/42_exploris480_DIA_{A,B,C}.raw` | Site-42 runs (15) | Stability supp; reanalysis |
 | `search/42/*.raw` | A second copy of the same 15 runs | Duplicate |
-| `search/sPRG_combined_library.dlib`, `search/Combined_proteomes.fasta` | EncyclopeDIA library and FASTA of the stability search | Stability supp inputs |
+| `search/sPRG_combined_library.dlib`, `search/Combined_proteomes.fasta` | EncyclopeDIA library and FASTA deposited with the stability runs. The stability search used `humancowtrout.dlib` (per-run elib metadata; FINDINGS → Site-42 stability); it is not the same file: MassIVE `sPRG_combined_library.dlib` is 3,186,954,240 bytes, Drive `humancowtrout.dlib` 3,179,237,376 bytes (FTPS listing, 2026-12-26) | Stability supp inputs |
 | `search/sPRG_stability_homogeneity_QuantReport.elib.peptides.txt` | Stability quant report | Same as GH `data/site42/` |
 | `search/abrf_ratio.sky.zip` (7.85 GB) | Skyline document | Not confirmed (ask Lindsay) |
 | `search/42/R/` | R code and in-silico digest table | Not compared with GH `bin/` |

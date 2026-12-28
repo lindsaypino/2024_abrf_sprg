@@ -26,6 +26,33 @@
 - Site 07 human A/C is about 2.6 in both the reported and the recalculated values. The bovine
   and trout values are near expected.
 
+### Sample distribution (searched 2026-12-23)
+- No record gives the number of sample sets handed out. Checked: the private repo, the sPRG
+  planning document, the sPRG meeting notes and the participant summary sheet (Google Drive).
+- The planning document says that dried sets are "handed to anyone who wants them" at a conference,
+  and that the participant ID comes later by email. It plans "300 to 400 total sets".
+- The contact list in the private repo has 41 people. It is a list of contacts, not of sets: two
+  people share site 05, and organizers are on it.
+- 16 of the 41 people have a participant number: 01 to 14 (two people for 05) and 41. Folders 15 to
+  40 are blank templates made in advance. So the folder count is not the number of sets.
+- The planning document also says, for the stability set, "Only have drawer (above) and -20C". So the
+  planned −80 °C set was not available for the January 2023 runs.
+
+### How reported ratios were summarized
+- Convention for this section: all pepQuant rows with a mapped species; zero counts as a value.
+  Blind-verified 2026-12-23 from `data/reported/` (a verifier recomputed them without the docs).
+- Sites 01 and 03: all 9 reported ratios equal the ratio of summed quantities, after rounding.
+- Sites 02 and 04: the same sum over rows with a value in both samples is close (within 3.3 %)
+  but not equal.
+- Site 06 (log2 quantities): each reported ratio is within 3 % of the ratio of mean log2 values.
+  Only 1 of 9 is equal after rounding. So this is an indication, not proof. Every summary of linear
+  quantities that was tried (sum, mean, median, geometric mean) is wrong by more than 4-fold for at
+  least one ratio. The methods text says that intensities "were divided" and names no log scale.
+  The Results say "consistent with". Do not ask the participant (Ben, 2026-12-28).
+- Interquartile range of log2(A/C), 13 submissions (no 14B, no 41): site 12 is 1.24 (human, rank
+  3 from narrowest), 0.80 (bovine, rank 3) and 0.19 (trout, rank 1). Site 12 is not a broad one.
+  Rows are not the same unit in all submissions (07 is precursors).
+
 ### Notebook verify-regenerate (repo data, 15 submissions)
 - fig3, fig4, `supp_reported_sample_ratios` and `supp_shared_peptide_labels` run from
   `data/reported/` with default paths and reproduce the outputs recorded in Lindsay's committed
@@ -59,6 +86,18 @@
   The ASMS 2024 poster PDF labels the four stability panels "Room Temperature" (Batch 01, 11,
   06) and "-20 °C" (Batch 06), after storage "for a period of ~6 months". The match to the file
   names `RT` and `neg20` comes from the names and the panel order (`data/site42/README.md`).
+  Lindsay confirmed it (2026-12-22): `RT_01/06/11` are room-temperature batches and `neg20_06` is
+  the −20 °C set. No −80 °C run is in the deposit; Lindsay is not sure one existed. The "initial"
+  runs are the files `42_exploris480_DIA_A/B/C` (same names as the DIA-NN input); they
+  were made to see how mixing and storage went (Ben, 2026-12-28).
+- Search settings (metadata table of `230109_RT_01B.mzML.elib`, Lindsay's Drive folder
+  "stability"; SHA-256 `323fac76...792c4c`): EncyclopeDIA 1.12.31, library `humancowtrout.dlib`,
+  ptol/ftol/lftol 10 ppm, trypsin, CID, 5 quantitative peaks (minimum 3), Percolator 3.01 at 0.01,
+  quantify across samples true. One of 15 per-run files was read.
+- The library file is not deposited. The only `.dlib` in MSV000097233 (full anonymous FTPS
+  listing, 1,088 files, 2026-12-26) is `updates/2026-12-03_sprg_6e5e58e1/search/
+  sPRG_combined_library.dlib`, 3,186,954,240 bytes. Drive `humancowtrout.dlib` is 3,179,237,376
+  bytes. No file in the dataset has that size. Contents not compared.
 - The poster prints different human A/C medians than this repo: 8.283 (Batch 01), 8.096 (11),
   8.11 (06), 7.453 (-20 °C), against 8.13, 7.93, 7.95 and 7.32 here.
 - Site 42 searched a database with NCBI RefSeq (`XP_`, `YP_`) trout entries. 3,179 of 23,474
@@ -78,6 +117,9 @@ do not copy it. It says:
 - "Peptide concentrations were normalized based on total ion current of preliminary LC-MS/MS
   runs. The digests were mixed in prescribed ratios, aliquoted into tubes, and dried down."
 - No spike-in (PRTC or 7x5) is mentioned. The study FASTA has no PRTC or 7x5 entries.
+  Lindsay confirmed (2026-12-22) that none were added.
+- Digestion: Worthington TPCK-treated trypsin; all protein prep followed the S-Trap protocol
+  (Lindsay, 2026-12-22). Protocol version, 47 °C and 1 h come from the instructions.
 - 24 h total instrument time limit. Proteotypic peptides are recommended for quantification.
 - Co-authorship "is dependent on depositing data and providing these detailed manuscript-ready methods."
 
@@ -87,7 +129,7 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   ratio lines equal `design/expected_ratios.tsv` (human 3/45, 3/20, 20/45; cow 5/47, 5/30, 30/47;
   "Min ratio 1:1.5, max ratio 1:15").
 - It plans "+ PRTCs/7by5s (or equivalents)" in each mix. The participant instructions do not
-  mention them.
+  mention them. Lindsay confirmed (2026-12-22, project thread) that no spike-ins were added.
 
 ### Participant-reported ratios (read from file, 15 submissions)
 - Source: `data/justRatios/reported_sample_ratios.tsv` (values as the participants typed them).
@@ -264,6 +306,8 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
 - **Outline stays in Google Docs** as the human-checkable source. Agents do not edit it.
 - **Citations:** `[PMID:########]` in brackets for now. Rejected: a `.bib` file. Reason: Ben
   wants each reference easy to check by hand.
+- **2018 sPRG standard:** use 131 phosphopeptides, the final count in the published paper
+  (PMID 37657519) (Lindsay, 2026-12-23). Rejected: 147, from the outline and the MassIVE record.
 - **Figure order:** repo order (4 density, 5 homology, 6 reanalysis). Rejected: the outline order
   (4 reported summary, 5 reanalysis, 6 homology). Reason: the repo figures are Lindsay and
   Brian's newer work. Every outline figure item must still exist (main or supp); see the
@@ -304,7 +348,35 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   pushed. Rejected: push the 40-commit working history.
 - **Agent-written prose** in `manuscript/` is tagged `[DRAFT PROSE]`; passages beyond the
   outline bullets are marked "NOT IN OUTLINE BULLETS" for Ben to keep or cut. Rejected: untagged
-  prose mixed with the outline text.
+  prose mixed with the outline text. The tag is not complete: some agent-written paragraphs have
+  none (list in `PLAN.md`, Part B). The text was made as a proposal, for the authors to replace
+  with their own (Ben, 2026-12-28).
+- **The expected human A/C ratio is 15 (locked, 2026-12-28).**
+  - "Expected" means the ratio that the mixture design sets: 45 % / 3 % = 15
+    (`design/mixture_design.tsv`). It does not mean a measured value. All expected ratios come from
+    `design/expected_ratios.py`.
+  - The measurements agree with it. The organizer A/B/C runs with DIA-NN
+    (`data/site42/DIANN_out/report.pr_matrix.tsv`; stripped, species-unique peptides with a value in
+    A and C; median) give human 14.0, bovine 0.104 and trout 1.00. The design is 15, 0.106 and 1.
+    The peptide medians of submissions 03, 06, 10A, 10B and 14A are 13.3 to 15.5
+    (`data/justRatios/recalculated_ratios.tsv`).
+  - The organizer values of 7.1 to 8.1 come from the EncyclopeDIA search. The same three "initial"
+    files give 7.14 there and 14.0 with DIA-NN. So they are not evidence of a different mix.
+  - Lindsay mixed the samples (Ben, 2026-12-28). Do not ask her for proof of the mix.
+  - Rejected: a measured
+    organizer value as the expected ratio, because it changes with the search.
+- **Participants' reported ratios are observations (Ben, 2026-12-28).** We report what they sent. It
+  is not our job to explain why a site got its numbers. Rejected: guesses at the cause (sites 07, 10).
+- **Participants and data (Ben, 2026-12-28).** Use these terms and counts everywhere:
+  - Participating laboratory: returned raw data or results. 13.
+  - Reported result set (= submission): one set of species ratios with its peptide table. 15, from
+    12 laboratories. Sites 07, 10 and 14 sent two each. Site 05 sent raw data only.
+  - Organizer data: site 42. Not a participant.
+  - The paper has two parts. Part 1 uses the reported ratios and peptide quantities. Part 2 is the
+    organizers' own analysis of all deposited A/B/C raw data. It leaves out the site-42 homogeneity
+    and stability runs. The site-42 A/B/C runs stay in Fig 6.
+  Rejected: "14 labs across 7 countries returned data". 14 is the number of Table 1 rows, which
+  include site 42. The poster says that samples were distributed to 14 groups in 7 countries.
 - **Organizer data (site 42):** site 42 is an organizer site. Its role was to contribute data,
   not to report ratios, so its reported files are the blank templates and only participants are
   in the reported view. Its runs may be included in the reanalysis, and they already feed
