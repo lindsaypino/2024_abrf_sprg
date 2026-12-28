@@ -2,11 +2,12 @@
 
 ## Table1_participant_methods.tsv
 
-- Content: participant methods, one row per site. 14 rows and 13 columns (tab separated).
+- Content: methods, one row per site: 13 participating laboratories and the organizer data (site 42). 14 rows and 13 columns (tab separated).
 - Source: Ben's Downloads copy of the Drive file "Table1_participant_methods_HEADER_VERIFIED.tsv" (`/Users/ben/Downloads/Table1_participant_methods_HEADER_VERIFIED.tsv`).
 - The repo copy is NOT byte-identical to that file. The Institution, Country and Serial columns were removed for participant blinding (a country plus an instrument can identify a lab). Tokens inside "Acquisition method file (header)" cells that held a surname, a lab name or a person's initials are replaced by "[redacted]". All other cells are unchanged. The full original, with Institution, Country and Serial and without the redactions, is kept locally at `ignoreSprgData/confidential/Table1_participant_methods_FULL.tsv` (git-ignored).
 - Drive file ID or link: not known here. Not checked.
-- Columns: Site, Instrument (header), Acq software (header), Acq date (header), Acquisition mode, Quant strategy, Gradient / LC (header .meth or LC method), RT span (header), Fragmentation, Data-processing software, Acquisition method file (header), Detail source.
+- Columns: Site, Instrument (header), Acq software (header), Acq date (header), Acquisition mode, Quant strategy, Gradient / LC (header .meth or LC method), RT span (header), Fragmentation, Data-processing software, Acquisition method file (header), Detail source, Data role.
+- `Data role` (added 2026-12-28): 12 rows are "participant, reported ratios", site 05 is "participant, raw data only" and site 42 is "organizer data". The terms are defined in `FINDINGS.md` → Decisions (Participants and data).
 
 Compared against: the poster methods table (`poster/README.md`) and `paper_figures/README.md` and the header of `paper_figures/fig3_expected_vs_observed.ipynb`.
 
@@ -30,10 +31,10 @@ The Institution, Country and Serial columns are removed from the repo copy (blin
 ### Site 05
 
 - Table 1 has a full row: instrument "Bruker timsTOF Pro AND Thermo Q Exactive".
-- `paper_figures/README.md`: "site 05 | fake site, already excluded from all participant figures".
+- `paper_figures/README.md` said "site 05 | fake site" (corrected 2026-12-28).
 - `fig3_expected_vs_observed.ipynb` header: "EXCLUDED: 05, 42, 14/Templates (placeholder 'FAKEPEPTIDE' data)."
-- Conflict: Table 1 lists site 05 as a real site with header data. The curation notes call it fake. The poster has no site 05.
-- Same conflict for site 42: Table 1 has a row ("Thermo Orbitrap Exploris 480"). The Fig 3 header excludes it. The index says Fig 2 uses site 42. Needs Ben or Lindsay.
+- Resolved (Ben, 2026-12-28): site 05 is a real laboratory that sent raw data and no ratios. Only its result files are placeholders. Table 1 keeps the row. The poster has no site 05.
+- Site 42 is organizer data. Table 1 keeps the row. Figs 3 and 4 do not use it; Figs 2 and 5 do.
 
 ### Site 41
 

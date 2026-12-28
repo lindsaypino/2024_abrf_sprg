@@ -45,7 +45,10 @@
 - Sites 02 and 04: the same sum over rows with a value in both samples is close (within 3.3 %)
   but not equal.
 - Site 06 (log2 quantities): each reported ratio is within 3 % of the ratio of mean log2 values.
-  Only 1 of 9 is equal after rounding. So this is an indication, not proof.
+  Only 1 of 9 is equal after rounding. So this is an indication, not proof. Every summary of linear
+  quantities that was tried (sum, mean, median, geometric mean) is wrong by more than 4-fold for at
+  least one ratio. The methods text says that intensities "were divided" and names no log scale.
+  The Results say "consistent with". Do not ask the participant (Ben, 2026-12-28).
 - Interquartile range of log2(A/C), 13 submissions (no 14B, no 41): site 12 is 1.24 (human, rank
   3 from narrowest), 0.80 (bovine, rank 3) and 0.19 (trout, rank 1). Site 12 is not a broad one.
   Rows are not the same unit in all submissions (07 is precursors).
@@ -346,6 +349,16 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
 - **Agent-written prose** in `manuscript/` is tagged `[DRAFT PROSE]`; passages beyond the
   outline bullets are marked "NOT IN OUTLINE BULLETS" for Ben to keep or cut. Rejected: untagged
   prose mixed with the outline text.
+- **Participants and data (Ben, 2026-12-28).** Use these terms and counts everywhere:
+  - Participating laboratory: returned raw data or results. 13.
+  - Reported result set (= submission): one set of species ratios with its peptide table. 15, from
+    12 laboratories. Sites 07, 10 and 14 sent two each. Site 05 sent raw data only.
+  - Organizer data: site 42. Not a participant.
+  - The paper has two parts. Part 1 uses the reported ratios and peptide quantities. Part 2 is the
+    organizers' own analysis of all deposited A/B/C raw data. It leaves out the site-42 homogeneity
+    and stability runs. The site-42 A/B/C runs stay in Fig 6.
+  Rejected: "14 labs across 7 countries returned data". 14 is the number of Table 1 rows, which
+  include site 42. The poster says that samples were distributed to 14 groups in 7 countries.
 - **Organizer data (site 42):** site 42 is an organizer site. Its role was to contribute data,
   not to report ratios, so its reported files are the blank templates and only participants are
   in the reported view. Its runs may be included in the reanalysis, and they already feed
