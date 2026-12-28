@@ -107,6 +107,10 @@ by a README for the paper (`PLAN.md`, final step).
 - Abstract claim about the 2003 standard.
 - Ask Brian about site 08 (participant data or only "data"); the answer changes the methods owed below.
 
+**All authors**
+- Add your own generative AI use (tool and purpose) to the declaration at the end of
+  `manuscript/02_methods.md`, or confirm that you used none.
+
 **Methods needed to publish (by site; details in `FINDINGS.md` → Ben's drive folder)**
 Full per-site status (raw data, questionnaire, results, figures, Table 1, methods):
 `data/site_status.tsv`, made by `tools/site_status.py`. Internal working table, not for the paper.
