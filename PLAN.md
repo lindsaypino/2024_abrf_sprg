@@ -1,27 +1,24 @@
 # PLAN
 
 ## Status
-- **State:** All work is on `main` (public). All 15 curated submissions are in `data/reported/`;
-  justRatios, Figs 2–5 and three supps reproduce Lindsay's outputs. Fig 1 and supp drafts are
-  done. `manuscript/` has the outline prose plus `[DRAFT PROSE]` for Reported results, method
-  quality, Conclusions and the stability paragraph. 37 HOLE markers remain
-  (`grep -o '\[\[HOLE' manuscript/0*.md`). `REPRODUCE.md` maps every paper input to its location.
-  The README "Manuscript status" section is the working plan for collaborators and their agents:
-  big holes, unblocked writing, blocking decisions.
-- **Data:** all inputs are located except the SDRF and the DIA-NN `report.tsv`. Lindsay added
-  `data/site42/DIANN_out/` (files under 5 MB). Ben asked her for `report.tsv.gz`; waiting. Ben's drive folder
-  `2021 sPRG Material` has neither (FINDINGS → Ben's drive folder). Every file from that drive
-  that the project uses is now in this repo, the private repo or on MassIVE; the drive is not
-  needed. Per-site status: `data/site_status.tsv`. The site-42 runs are on public MassIVE. No more files
-  go to MassIVE (FINDINGS → Decisions).
+- **State:** Work is on `main` (public), except the Fig 6 draft and PR #8. The 15 submissions are in `data/reported/`;
+  justRatios, Figs 2–5 and three supps reproduce Lindsay's outputs. Fig 1 and the supps are done
+  as drafts. Fig 6 is a draft on branch `claude/project-thread-i3zii7` (Lindsay, DIA-NN); no pull
+  request yet. The terms and counts for participants are settled (FINDINGS → Decisions).
+  Most `manuscript/` sections have text, but much of it is AI-written proposal text (Part B, list).
+  35 HOLE markers remain (`grep -o '\[\[HOLE' manuscript/0*.md`). `REPRODUCE.md` maps every
+  paper input to its location. The README "Manuscript status" section is the working plan.
+- **Data:** all inputs are in the repo, the private repo or on MassIVE. The SDRF is in `tables/`.
+  `report.tsv.gz` is in `data/site42/DIANN_out/` and its checksums match. The site-42 runs are on
+  public MassIVE. Per-site status: `data/site_status.tsv`. No more files go to MassIVE
+  (FINDINGS → Decisions).
 - **Identity and authorship:** in the private repo `neely/sprg-2022-private`
   (`ignoreSprgData/confidential/TRUTH.md`). Ben decides authorship and the open conflicts there.
-- **Next action:** Ben cleans the account folder. Ask
-  Lindsay for the mixing records (is the delivered human A/C 15?), the SDRF and the site-42
-  methods. When `report.tsv.gz` arrives, check it and run the SAAV helper (Part A). Any agent may start the unblocked writing in the README list. Chase the methods of sites 14 and
-  41; put the site-12 note into the supplement. Settle the README "Unresolved conflicts".
-  Then: Ben reviews the `[DRAFT PROSE]`; Brian runs
-  the Fig 6 reanalysis into `data/reanalysis/`.
+- **Next action:** The authors decide on the AI-written text (Part B). Lindsay answers the
+  question on PR #8 (organizer human A/C of about 8, against the Fig 6 draft). Lindsay, Josue and
+  Brian confirm that 15 stays the expected human A/C. Brian answers on sites 08 and 13. Then:
+  blind-verify Fig 6, run the SAAV helper (Part A), chase the methods of sites 14 and 41, and put
+  the site-12 note into the supplement. Settle the README "Unresolved conflicts".
 - **Push:** Ben has push access. Push to `main` after the blinding grep.
 
 ## Goal
@@ -41,16 +38,16 @@ for co-author rounds.
 - [x] MassIVE manifest (path, size): `ignoreSprgData/manifest/`.
 - [x] Get the site-42 DIA-NN output `42/DIANN_out/`: Lindsay added the files under 5 MB in
       `data/site42/DIANN_out/` (merged to `main`).
-- [ ] Get `report.tsv.gz` from Lindsay (asked; only `fig5_homology_saav_helper` reads it). Check
-      the decompressed size and SHA-256 against `data/site42/README.md`, run the helper and diff
-      `output/fig5_saav_candidates.csv`.
+- [x] Get `report.tsv.gz` from Lindsay. Size and SHA-256 match `data/site42/README.md`.
+- [ ] Run `fig5_homology_saav_helper` and diff `output/fig5_saav_candidates.csv`.
 - [x] Download the study FASTA from MassIVE `search/` (`tools/fetch_fasta.py`, checksum-checked).
 - [x] Replace the hard-coded `D:/` paths (`SPRG_DATA_DIR`). Add `requirements.txt`.
-- [ ] Verify-regenerate Figs 2–5 and the supps. Figs 2–5 and three supps reproduce Lindsay's outputs (FINDINGS → Notebook verify-regenerate); `fig5_homology_saav_helper` waits for `report.tsv.gz`.
+- [ ] Verify-regenerate Figs 2–5 and the supps. Figs 2–5 and three supps reproduce Lindsay's outputs (FINDINGS → Notebook verify-regenerate); `fig5_homology_saav_helper` is not run yet.
 - [ ] Blind-verify the Fig 2, Fig 5 and `supp_ortholog_abundance` numbers (reproduced with
       Lindsay's code, not yet independently recomputed).
-- [ ] EncyclopeDIA run environment: Brian runs the reanalysis (no macOS smoke test needed unless Brian asks).
-- [ ] Fig 6 reanalysis (Brian; Lindsay's machine lacked memory): run the 52-file queue; outputs to `data/reanalysis/` (README there). Then write `fig6_reanalysis.ipynb`.
+- [ ] Fig 6 reanalysis: Lindsay's DIA-NN draft is on branch `claude/project-thread-i3zii7`. Open:
+      blind-verify its numbers; say why sites 01 and 04 are left out; change the Methods text, which
+      still describes an EncyclopeDIA reanalysis.
 - [x] Stability and homogeneity supp: `paper_figures/supp_stability_homogeneity.ipynb`.
 - [x] Blind-verify the site-42 stability medians (study-FASTA labels; FINDINGS → Site-42 stability).
 - [x] Ask Lindsay: what `neg20` is; is there a −80 °C set? (FINDINGS → Site-42 stability.)
@@ -79,7 +76,20 @@ for co-author rounds.
 - [x] `manuscript/refs.md` (PMIDs with quoted PubMed titles; HOLEs listed in the file)
 - [ ] Section layout: STYLE.md wants combined Results and Discussion; Communications Biology
       lists separate sections (see `manuscript/JOURNAL_RULES.md`). Ben decides.
-- [ ] Draft sections. Done: Introduction, Methods (outline prose), Results (outline prose + draft prose for Reported results and method quality), Conclusions (draft prose). Open: Reanalysis (Brian), homology prose, stability sentence, Abstract results.
+- [ ] Draft sections. Done: Introduction, Methods (outline prose), Results (outline prose + draft prose for Reported results and method quality), Conclusions (draft prose). Open: Reanalysis.
+- [ ] AI-written text: use it or not? It was made as a proposal. Ben's intent (2026-12-28): the
+      authors write their own text to the same effect. Authors confirm, then replace it. The
+      `[DRAFT PROSE]` tag does not mark all of it. The list (from the notes in each file):
+      - [ ] Abstract: the second paragraph (results).
+      - [ ] Introduction: the first sentence, and paragraphs 2 to 4 except the marked outline and
+            abstract sentences. NOT TAGGED.
+      - [ ] Methods: "Participants, organizer data and the two parts" (NOT TAGGED; wording agreed
+            with Ben in part), the EncyclopeDIA settings, "Analysis of reported results" and
+            "Reanalysis of raw data" (`[FROM REPO]`), and the generative AI declaration.
+      - [ ] Results, reported results: all five paragraphs. Only the first is tagged.
+      - [ ] Results: method quality; homology from the tag on; stability.
+      - [ ] Conclusions: all three paragraphs. The second is not tagged.
+      - [ ] Then make the generative AI declaration in Methods match what stays.
 - [ ] Blind verifier checks every number in the draft
 - [x] Holes list by owner (README "To do"; HOLE markers in `manuscript/`)
 - [x] Big-picture review of the manuscript against the repo (README "Manuscript status").
@@ -147,7 +157,7 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
 - Supplementary figure numbers S1 to S6 are provisional: demographics, reported ratios, shared
   labels, homology overlap, ortholog abundance, stability (order of first use in the Results).
   S1 (Results, participant paragraph) and S6 (Methods, stability paragraph) are not in the text
-  yet. Add them after the open Methods and SDRF pull request is merged.
+  yet. That pull request is merged, so they can be added.
 - Is ratio compression well described for label-free data? The Results say so. One cited abstract
   says that label-free data do not have this bias (`manuscript/refs.md`, RatioCompression2013).
   Marked in the Results for Brian's feedback (Lindsay, 2026-12-23).

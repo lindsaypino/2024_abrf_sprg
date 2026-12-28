@@ -348,7 +348,9 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   pushed. Rejected: push the 40-commit working history.
 - **Agent-written prose** in `manuscript/` is tagged `[DRAFT PROSE]`; passages beyond the
   outline bullets are marked "NOT IN OUTLINE BULLETS" for Ben to keep or cut. Rejected: untagged
-  prose mixed with the outline text.
+  prose mixed with the outline text. The tag is not complete: some agent-written paragraphs have
+  none (list in `PLAN.md`, Part B). The text was made as a proposal, for the authors to replace
+  with their own (Ben, 2026-12-28).
 - **Participants and data (Ben, 2026-12-28).** Use these terms and counts everywhere:
   - Participating laboratory: returned raw data or results. 13.
   - Reported result set (= submission): one set of species ratios with its peptide table. 15, from

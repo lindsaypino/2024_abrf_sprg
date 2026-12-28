@@ -85,7 +85,6 @@ by a README for the paper (`PLAN.md`, final step).
 
 ## To do (details and status in `PLAN.md`)
 **Lindsay**
-- Organizer DIA-NN `report.tsv` as `report.tsv.gz` (only the SAAV helper reads it).
 - Mixing records: is the delivered human A/C 15? (Big hole 2.)
 - Methods details: trypsin and digestion protocol, PRTC/7x5 spike-ins (added or not), the
   stability runs (neg20, "initial", any −80 °C set), DIA-NN version and settings.
@@ -98,7 +97,7 @@ by a README for the paper (`PLAN.md`, final step).
 - Include the "intentionally bad" DIA-window and single-GPF-fraction data or not.
 
 **Ben**
-- Review the `[DRAFT PROSE]` in `manuscript/` and keep or cut the passages marked
+- Decide on the AI-written text in `manuscript/` (list in `PLAN.md`, Part B), and keep or cut the passages marked
   "NOT IN OUTLINE BULLETS".
 - Explain the reported human A/C ratios of site 10, which sit far below the participant's
   own peptide data (HOLE in `manuscript/03_results.md`; with Lindsay and Brian).
@@ -137,5 +136,6 @@ Every site that appears in the paper needs a methods text, organizers included.
 
 **Writing**
 - `manuscript/` has the outline prose in section files with `[[HOLE: ...]]` markers. Draft
-  prose (tagged `[DRAFT PROSE]`) covers reported results, method quality and conclusions.
+  prose covers most sections. It is AI-written proposal text, for the authors to replace with
+  their own. `[DRAFT PROSE]` marks only part of it; the full list is in `PLAN.md`, Part B.
   What is unblocked now: see "Writing that is unblocked now" above.
