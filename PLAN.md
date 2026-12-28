@@ -14,9 +14,8 @@
   (FINDINGS → Decisions).
 - **Identity and authorship:** in the private repo `neely/sprg-2022-private`
   (`ignoreSprgData/confidential/TRUTH.md`). Ben decides authorship and the open conflicts there.
-- **Next action:** The authors decide on the AI-written text (Part B). Lindsay answers the
-  question on PR #8 (organizer human A/C of about 8, against the Fig 6 draft). Lindsay, Josue and
-  Brian confirm that 15 stays the expected human A/C. Brian answers on sites 08 and 13. Then:
+- **Next action:** The authors decide on the AI-written text (Part B). Lindsay updates PR #8 to
+  the settled expected ratio (15; FINDINGS → Decisions). Brian answers on sites 08 and 13. Then:
   blind-verify Fig 6, run the SAAV helper (Part A), chase the methods of sites 14 and 41, and put
   the site-12 note into the supplement. Settle the README "Unresolved conflicts".
 - **Push:** Ben has push access. Push to `main` after the blinding grep.

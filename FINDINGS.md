@@ -351,6 +351,21 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   prose mixed with the outline text. The tag is not complete: some agent-written paragraphs have
   none (list in `PLAN.md`, Part B). The text was made as a proposal, for the authors to replace
   with their own (Ben, 2026-12-28).
+- **The expected human A/C ratio is 15 (locked, 2026-12-28).**
+  - "Expected" means the ratio that the mixture design sets: 45 % / 3 % = 15
+    (`design/mixture_design.tsv`). It does not mean a measured value. All expected ratios come from
+    `design/expected_ratios.py`.
+  - The measurements agree with it. The organizer A/B/C runs with DIA-NN
+    (`data/site42/DIANN_out/report.pr_matrix.tsv`; stripped, species-unique peptides with a value in
+    A and C; median) give human 14.0, bovine 0.104 and trout 1.00. The design is 15, 0.106 and 1.
+    The peptide medians of submissions 03, 06, 10A, 10B and 14A are 13.3 to 15.5
+    (`data/justRatios/recalculated_ratios.tsv`).
+  - The organizer values of 7.1 to 8.1 come from the EncyclopeDIA search. The same three "initial"
+    files give 7.14 there and 14.0 with DIA-NN. So they are not evidence of a different mix.
+  - Limit: the amounts that went into the tubes were not recorded, as far as we know. The paper
+    says this once, as a limitation.
+  - Reopen only if a mixing record with measured amounts is found. Rejected: a measured
+    organizer value as the expected ratio, because it changes with the search.
 - **Participants and data (Ben, 2026-12-28).** Use these terms and counts everywhere:
   - Participating laboratory: returned raw data or results. 13.
   - Reported result set (= submission): one set of species ratios with its peptide table. 15, from

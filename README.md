@@ -53,12 +53,8 @@ by a README for the paper (`PLAN.md`, final step).
 1. **No reanalysis.** The study has two views: reported and reanalysis. Only the reported view
    exists. The outline claim "Reanalysis does not make results exponentially better" cannot be
    tested until Brian's run. The Abstract and Conclusions need it.
-2. **Is the expected human A/C of 15 what is in the tubes?** The organizers' own stability data
-   gives human A/C of about 8 in all batches (`FINDINGS.md`, Site-42 stability). Three
-   participants' own peptide medians reach 13 to 15.5. The draft calls low reported values
-   "compression". If the delivered mix is not 15:1, the main finding changes. Mixing used TIC
-   normalisation of preliminary runs. Ask Lindsay for the mixing records before more Results text
-   uses the word "underestimated". This is a question, not a new analysis.
+2. **Settled: the expected human A/C is 15**, the design ratio (`FINDINGS.md` → Decisions, locked).
+   The as-mixed amounts were not recorded, as far as we know. The paper says so as a limitation.
 3. **Outline and data disagree.** The outline concludes "most labs performed well". The data:
    every submission has the right direction; every human A/C is low. "Performed well" needs a
    criterion (authors).
@@ -85,7 +81,6 @@ by a README for the paper (`PLAN.md`, final step).
 
 ## To do (details and status in `PLAN.md`)
 **Lindsay**
-- Mixing records: is the delivered human A/C 15? (Big hole 2.)
 - Methods details: trypsin and digestion protocol, PRTC/7x5 spike-ins (added or not), the
   stability runs (neg20, "initial", any −80 °C set), DIA-NN version and settings.
 
