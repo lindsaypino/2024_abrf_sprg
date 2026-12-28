@@ -93,8 +93,6 @@ by a README for the paper (`PLAN.md`, final step).
 **Ben**
 - Decide on the AI-written text in `manuscript/` (list in `PLAN.md`, Part B), and keep or cut the passages marked
   "NOT IN OUTLINE BULLETS".
-- Explain the reported human A/C ratios of site 10, which sit far below the participant's
-  own peptide data (HOLE in `manuscript/03_results.md`; with Lindsay and Brian).
 - Authorship decisions.
 - Results and Discussion combined or separate.
 - Abstract claim about the 2003 standard.

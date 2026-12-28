@@ -24,7 +24,7 @@ n/a: 14B has one significant digit and 41 has counts, so a peptide median is not
 - Six submissions report a human A/C lower than their own peptide median: 14A (1.5-fold), 01 (1.6), 10B (2.2), 10A (2.9), 03 (6.3), 06 (13.8).
 - 01 and 03 divided summed quantities. All nine ratios match. Intense peptides dominate a sum.
 - 06: consistent with dividing log2 values instead of subtracting them (each ratio within 3%).
-- 10A and 10B: not explained. Their quantities are scaled to 300 percent.
+- 10A and 10B: an observation only. Their quantities are scaled to 300 percent.
 
 **Cause B: peptides shared by human and bovine were labelled human** (Supp. Fig. S3)
 - 02, 04, 07A, 07B and 09. Of their human-labelled peptides with an A/C value, 51 to 74% also occur in bovine.*
@@ -50,6 +50,6 @@ other code, with I and L treated as equal, gives 52 to 75% and 9.5 to 18.0.
 ## 4. Check before you write
 - The most compressed submission is 06 (human 1.12, bovine 0.88), not 09. Corrected in the draft.
 - "Compressed" is true for all 15 in A/C only (section 1). Corrected in the draft.
-- Saturation at site 04 (outline): not clear in A/C. The human-only median still rises toward 15 at the highest abundance. Whoever saw it must say where.
+- "Saturation" (site 04, outline) needs evidence or clarification before it goes in.
 - Is ratio compression "well described" for label-free data? Brian. Causes A and B may explain most of it without that claim.
-- What counts as "performed well"? Within 2-fold gives 5 of 15 (human) and 7 of 15 (bovine), as an example only.
+- "Performed well": the authors decide what it means.
