@@ -70,8 +70,8 @@ for co-author rounds.
 - [x] Deposit the organizer raw files (site-42 A/B/C and stability runs) on MassIVE (update of 2026-12-03; map in `REPRODUCE.md`).
 - [x] MassIVE: remove the 7 unredacted identity files listed in `REPRODUCE.md` (FINDINGS → Data provenance).
 - [x] Validate the SDRF and add it to `tables/` (from Lindsay's Drive; checks in `tables/README.md`).
-- [ ] Refresh the printed outputs stored in `supp_participant_demographics.ipynb` (they show the
-      6-questionnaire run; the figure file is current). Needs Jupyter.
+- [x] Re-render `supp_participant_demographics.ipynb` for the 13 participating laboratories (stored
+      outputs refreshed).
 
 ## Part B: manuscript
 - [x] `manuscript/STYLE.md` (Ben's style guide)
@@ -113,10 +113,8 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03.
   ratios is not in the participant results. Its runs are only "data". The manuscript does not
   mention site 08 until this is settled.
 - Which data sets enter the reanalysis (Fig 6)? The scope is all deposited A/B/C raw data without
-  the site-42 homogeneity and stability runs (FINDINGS → Decisions). Do the site-42 A/B/C runs
-  stay in Fig 6? Does site 05 enter? State why any data set is left out.
-- Do the demographics counts include the organizer row? The figure counts all 14 Table 1 rows,
-  but there are 13 participating laboratories. A change needs a new render. (Ben)
+  the site-42 homogeneity and stability runs (FINDINGS → Decisions). The site-42 A/B/C runs
+  stay in Fig 6. Does site 05 enter? State why any data set is left out.
 - Site 12: its methods note also names FAIMS. The Methods text says that one participant used it.
   Check. (Ben)
 - Methods still owed (table in `README.md`): 14 and 41 (none), 12 (note on Ben's drive, not yet

@@ -350,15 +350,13 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   outline bullets are marked "NOT IN OUTLINE BULLETS" for Ben to keep or cut. Rejected: untagged
   prose mixed with the outline text.
 - **Participants and data (Ben, 2026-12-28).** Use these terms and counts everywhere:
-  - Participating laboratory: returned raw data or results. 13: eleven volunteer laboratories and
-    two laboratories of sPRG members.
+  - Participating laboratory: returned raw data or results. 13.
   - Reported result set (= submission): one set of species ratios with its peptide table. 15, from
     12 laboratories. Sites 07, 10 and 14 sent two each. Site 05 sent raw data only.
   - Organizer data: site 42. Not a participant.
   - The paper has two parts. Part 1 uses the reported ratios and peptide quantities. Part 2 is the
     organizers' own analysis of all deposited A/B/C raw data. It leaves out the site-42 homogeneity
-    and stability runs.
-  - Do not name the sites of sPRG members (blinding).
+    and stability runs. The site-42 A/B/C runs stay in Fig 6.
   Rejected: "14 labs across 7 countries returned data". 14 is the number of Table 1 rows, which
   include site 42. The poster says that samples were distributed to 14 groups in 7 countries.
 - **Organizer data (site 42):** site 42 is an organizer site. Its role was to contribute data,

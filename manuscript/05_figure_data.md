@@ -14,7 +14,7 @@ DRAFT NOTES (delete before submission)
 | Fig. 4 | 1, reported results | Peptide quantities and species labels as reported by participants: 15 submissions from 12 laboratories. |
 | Fig. 5 | Worked example | Organizer data (the same three runs as Fig. 2); not a participant submission. |
 | Fig. 6 | 2, reanalysis | Raw files processed by the organizers with one workflow; homogeneity and stability runs excluded [[HOLE: number of data sets and laboratories, after the run is final]]. |
-| Supplementary Fig. S1 (participant breakdown) | Methods | Table 1 (13 participating laboratories and the organizer data) and the participants' questionnaires. |
+| Supplementary Fig. S1 (participant breakdown) | Methods | Table 1 and the participants' questionnaires: the 13 participating laboratories, without the organizer data. |
 | Supplementary Fig. S2 (reported ratios) | 1, reported results | Species ratios as reported by participants: 15 submissions from 12 laboratories. |
 | Supplementary Fig. S3 (shared peptide labels) | 1, reported results | Peptide quantities and species labels as reported by participants: 15 submissions from 12 laboratories. |
 | Supplementary Fig. S4 (homology overlap) | Design | Protein sequences of the study FASTA; no measured data. |
