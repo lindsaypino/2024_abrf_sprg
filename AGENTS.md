@@ -90,7 +90,7 @@ figure notebooks. When you delegate this kind of work, state this rule in the br
    limitations, dead-ends, reference). **Decisions** holds choices and why.
 4. `JOURNAL.md`: recent debriefs, only if you need the backstory.
 5. `paper_figures/README.md`: figure index and how each notebook works (Lindsay's file).
-6. `REPRODUCE.md` (when it exists): exact commands and data provenance.
+6. `REPRODUCE.md`: exact commands and data provenance.
 7. For identity or authorship questions: `ignoreSprgData/confidential/TRUTH.md` (private repo).
 
 `README.md` is for humans arriving cold. Keep it in sync (see End of session).

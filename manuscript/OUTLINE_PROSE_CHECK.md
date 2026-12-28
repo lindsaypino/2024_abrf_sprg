@@ -19,17 +19,17 @@ repo file covers it; needs a source or an author).
 | Methods | Concatenated FASTA has "80,354 entries" | conflict, explained | The files have 80,335 (23,844 + 20,607 + 35,813 + 71). 80,354 is the sum of the per-species counts in the participant instructions, which do not match the files. Use 80,335 (`FINDINGS.md`). |
 | Methods | 24 h total instrument time limit | match | Participant instructions (`FINDINGS.md`). |
 | Methods | Instruments: QE, QE HF, Fusion, Fusion Lumos, Eclipse, Exploris 480; timsTOF Pro, Pro 2, HT | match (partial) | `tables/Table1_participant_methods.tsv` lists all of these. |
-| Methods | Evosep One (30 SPD); LC systems listed | match | Not a column in public Table 1. Checked against the participants' methods texts (private repo). The list is not complete, so the text says "including". |
-| Methods | Gradients "from 35 to 180 min" | unchecked | `paper_figures/README.md` states the same range; not re-derived from raw headers. |
+| Methods | Evosep One (30 SPD); LC systems listed | match | Not a column in public Table 1. Checked against the participants' methods texts (private repo). The text now has the full list (2026-12-28). |
+| Methods | Gradients "from 35 to 180 min" | corrected (2026-12-28) | The old range mixed gradients and run times. Now about 25 to 150 min, from the raw headers and, for site 05, its docx (Table 1). |
 | Methods | "10 of 14" labs used DIA | resolved: now "9 of 13" (Ben, 2026-12-28) | Participating laboratories only, without the organizer row 42. Rows with any DIA: 01, 02, 03, 04, 05, 06, 07, 09, 14 = 9. |
-| Methods | "two labs collecting both DDA and DIA" | conflict | Table 1: 05 (DDA and DIA), 02 (DDA library), 04 (DDA library), 09 ("DDA also collected"). Count depends on the definition. |
+| Methods | "two labs collecting both DDA and DIA" | corrected (2026-12-28) | Four deposited both: 02, 04, 05 and 07. Three of them (02, 04, 07) used the DDA for a library. |
 | Methods | One TMT lab with offline high-pH fractionation on an Eclipse | match (partial) | Table 1 row 12: TMT, 9 fractions, Eclipse. "high-pH" not in Table 1. |
-| Methods | One lab used FAIMS | match | Table 1 row 10. |
+| Methods | One lab used FAIMS | corrected (2026-12-28) | Two: sites 10 and 12 (raw files). |
 | Methods | Stability/homogeneity: early, middle, late batches; RT, −20 °C, −80 °C | resolved in part: RT and −20 °C confirmed; −80 °C not found (Lindsay, 2026-12-22) | Site-42 run names show RT_01/06/11 and neg20_06 only (`bin/02_Stability_homogeneity/02_stability_homogeneity.R`). No −80 °C run name seen. |
 | Methods | Data availability paragraph | **do not copy** | It gives the private FTP account login. Cite the public deposit MSV000097233 / PXD061455 instead (`AGENTS.md`). |
 | Results | Fold changes span "1.56 - 15" | conflict (rounding) | `design/expected_ratios.tsv`: smallest is bovine B/C 0.6383 (1/0.6383 = 1.567, i.e. 1.57); largest is human A/C 15. |
 | Results | "14 labs across 7 countries returned data" | replaced (Ben, 2026-12-28) | 14 was the number of Table 1 rows. The text now says 13 laboratories returned data and 12 reported 15 sets of ratios. No country count is given. |
-| Results | Software list (EncyclopeDIA, Spectronaut, MaxQuant, ...) | unchecked | Table 1 column "Data-processing software"; site 14 software conflict is open in `PLAN.md`. |
+| Results | Software list (EncyclopeDIA, Spectronaut, MaxQuant, ...) | corrected (2026-12-28) | MaxQuant removed: only the site 09 questionnaire names it. Source: Table 1, "Data-processing software". |
 | Results | Human and cow share more tryptic peptides than either does with trout | unchecked | Homology supp not yet ported (`PLAN.md`). |
 | Methods | ~25 µg aliquots per vial | match | Participant instructions: "25 μg dried down peptides" per tube. The 2022 planning doc's 20 µg/vial was not used. |
 | Methods | Peptides mixed at the peptide level | match, add detail | Instructions: concentrations "normalized based on total ion current of preliminary LC-MS/MS runs", then mixed. Methods should say TIC-based, not gravimetric. |

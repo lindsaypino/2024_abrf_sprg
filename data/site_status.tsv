@@ -7,10 +7,10 @@ site	raw_on_massive	questionnaire	pepquant	reported_ratios	in_figures	table1	sup
 06	9	filled	yes	yes	06	yes; software: DIA-NN v1.8	full	filled
 07	17	filled	yes	yes	07A,07B	yes; software: Spectronaut Pulsar v16	full	filled
 08	33	blank template	no data (see data/curation.tsv)	no	excluded	no row	none	none or blank
-09	10	filled	yes	yes	09	yes; software: DIA-NN 1.8.1 (+ MaxQuant)	full	filled
+09	10	filled	yes	yes	09	yes; software: DIA-NN 1.8.1	full	filled
 10	18	filled	yes	yes	10A,10B	yes; software: Proteome Discoverer v2.5	full	filled
 11	9	filled	yes	yes	11	yes; software: MetaMorpheus v0.0.320	full	filled
-12	9	blank template	yes	yes	12	yes; software: not reported	coming	filled
+12	9	blank template	yes	yes	12	yes; software: Proteome Discoverer 3.0	coming	filled
 13	0	blank template	no data (see data/curation.tsv)	no	excluded	no row	none	none or blank
 14	12	filled	yes	yes	14A,14B	yes; software: Scaffold DIA v3.3.1	none	none or blank
 41	9	filled	yes	yes	41	yes; software: Trans-Proteomic Pipeline v6.1.0	coming	none or blank

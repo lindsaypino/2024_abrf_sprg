@@ -177,6 +177,30 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   A, B and C, of about 56,944 each; checked 2026-12-24). DIA-NN prints "cannot read frame". The
   organizer copies are intact.
 
+### Methods check against the raw files (2026-12-28)
+- Method: the first 3 MB of 21 Thermo `.raw` files and 4 Bruker `analysis.tdf` files on MassIVE (`raw/` and
+  the update folder) hold the instrument method as text. 1 to 4 files per site were read, not every run.
+  All 13 participating laboratories and the organizer runs are covered. Not blind-verified.
+- FAIMS: two sites, 10 (Fusion) and 12 (Eclipse; TMTpro SPS-MS3). The set voltages are also in the scan
+  records at the end of the files (1 file for site 10, 2 for site 12). A site 02 file has none (control).
+- Gradients and run times: `tables/Table1_participant_methods.tsv`. The site 05 gradients come from its
+  docx only. The older range of 35 to 180 min mixed gradients with run times.
+- DDA and DIA files were both deposited by 02, 04, 05 and 07. Sites 02, 04 and 07 used the DDA for a
+  library. Site 09 deposited DIA only; its MaxQuant and DDA answers have no files.
+- Organizer runs (site 42, room temperature and -20 °C): one method on all files read.
+- Raw files cannot confirm search software. Those names come from the participants.
+- DIA-NN quantity: `report.pr_matrix.tsv` (site 42) equals `Precursor.Normalised` in `report.tsv.gz`
+  for all 63,814 values (precursor and run).
+
+### DIA-NN versions (read 2026-12-28)
+- The licence file of 1.8.1 names no type of user. The Academia licence of 2.x says "solely for the
+  purpose of academic research or education". It does not name government users. It allows cloud
+  computers, and computers "not in your immediate possession", only for collaborative use.
+- Newest versions found: 2.7.0 Academia and 2.8.0 Enterprise (GitHub `vdemichev/DiaNN`).
+- No source gives the memory need for timsTOF files, for any version.
+- One version must be used for the whole of Fig 6. A newer version means a new search of all DIA
+  submissions and of site 42 (Figs 2, 5 and 6), and a decision by Ben and Lindsay.
+
 ### In-silico homology overlap (study FASTA)
 - `paper_figures/supp_homology_overlap.ipynb`: unique tryptic peptides from the three species
   FASTA files (cleave after K/R, not before P; up to 2 missed cleavages; length 6–50; I and L

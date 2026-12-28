@@ -42,7 +42,7 @@ It will update Fig 6, and we do not expect it to change the message.
 
 **The plan** (details, owners and open questions in `PLAN.md`)
 1. Ben: put intact site 04 raw files on MassIVE and run DIA-NN on sites 01 and 04. Then update Fig 6.
-2. AI, then Ben: check the Methods against the participants' methods, our own methods and the raw files.
+2. Done: the Methods and Table 1 were checked against the participants' methods and the raw files.
 3. Lindsay: check that the three points of the paper are clear (`manuscript/04_conclusions.md`).
 4. Authors: replace the AI-written proposal text with our own, and fill the `[[HOLE: ...]]` markers.
 5. Last checks of every number, then submit.
@@ -71,9 +71,9 @@ Every site that appears in the paper needs a methods text, organizers included.
 | 01–04, 06, 07, 09–11 | Supplemental methods appendix | Nothing |
 | 05 | Appendix has LC-MS/MS only | Data analysis; needed only if 05 stays in (no results sent) |
 | 12 | Appendix says "Coming"; a separate methods note exists (private repo) | Put the note in the appendix |
-| 14 | None (no appendix; methods docx is the blank template) | All |
-| 41 | None (appendix says "coming"; methods docx is the blank template) | All |
-| 42 (organizers) | DIA-NN settings from the run logs (`data/site42/DIANN_out/`); none for LC-MS/MS or the stability search | LC-MS/MS and EncyclopeDIA settings (Lindsay) |
+| 14 | None (no appendix; methods docx is the blank template) | All; the raw file headers give the LC and MS settings |
+| 41 | None (appendix says "coming"; methods docx is the blank template) | All; the raw file headers give the LC and MS settings |
+| 42 (organizers) | In `manuscript/02_methods.md`: LC-MS/MS, DIA-NN and the stability search | Column and peptide load (Lindsay) |
 | 08 | None; no results, no questionnaire, not in Table 1 | All, if 08 is in the paper |
 | SDRF | Found: `tables/sPRG2022_participants_sdrf.tsv` | Check the data-file names against MassIVE |
 

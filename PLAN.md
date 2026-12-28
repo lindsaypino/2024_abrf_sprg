@@ -17,7 +17,8 @@ Draft in Markdown in `manuscript/`. Export to Word or Google Docs for co-author 
 1. [ ] **Site 04 raw files (Ben).** The MassIVE copies have damaged blocks. Upload the intact organizer
        copies by FTP to the main MassIVE dataset. Update `REPRODUCE.md` after that.
 2. [ ] **DIA-NN for sites 01 and 04 (Ben).** Use the version, library, FASTA and settings in
-       `data/reanalysis_diann/README.md`. 32 GB of memory was not enough; 64 GB is an estimate.
+       `data/reanalysis_diann/README.md`. 32 GB of memory was not enough.
+       Ben has a computer with more than 100 GB. If 1.8.1 fails there too, see FINDINGS → DIA-NN versions.
 3. [ ] **Fig 6.** Add both sites to `SITES` in `fig6_reanalysis.ipynb`, remove the note under the
        figure, blind-verify the new ratios. If the sites stay out, the legend and Methods say why.
 4. [x] **Methods check (AI, then Ben).** Done 2026-12-28 (`436319f`). The Methods, Table 1 and the
@@ -56,9 +57,9 @@ The `[DRAFT PROSE]` tag does not mark all of it.
 
 ## Open questions
 **Ben or Lindsay**
-- Site 03: which ratios did the site report? Its methods docx gives human A/C 0.29. The result file that
-  we use gives 2.22, which is the opposite direction (FINDINGS, site 03 methods docx). The text says that
-  all 15 submissions have the right direction, so settle this before submission.
+- Site 03: which ratios did the site report? Its methods docx and the result file that we use disagree,
+  and the human A/C ratios have opposite directions (values: FINDINGS → Ben's drive folder). The text
+  says that all 15 submissions have the right direction, so settle this before submission.
 
 **Ben**
 - Which data sets are in the final Fig 6? It has 02, 03, 06, 07A, 07B, 09, 14A and 42; 01 and 04 are to come.
@@ -66,6 +67,8 @@ The `[DRAFT PROSE]` tag does not mark all of it.
 - Results and Discussion: combined (`STYLE.md`) or separate (`JOURNAL_RULES.md`)?
 - Do any of the four participant files that are only in the private repo go to `data/reported/`
   (FINDINGS → Drive-only participant files)?
+- The Introduction cites PMID 25545627 for a human, yeast and *E. coli* mix. Its abstract says "mouse,
+  yeast, Escherichia coli". Move the citation, or change the sentence?
 - What is the exact MassIVE snapshot date to pin? Do this after step 1.
 - Does the study FASTA fit SRM 1947a? Expected, not confirmed.
 
@@ -79,8 +82,7 @@ The `[DRAFT PROSE]` tag does not mark all of it.
 
 **Lindsay**
 - Methods holes: the msconvert version (Fig 6), and the column and peptide load of the organizer runs.
-- `paper_figures/README.md` still gives the old gradient range (35 to 180 minutes). The Methods now say
-  about 25 to 150 min.
+- `paper_figures/README.md` still gives the old gradient range. The Methods and Table 1 have the new one.
 - Which paper compares label-free and labeled quantification (Introduction)?
 - Why do the poster's stability medians differ from the repo's (FINDINGS → Site-42 stability)?
 - Stability image in the pptx has two panels titled "Batch 06". Which is which?

@@ -2,6 +2,24 @@
 
 Newest entry first.
 
+## 2026-12-28 (last): Methods check, and the plan to finish
+- Merged PRs 8, 12 and 13. Recorded the three points of the paper. Cut the plan down to the last steps.
+- Checked the Methods against the participants' documents and the raw files. Ben asked for the raw files.
+  They corrected the first list, which had used a run time as a gradient. Corrected the Methods, Table 1,
+  the Results software list and the demographics supp. Results: `FINDINGS.md` (Methods check).
+- Read the DIA-NN licences, because Ben may use a newer version for the timsTOF sites.
+
+### Debrief
+1. Least confident: the site 05 gradients, which only its docx gives. The chromatography files in its
+   `.d` folders may prove them right or wrong. Next, "Proteome Discoverer" for site 12, which wrote
+   "Thermo Discoverer".
+2. Unstated assumption: the 1 to 4 files read for each site stand for all its runs.
+3. Biggest thing missed: the site 03 ratio conflict was known, but not its effect on the claim that all
+   15 submissions have the right direction.
+4. Could have been better: read the raw headers first, before the list went to Ben. One commit and
+   push went out before Ben saw it.
+5. Suggest: settle site 03 before the Abstract and Conclusions are rewritten.
+
 ## 2026-12-28 (later): Fig 6 with DIA-NN
 - Searched the Orbitrap DIA submissions with DIA-NN, because the EncyclopeDIA run was stuck. Lindsay
   chose the layout. A blind verifier recomputed the ratios. Results: `FINDINGS.md` (Fig 6 DIA-NN reanalysis).
