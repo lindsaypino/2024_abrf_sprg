@@ -82,3 +82,12 @@ Table 1 has no A/B key column. Add A/B rows or an A/B note before the paper uses
 - Site 14: "Gradient / LC" = "120 min gradient (3-42% B in 120 min; 180 min total method)". "RT span (header)" = "148 min". Not checked against the file.
 - Site 05: Detail source "Headers only". Two instruments in one row.
 - The EncyclopeDIA queue in `paper_figures/README.md` lists "sites 02, 03, 06, 07, 09, 14, 42" for Orbitrap and "sites 01, 04" for ToF. Table 1 lists site 42 as an "Exploris 480" and site 01 as "Bruker timsTOF HT". These agree.
+
+## sPRG2022_participants_sdrf.tsv
+
+- Content: SDRF-Proteomics file for the participant runs. 161 rows (runs or TMT channels) and 28 columns.
+- Source: Lindsay's Google Drive file "sPRG2022_participants_sdrf.tsv" (Drive id `1OjVVf8cBITmCtk-M1Rj_jM6pLDdoJmMn`, modified 2026-07-07; the outline links to it). Copied without change.
+- SHA-256: `473c9e6441673b708b7a438f2821731d017f0d39d82d976f1d03427c0d19e5bc`.
+- Blinding: grep for every term in `blinding_terms.txt` and for email and ORCID patterns gives no hits. Labs are named `Lab01` to `Lab42` (site IDs).
+- Checks (2026-12-22): `parse_sdrf validate-sdrf` (sdrf-pipelines 2.0.0, structural only, no ontology check) passes with two warnings (no `comment[sdrf version]` and `comment[sdrf template]` columns). The proportion columns for A, B and C equal `design/mixture_design.tsv`. 14 labs (01-07, 09-12, 14, 41, 42). Lab42 has only the three `42_exploris480_DIA` runs (no stability runs). Lab12 rows give high-pH reversed-phase fractionation.
+- Not checked: that every `comment[data file]` exists on MassIVE.

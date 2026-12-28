@@ -25,7 +25,7 @@ repo file covers it; needs a source or an author).
 | Methods | "two labs collecting both DDA and DIA" | conflict | Table 1: 05 (DDA and DIA), 02 (DDA library), 04 (DDA library), 09 ("DDA also collected"). Count depends on the definition. |
 | Methods | One TMT lab with offline high-pH fractionation on an Eclipse | match (partial) | Table 1 row 12: TMT, 9 fractions, Eclipse. "high-pH" not in Table 1. |
 | Methods | One lab used FAIMS | match | Table 1 row 10. |
-| Methods | Stability/homogeneity: early, middle, late batches; RT, −20 °C, −80 °C | unchecked | Site-42 run names show RT_01/06/11 and neg20_06 only (`bin/02_Stability_homogeneity/02_stability_homogeneity.R`). No −80 °C run name seen. |
+| Methods | Stability/homogeneity: early, middle, late batches; RT, −20 °C, −80 °C | resolved in part: RT and −20 °C confirmed; −80 °C not found (Lindsay, 2026-12-22) | Site-42 run names show RT_01/06/11 and neg20_06 only (`bin/02_Stability_homogeneity/02_stability_homogeneity.R`). No −80 °C run name seen. |
 | Methods | Data availability paragraph | **do not copy** | It gives the private FTP account login. Cite the public deposit MSV000097233 / PXD061455 instead (`AGENTS.md`). |
 | Results | Fold changes span "1.56 - 15" | conflict (rounding) | `design/expected_ratios.tsv`: smallest is bovine B/C 0.6383 (1/0.6383 = 1.567, i.e. 1.57); largest is human A/C 15. |
 | Results | "14 labs across 7 countries returned data" | unchecked | Country is in the private repo only. 14 = Table 1 rows; 10 submissions have reported files in `data/reported/`. Define "returned data". |
@@ -33,5 +33,5 @@ repo file covers it; needs a source or an author).
 | Results | Human and cow share more tryptic peptides than either does with trout | unchecked | Homology supp not yet ported (`PLAN.md`). |
 | Methods | ~25 µg aliquots per vial | match | Participant instructions: "25 μg dried down peptides" per tube. The 2022 planning doc's 20 µg/vial was not used. |
 | Methods | Peptides mixed at the peptide level | match, add detail | Instructions: concentrations "normalized based on total ion current of preliminary LC-MS/MS runs", then mixed. Methods should say TIC-based, not gravimetric. |
-| Methods | Digestion details | add detail | Instructions: S-Trap midi protocol long v4.1, 1 h at 47 °C, bulk grade trypsin. The outline says TPCK-treated Worthington trypsin "following manufacturer guidance". Lindsay to reconcile. |
-| Methods | Spike-ins | open | 2021 planning notes plan PRTC/7x5 in each mix; the instructions and FASTA have none. Ask Lindsay. |
+| Methods | Digestion details | resolved: Worthington trypsin, S-Trap protocol (Lindsay, 2026-12-22) | Instructions: S-Trap midi protocol long v4.1, 1 h at 47 °C, bulk grade trypsin. The outline says TPCK-treated Worthington trypsin "following manufacturer guidance". Lindsay to reconcile. |
+| Methods | Spike-ins | resolved: none (Lindsay, 2026-12-22) | 2021 planning notes plan PRTC/7x5 in each mix; the instructions and FASTA have none. Ask Lindsay. |

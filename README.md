@@ -118,9 +118,9 @@ Every site that appears in the paper needs a methods text, organizers included.
 | 12 | Appendix says "Coming"; a separate methods note exists (private repo) | Put the note in the appendix |
 | 14 | None (no appendix; methods docx is the blank template) | All; also the software conflict |
 | 41 | None (appendix says "coming"; methods docx is the blank template) | All |
-| 42 (organizers) | None for the A/B/C and stability acquisitions | LC-MS/MS, DIA-NN and EncyclopeDIA settings (Lindsay) |
+| 42 (organizers) | DIA-NN settings from the run logs (`data/site42/DIANN_out/`); none for LC-MS/MS or the stability search | LC-MS/MS and EncyclopeDIA settings (Lindsay) |
 | 08 | None; no results, no questionnaire, not in Table 1 | All, if 08 is in the paper |
-| SDRF | Not found | The participant SDRF (Lindsay) |
+| SDRF | Found: `tables/sPRG2022_participants_sdrf.tsv` | Check the data-file names against MassIVE |
 
 **Unresolved conflicts (two sources disagree; do not pick one without the owner)**
 - Site 03 ratios: the ratio table in the site 03 methods document differs from
