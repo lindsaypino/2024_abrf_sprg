@@ -6,7 +6,7 @@
   as drafts. Fig 6 is a draft on branch `claude/project-thread-i3zii7` (Lindsay, DIA-NN); no pull
   request yet. The terms and counts for participants are settled (FINDINGS → Decisions).
   Most `manuscript/` sections have text, but much of it is AI-written proposal text (Part B, list).
-  31 HOLE markers remain (`grep -o '\[\[HOLE' manuscript/0*.md`). `REPRODUCE.md` maps every
+  35 HOLE markers remain (`grep -o '\[\[HOLE' manuscript/0*.md`). `REPRODUCE.md` maps every
   paper input to its location. The README "Manuscript status" section is the working plan.
 - **Data:** all inputs are in the repo, the private repo or on MassIVE. The SDRF is in `tables/`.
   `report.tsv.gz` is in `data/site42/DIANN_out/` and its checksums match. The site-42 runs are on
