@@ -54,7 +54,8 @@ by a README for the paper (`PLAN.md`, final step).
    exists. The outline claim "Reanalysis does not make results exponentially better" cannot be
    tested until Brian's run. The Abstract and Conclusions need it.
 2. **Is the expected human A/C of 15 what is in the tubes?** The organizers' own stability data
-   gives human A/C of about 8 in all batches (`FINDINGS.md`, Site-42 stability). The
+   gives human A/C of about 8 with EncyclopeDIA, but the initial runs give 7.1 with EncyclopeDIA
+   and 14.0 with DIA-NN (`FINDINGS.md`, Site-42 stability). So the search explains most of the gap. The
    peptide medians of five submissions (four sites) are 13.3 to 15.5. The draft calls low reported values
    "compression". If the delivered mix is not 15:1, the main finding changes. The mixing records
    give the design only, with no as-mixed amounts (`FINDINGS.md`, Mixing records). The draft

@@ -100,6 +100,16 @@
 - Site 42 searched a database with NCBI RefSeq (`XP_`, `YP_`) trout entries. 3,179 of 23,474
   peptides are not in the study FASTA digest. So trout-unique counts from the study FASTA
   undercount trout for site 42.
+- **The search sets the site-42 human A/C (blind-verified, 2026-12-28).** A verifier recomputed these
+  values from the raw reports without the docs or the first code. Convention: stripped peptide
+  sequence, species-unique by study-FASTA digest (up to 2 missed cleavages, minimum length 6), a
+  value in both A and C, 2^median log2. EncyclopeDIA values are median-normalised.
+  - The same three "initial" files give 7.14 with EncyclopeDIA (4,810 human peptides) and 14.00
+    with DIA-NN (1,503; `data/site42/DIANN_out/report.pr_matrix.tsv`).
+  - EncyclopeDIA on the peptides that have A and C values in DIA-NN: 13.16 (initial), 14.77 (01),
+    14.68 (06), 14.53 (11), 16.59 (neg20). On the other peptides: 4.63, 5.59, 5.23, 5.39, 5.12.
+  - DIA-NN has no C value for 3,391 of the 4,894 human peptides that have an A value.
+  - Limit: this does not show the cause. Background signal in C is a possible cause, not tested.
 - **Mixing records.** No record of the as-mixed amounts was found. The planning doc "sPRG 2022
   Whole-Proteome mix" (Drive id `1_4eRlP5-_0Wipsl7F6z8fwT9FmVMk4WQV2Uc0irUJH0`; it also holds a
   login, do not copy it) gives the design percentages of `design/mixture_design.tsv`. It gives no
