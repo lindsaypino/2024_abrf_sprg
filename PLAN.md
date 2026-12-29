@@ -78,12 +78,11 @@ The `[DRAFT PROSE]` tag does not mark all of it.
   does not mention site 08 until this is settled.
 - DIA-window binning figure for the homology section: who builds it?
 - Add the "intentionally bad" DIA-window and single-GPF-fraction data, or not?
-- Is ratio compression well described for label-free data (`manuscript/refs.md`, RatioCompression2013)?
+- Is the ratio compression sentence in the Results correct for label-free data (`manuscript/refs.md`, RatioCompression2013, Collins2017)?
 
 **Lindsay**
 - Methods holes: the msconvert version (Fig 6), and the column and peptide load of the organizer runs.
 - `paper_figures/README.md` still gives the old gradient range. The Methods and Table 1 have the new one.
-- Which paper compares label-free and labeled quantification (Introduction)?
 - Why do the poster's stability medians differ from the repo's (FINDINGS → Site-42 stability)?
 - Stability image in the pptx has two panels titled "Batch 06". Which is which?
 
