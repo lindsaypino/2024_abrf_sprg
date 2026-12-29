@@ -1,87 +1,57 @@
 # paper_figures/
 
 Canonical, self-contained code for each paper figure. Each analysis figure is one
-notebook that reads the raw participant returns directly and writes its own outputs —
-no shared parsing step, no `H:/My Drive` paths. Not every figure is code-driven (some
-are schematics or instrument screenshots); those are listed here with their source.
+notebook that reads its inputs from this repository (see [Running](#running)) and writes its
+own outputs — no shared parsing step, no `H:/My Drive` paths.
 
 ## Figure index
 
 | Figure | Title | Source | Status |
 |--------|-------|--------|--------|
-| Fig 1 | Sample / experiment design | schematic (drawn) — no notebook | placeholder |
+| **Fig 1** | Sample / experiment design | [`fig1_sample_design.ipynb`](fig1_sample_design.ipynb) → **FIG01** (A: sample design; B: experiment design) | draft drawn by the notebook, for the authors to check |
 | **Fig 2** | Single-dataset example of the Fig 3 analysis (site 42) | [`fig2_single_dataset_example.ipynb`](fig2_single_dataset_example.ipynb) → **FIG02** | ✅ done (DIA-NN `report.pr_matrix`) |
 | **Fig 3** | Expected vs. observed (recalculated from peptide quant) | [`fig3_expected_vs_observed.ipynb`](fig3_expected_vs_observed.ipynb) → **FIG03A** facets + **FIG03B** recalculated box-whisker | ✅ done |
 | **Fig 4** | Observed log2(A/C) density by species | [`fig4_ratio_density_by_species.ipynb`](fig4_ratio_density_by_species.ipynb) → **FIG04** | ✅ done |
-| **Fig 5** | Human/bovine (vs. trout) homology challenge | [`fig5_homology.ipynb`](fig5_homology.ipynb) → **FIG05** (KDE density of log2(A/C) by homology class, DIA-NN). Companion Skyline SAAV chromatograms = manual instrument screenshot. | ✅ code done (DIA-NN) |
-| **Fig 6** | Reanalysis (DIA-NN re-search of the DIA submissions) | [`fig6_reanalysis.ipynb`](fig6_reanalysis.ipynb) → **FIG06** | ✅ Orbitrap sites done; ⬜ **REMINDER: sites 01 and 04 (timsTOF) not reanalyzed, they need a computer with more than 32 GB of memory** (see `PLAN.md`). The EncyclopeDIA queue below was not run |
+| **Fig 5** | Human/bovine (vs. trout) homology challenge | [`fig5_homology.ipynb`](fig5_homology.ipynb) → **FIG05** (A: Skyline chromatograms of the FMO5 L/I peptide pair; B: KDE density of log2(A/C) by homology class, DIA-NN). Both panels are drawn entirely by the notebook; nothing is added by hand. | ✅ done (fully programmatic) |
+| **Fig 6** | Reanalysis (DIA-NN re-search of the DIA submissions) | [`fig6_reanalysis.ipynb`](fig6_reanalysis.ipynb) → **FIG06** | ✅ Orbitrap sites done; ⬜ **REMINDER: sites 01 and 04 (timsTOF) not reanalyzed, they need a computer with more than 32 GB of memory** (see `PLAN.md`) |
 | **Supp** | Summary of participant-reported sample ratios | [`supp_reported_sample_ratios.ipynb`](supp_reported_sample_ratios.ipynb) → **SUPP_reported_ratios** | ✅ done |
 | **Supp** | Shared human/bovine peptides labelled as human (explains the two human groups in FIG03B) | [`supp_shared_peptide_labels.ipynb`](supp_shared_peptide_labels.ipynb) → **SUPP_shared_peptide_labels** | ✅ done (placement in text TBD) |
 | **Supp** | Ortholog abundance check: why shared peptides centre near ratio 1 (companion to FIG05) | [`supp_ortholog_abundance.ipynb`](supp_ortholog_abundance.ipynb) → **SUPP_ortholog_abundance** | ✅ done (placement in text TBD) |
+| **Supp** | Participant breakdown (demographics), aggregate counts only | [`supp_participant_demographics.ipynb`](supp_participant_demographics.ipynb) → **SUPP_participant_demographics** | draft (small categories may need merging, see `PLAN.md`) |
+| **Supp** | Overlap of in-silico tryptic peptides between human, bovine and trout | [`supp_homology_overlap.ipynb`](supp_homology_overlap.ipynb) → **SUPP_homology_overlap** | ✅ done |
+| **Supp** | Stability and homogeneity of the samples (site 42) | [`supp_stability_homogeneity.ipynb`](supp_stability_homogeneity.ipynb) → **SUPP_stability_homogeneity** | ✅ done |
 
-Figure numbering is still in flux between the outline and the placeholder deck; names
-here are descriptive.
+The main figure order is settled (`FINDINGS.md` → Decisions). The supplementary numbers are
+provisional (`PLAN.md`), so the names here are descriptive.
 
-## TODO: run the Fig 6 reanalysis search
+## EncyclopeDIA search: not run for Fig 6
 
-Ready to start. This step is manual — it runs in the EncyclopeDIA GUI, not from a
-notebook. EncyclopeDIA 6.6.24 is installed at `D:\tools\EncyclopeDIA`.
+Fig 6 uses DIA-NN 1.8.1. The settings, logs and results are in
+[`data/reanalysis_diann/`](../data/reanalysis_diann/README.md). An EncyclopeDIA search of the same
+files was planned first but was not run for Fig 6. Its file list stays in
+[`encyclopedia_queue.csv`](encyclopedia_queue.csv) as a record.
 
-Queue all 52 files listed in [`encyclopedia_queue.csv`](encyclopedia_queue.csv). Settings
-below are B. Searle's (he wrote EncyclopeDIA):
-
-- **Give it a FASTA, not a library.** Use the FASTA that was distributed to participants:
-  `D:\2022 Multi-Species Standard Study\fasta\LakeTrout-Human-Cow-Contaminants-sPRG2022.fasta`
-- **Set an average NCE of 30.** Good enough for every instrument in the set.
-- **Queue in two batches by instrument.** The GUI stores the settings that were active
-  when each file was queued, not the settings showing now — so set the instrument, queue
-  that whole batch, then change it and queue the next. You do not have to wait for a
-  batch to finish before queuing the next one.
-  - `Orbi` / `Orbi` (MS1/MS2) — 46 files (sites 02, 03, 06, 07, 09, 14, 42)
-  - `ToF` — 6 files (sites 01, 04)
-- **Save the queue as an `.encxml` driver file before running.** This is the reproducible
-  record of the exact settings for the Methods section, and `encyclopedia.jar -batch`
-  can replay it headlessly later.
-- **Generate quant reports per submission, never across submissions.** The reports are what
-  the figure is built on. Aligning retention times across sites would be meaningless —
-  gradients in this set run from 35 to 180 minutes on different instruments. That gives
-  **10 reports**, not 9: site 07 returned two submissions on different gradients, so its
-  6 long-gradient files (07A, 120 min) and 9 `_ShortGrad` files (07B, 90 min) are grouped
-  separately. Every other site is one group.
-
-  `01, 02, 03, 04, 06, 07A, 07B, 09, 14, 42`
-
-EncyclopeDIA reads Thermo `.raw` and Bruker `.d` directly and demultiplexes overlapping
-windows itself, so no msconvert step is needed. Bruker works because the FASTA-predicted
-library carries Sculptor CCS/IMS predictions.
-
-Note: searching writes a `.demux.dia` next to each input raw (~340 MB for a 455 MB file),
-so expect the study folders to grow during the run.
-
-Not in the queue, and why:
+Not in that file list, and why:
 
 | Excluded | Reason |
 |----------|--------|
 | site 12 | TMT — isobaric, out of scope for this search |
-| sites 10, 11, 41 | DDA only; EncyclopeDIA is a DIA search engine |
+| sites 10, 11, 41 | DDA only; the reanalysis is a DIA search |
 | site 05 | raw data only, no reported ratios (its result files are placeholders); not in the participant-result figures |
 | 14 GPF runs | pooled chromatogram-library runs, not A/B/C samples |
 | 12 site-42 runs | stability / homogeneity runs, not the A/B/C submission |
 | 8 DDA runs | DDA library runs from otherwise-DIA sites |
 
-Do **not** search against `sPRG_combined_library.dlib`. A trial run took 11 hours for one
-file and accepted only 13 protein groups, which is consistent with a mismatch between the
-library's protein accessions and the FASTA.
-
-After the search: aggregate per site (never across sites — the gradients differ) and build
-the Fig 6 notebook on the resulting peptide quant tables.
-
 ## Notebooks
 
+- **`fig1_sample_design.ipynb`** — sample design (A: tube composition and expected ratios) and
+  experiment design (B: flow schematic) → `FIG01_sample_design`. The percentages and expected
+  ratios are read from `design/`.
 - **`fig2_single_dataset_example.ipynb`** — single-dataset LFQbench-style worked example
   (observed log2 fold-change vs. abundance + per-species boxplots, faceted by A/B, A/C, B/C)
   for the site-42 run → `FIG02_single_dataset_example`. Species are assigned by in-silico
-  tryptic digest of `Combined_proteomes.fasta` (unique peptides only; map cached to `data/`).
+  tryptic digest of the study FASTA,
+  `LakeTrout-Human-Cow-Contaminants-sPRG2022.fasta` (unique peptides only; map cached to `data/`).
   Reads the DIA-NN `report.pr_matrix.tsv` (precursor-level, collapsed to peptide by summing
   across charges). `INPUT`/`COLS` at the top parameterize the input if it changes again.
 - **`fig3_expected_vs_observed.ipynb`** — from each participant's `*-pepQuant` peptide
@@ -102,7 +72,10 @@ the Fig 6 notebook on the resulting peptide quant tables.
   peptides can't resolve the two species, biasing protein roll-up. Homology class is sequence-level
   (in-silico tryptic digest of the combined FASTA, cached to `data/`); DIA-NN's `Protein.Names`
   is deliberately **not** used for this (it collapses shared peptides onto one protein group
-  and mislabels ~2/3 of them as unique). Skyline SAAV chromatograms added manually.
+  and mislabels ~2/3 of them as unique). Panel A draws the FMO5 chromatograms from
+  the Skyline export in `data/site42/fmo5_skyline/` (3+ precursor, 9-point Savitzky-Golay smoothing), with the DIA-NN ID times
+  from `report.tsv.gz`. The Skyline boundaries follow the DIA-NN ID with the lowest q-value in each run.
+  The Skyline document is in a private PanoramaWeb folder, not public yet (status in `data/site42/fmo5_skyline/README.md`).
 - **`fig5_homology_saav_helper.ipynb`** — helper (no figure): lists candidate single-amino-
   acid-variant peptide pairs for the Skyline chromatogram panel. Finds human-unique/
   bovine-unique peptides differing by exactly one residue (position-wildcard index) that
@@ -110,6 +83,12 @@ the Fig 6 notebook on the resulting peptide quant tables.
   A/C is flattened toward 1 (co-eluting-SAAV interference), and writes
   `output/fig5_saav_candidates.csv`. Reimplements the neighbor search in
   `bin/06_homology/peptide_ratios.ipynb`, adding the RT-proximity filter.
+- **`fig6_reanalysis.ipynb`** — the DIA submissions searched again with one DIA-NN recipe →
+  `FIG06_reanalysis`. For each species and comparison it shows three groups: the reported ratio, the
+  reanalysis with DIA-NN's own species labels, and the reanalysis with species-unique peptides only.
+  Each circle is a submission and the diamond is the organizer data (site 42). Reads
+  `data/reanalysis_diann/` and `data/justRatios/reported_sample_ratios.tsv`. To add sites 01 and 04,
+  add them to `SITES` and remove `NOTE`.
 - **`supp_reported_sample_ratios.ipynb`** — the ratios each participant *reported* in
   their `*-sampleRatios` file → `SUPP_reported_ratios` (companion to FIG03B).
 - **`supp_shared_peptide_labels.ipynb`** — classifies each participant's `*-pepQuant`
@@ -127,8 +106,18 @@ the Fig 6 notebook on the resulting peptide quant tables.
   protein (n = 1,316 peptides): median log2(h/b) −0.25 (IQR −0.95 to +0.44), predicted
   log2(A/C) −0.21 vs. observed −0.18. Per-peptide agreement is weak (Spearman ρ = 0.37), so
   this explains the centre, not each peptide.
+- **`supp_participant_demographics.ipynb`** — participant breakdown → `SUPP_participant_demographics`.
+  Counts only, with no site IDs: instrument, acquisition and software from
+  `tables/Table1_participant_methods.tsv`, and ABRF membership and years of experience from the
+  questionnaires in `data/reported/`.
+- **`supp_homology_overlap.ipynb`** — in-silico tryptic digest of the three species FASTA files and
+  the overlap of their unique peptide sequences → `SUPP_homology_overlap`. Same digest rules as Fig 5.
+- **`supp_stability_homogeneity.ipynb`** — the site-42 stability and homogeneity runs, from the
+  EncyclopeDIA quant report in `data/site42/` → `SUPP_stability_homogeneity`. Python port of the R
+  script in `bin/02_Stability_homogeneity/`.
 
-All carry the per-submission **curation** inline (verified data types; fake-site
+The notebooks that read the participant files (`fig3`, `fig4`, `supp_reported_sample_ratios` and
+`supp_shared_peptide_labels`) carry the per-submission **curation** inline (verified data types; fake-site
 exclusions 05/42/Templates; correct file choices for 02/03/14; A/B splits for 07/10/14;
 site-10-QEx and site-09 column fixups). See each notebook's header cell.
 
@@ -136,25 +125,35 @@ site-10-QEx and site-09 column fixups). See each notebook's header cell.
 
 ```
 paper_figures/
+  fig1_sample_design.ipynb               -> output/FIG01_*
   fig2_single_dataset_example.ipynb      -> output/FIG02_*
   fig3_expected_vs_observed.ipynb        -> output/FIG03A_*, output/FIG03B_*
   fig4_ratio_density_by_species.ipynb    -> output/FIG04_*
   fig5_homology.ipynb                    -> output/FIG05_*
   fig5_homology_saav_helper.ipynb        -> output/fig5_saav_candidates.csv (Skyline picks)
+  fig6_reanalysis.ipynb                  -> output/FIG06_*
   supp_reported_sample_ratios.ipynb      -> output/SUPP_reported_ratios.*
   supp_shared_peptide_labels.ipynb       -> output/SUPP_shared_peptide_labels.*
   supp_ortholog_abundance.ipynb          -> output/SUPP_ortholog_abundance.*
+  supp_participant_demographics.ipynb    -> output/SUPP_participant_demographics.*
+  supp_homology_overlap.ipynb            -> output/SUPP_homology_overlap.*
+  supp_stability_homogeneity.ipynb       -> output/SUPP_stability_homogeneity.*
   output/     # rendered PNG + PDF (committed)
   data/       # tidy long-format CSVs (regenerated by the notebooks; git-ignored)
 ```
 
 ## Running
 
-Data source (machine-specific): `D:/2022 Multi-Species Standard Study/`.
+The notebooks read `data/`, `design/` and `tables/` in this repository by default. The FASTA files are
+not in the repository: get them with `python3 tools/fetch_fasta.py --all`, which puts them in
+`ignoreSprgData/fasta/` and checks them. To read another copy, set `SPRG_DATA_DIR`, `SPRG_DATA42` or
+`SPRG_FASTA`. `REPRODUCE.md` lists every input.
+
 Open a notebook in Jupyter and Run-All, or headless:
 
 ```
 python -m nbconvert --to notebook --execute --inplace paper_figures/fig3_expected_vs_observed.ipynb
 ```
 
-Requires: pandas, numpy, matplotlib, scipy, openpyxl.
+Requires: pandas, numpy, matplotlib, scipy, openpyxl. Versions and a matplotlib warning are in
+[`requirements.txt`](requirements.txt).
