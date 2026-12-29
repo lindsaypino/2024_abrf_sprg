@@ -1,7 +1,8 @@
-# DIA-NN reanalysis (Fig 6 draft)
+# DIA-NN reanalysis (Fig 6)
 
 DIA-NN 1.8.1 output for the Orbitrap DIA submissions, one folder per submission. Each submission
-was searched on its own. This is separate from `data/reanalysis/`, the slot for the EncyclopeDIA run.
+was searched on its own. This is separate from `data/reanalysis/`, the empty slot for an EncyclopeDIA
+run, which Fig 6 does not use.
 
 - Read by `paper_figures/fig6_reanalysis.ipynb`.
 - Settings: `run_<site>.bat` in each folder. They are the settings of `data/site42/DIANN_out/run_diann.bat`;
