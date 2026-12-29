@@ -83,7 +83,6 @@ The `[DRAFT PROSE]` tag does not mark all of it.
 **Lindsay**
 - Methods holes: the msconvert version (Fig 6), and the column and peptide load of the organizer runs.
 - `paper_figures/README.md` still gives the old gradient range. The Methods and Table 1 have the new one.
-- Which paper compares label-free and labeled quantification (Introduction)?
 - Why do the poster's stability medians differ from the repo's (FINDINGS → Site-42 stability)?
 - Stability image in the pptx has two panels titled "Batch 06". Which is which?
 
