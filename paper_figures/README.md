@@ -103,7 +103,8 @@ the Fig 6 notebook on the resulting peptide quant tables.
   (in-silico tryptic digest of the combined FASTA, cached to `data/`); DIA-NN's `Protein.Names`
   is deliberately **not** used for this (it collapses shared peptides onto one protein group
   and mislabels ~2/3 of them as unique). Panel A draws the FMO5 chromatograms from
-  the Skyline export in `data/site42/fmo5_skyline/` (3+ precursor, 9-point Savitzky-Golay smoothing).
+  the Skyline export in `data/site42/fmo5_skyline/` (3+ precursor, 9-point Savitzky-Golay smoothing), with the DIA-NN ID times
+  from `report.tsv.gz`. The Skyline boundaries follow the DIA-NN ID with the lowest q-value in each run.
 - **`fig5_homology_saav_helper.ipynb`** — helper (no figure): lists candidate single-amino-
   acid-variant peptide pairs for the Skyline chromatogram panel. Finds human-unique/
   bovine-unique peptides differing by exactly one residue (position-wildcard index) that
