@@ -37,6 +37,7 @@ The last three have a missed cleavage. The document has the shorter form of the 
 - Document: `42_exploris480_DIA.sky`, saved 2026-07-08 with Skyline-daily 26.1.1.159. The
   document is not in this repository.
   SHA-256: `dd9fe220f076930fbd53d1395828d07d62593c3e8e809de7c2e8100c7bcab274`
+  For the copy on Panorama, see `../fmo5_skyline/README.md`.
 - Chromatogram cache: `42_exploris480_DIA.skyd`.
   SHA-256: `2ad47be88a0d018404e8a2fd91064ea19d8afc7854c896155eb025efd01b1c64`
 - Raw files in the document: `42_exploris480_DIA_A.raw`, `_B.raw` and `_C.raw`.

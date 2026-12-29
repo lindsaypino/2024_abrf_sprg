@@ -16,6 +16,10 @@ signal for both. Only retention time separates them.
 - Chromatogram cache: `42_exploris480_DIA.skyd`.
   SHA-256: `2ad47be88a0d018404e8a2fd91064ea19d8afc7854c896155eb025efd01b1c64`
 - Raw files in the document: `42_exploris480_DIA_A.raw`, `_B.raw` and `_C.raw`.
+- Panorama: a copy of the document (no audit log) and the three raw files are in a private
+  PanoramaWeb folder (2026-12-29). The folder is not submitted to Panorama Public yet. The
+  organizers can give access. Add the public link here after the submission.
+  The raw files are also on MassIVE (MSV000097233), in `updates/2026-12-03_sprg_6e5e58e1/raw/`.
 - Export: `SkylineCmd` 26.1.1.159, on 2026-12-28.
 
 ## Commands
