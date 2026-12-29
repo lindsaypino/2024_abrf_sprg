@@ -13,7 +13,7 @@ are schematics or instrument screenshots); those are listed here with their sour
 | **Fig 2** | Single-dataset example of the Fig 3 analysis (site 42) | [`fig2_single_dataset_example.ipynb`](fig2_single_dataset_example.ipynb) → **FIG02** | ✅ done (DIA-NN `report.pr_matrix`) |
 | **Fig 3** | Expected vs. observed (recalculated from peptide quant) | [`fig3_expected_vs_observed.ipynb`](fig3_expected_vs_observed.ipynb) → **FIG03A** facets + **FIG03B** recalculated box-whisker | ✅ done |
 | **Fig 4** | Observed log2(A/C) density by species | [`fig4_ratio_density_by_species.ipynb`](fig4_ratio_density_by_species.ipynb) → **FIG04** | ✅ done |
-| **Fig 5** | Human/bovine (vs. trout) homology challenge | [`fig5_homology.ipynb`](fig5_homology.ipynb) → **FIG05** (KDE density of log2(A/C) by homology class, DIA-NN). Companion Skyline SAAV chromatograms = manual instrument screenshot. | ✅ code done (DIA-NN) |
+| **Fig 5** | Human/bovine (vs. trout) homology challenge | [`fig5_homology.ipynb`](fig5_homology.ipynb) → **FIG05** (A: Skyline chromatograms of the FMO5 L/I peptide pair; B: KDE density of log2(A/C) by homology class, DIA-NN). | ✅ code done (DIA-NN) |
 | **Fig 6** | Reanalysis (DIA-NN re-search of the DIA submissions) | [`fig6_reanalysis.ipynb`](fig6_reanalysis.ipynb) → **FIG06** | ✅ Orbitrap sites done; ⬜ **REMINDER: sites 01 and 04 (timsTOF) not reanalyzed, they need a computer with more than 32 GB of memory** (see `PLAN.md`). The EncyclopeDIA queue below was not run |
 | **Supp** | Summary of participant-reported sample ratios | [`supp_reported_sample_ratios.ipynb`](supp_reported_sample_ratios.ipynb) → **SUPP_reported_ratios** | ✅ done |
 | **Supp** | Shared human/bovine peptides labelled as human (explains the two human groups in FIG03B) | [`supp_shared_peptide_labels.ipynb`](supp_shared_peptide_labels.ipynb) → **SUPP_shared_peptide_labels** | ✅ done (placement in text TBD) |
@@ -102,7 +102,8 @@ the Fig 6 notebook on the resulting peptide quant tables.
   peptides can't resolve the two species, biasing protein roll-up. Homology class is sequence-level
   (in-silico tryptic digest of the combined FASTA, cached to `data/`); DIA-NN's `Protein.Names`
   is deliberately **not** used for this (it collapses shared peptides onto one protein group
-  and mislabels ~2/3 of them as unique). Skyline SAAV chromatograms added manually.
+  and mislabels ~2/3 of them as unique). Panel A draws the FMO5 chromatograms from
+  the Skyline export in `data/site42/fmo5_skyline/` (3+ precursor, 9-point Savitzky-Golay smoothing).
 - **`fig5_homology_saav_helper.ipynb`** — helper (no figure): lists candidate single-amino-
   acid-variant peptide pairs for the Skyline chromatogram panel. Finds human-unique/
   bovine-unique peptides differing by exactly one residue (position-wildcard index) that
