@@ -46,7 +46,7 @@ Organizer DIA-NN output for the three site-42 Exploris 480 runs (`42_exploris480
 Read by `fig2_single_dataset_example`, `fig5_homology`, `fig5_homology_saav_helper` and
 `supp_ortholog_abundance` (as `DIANN_out/report.pr_matrix.tsv`; `fig5_homology`, for the ID times in
 Fig 5 panel A, and `fig5_homology_saav_helper` also read `report.tsv`, stored here as `report.tsv.gz`
-and read as is by pandas).
+and read as is by pandas). `supp_albumin_chromatograms` reads only `report.tsv.gz`.
 
 ### Source and run
 
