@@ -29,4 +29,6 @@ Some measurements are harder than others, and the hardest here involve homologou
 [DRAFT PROSE] The lake trout material in this standard, NIST SRM 1947 Lake Michigan Fish Tissue, is now sold out, so the exact mixture distributed to participants cannot be prepared again from the same material [REF:NIST-SRM1947a]. In December 2025, NIST released SRM 1947a Great Lakes Fish Tissue, a homogenized frozen tissue from Lake Ontario trout designed as the successor to SRM 1947, so a closely related standard can again be made from three NIST materials [REF:NIST-SRM1947a] [[HOLE: the organizers expect the study FASTA to work for SRM 1947a, but this is not confirmed (species: the NIST page says only "Lake Ontario trout"); Ben]]. The human liver (RM 8461) and bovine liver (SRM 1577c) materials used in this study both remain available from NIST, so only the fish component of the original mixture has changed.
 <!-- Availability of RM 8461 and SRM 1577c: Ben, 2026-12-04 (no web source checked). -->
 
+Peptide amounts can be adjusted either by peptide quantification estimation, or by analyzing TICs of equal amounts of each sample, diluting until the TICs appear roughly equivalent.
+
 [[HOLE: "How do you make the standard?" (outline; maybe supplementary). The participant instructions say the trout SRM "unexpectedly ran out in Summer 2022, but more is in production"]]
