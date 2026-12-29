@@ -73,7 +73,7 @@ Every site that appears in the paper needs a methods text, organizers included.
 | 12 | Appendix says "Coming"; a separate methods note exists (private repo) | Put the note in the appendix |
 | 14 | None (no appendix; methods docx is the blank template) | All; the raw file headers give the LC and MS settings |
 | 41 | None (appendix says "coming"; methods docx is the blank template) | All; the raw file headers give the LC and MS settings |
-| 42 (organizers) | In `manuscript/02_methods.md`: LC-MS/MS, DIA-NN and the stability search | Nothing |
+| 42 (organizers) | In `manuscript/02_methods.md`: LC-MS/MS, DIA-NN and the stability search | Column and peptide load (Lindsay) |
 | 08 | None; no results, no questionnaire, not in Table 1 | All, if 08 is in the paper |
 | SDRF | Found: `tables/sPRG2022_participants_sdrf.tsv` | Check the data-file names against MassIVE |
 

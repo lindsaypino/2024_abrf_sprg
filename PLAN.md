@@ -60,7 +60,6 @@ The `[DRAFT PROSE]` tag does not mark all of it.
 - Site 03: which ratios did the site report? Its methods docx and the result file that we use disagree,
   and the human A/C ratios have opposite directions (values: FINDINGS → Ben's drive folder). The text
   says that all 15 submissions have the right direction, so settle this before submission.
-  Lindsay (2026-12-29): use the result file. It agrees with the peptide quantities the site sent. Ben to confirm.
 
 **Ben**
 - Which data sets are in the final Fig 6? It has 02, 03, 06, 07A, 07B, 09, 14A and 42; 01 and 04 are to come.
@@ -82,7 +81,7 @@ The `[DRAFT PROSE]` tag does not mark all of it.
 - Is the ratio compression sentence in the Results correct for label-free data (`manuscript/refs.md`, RatioCompression2013, Collins2017)?
 
 **Lindsay**
-- Methods hole: the msconvert version (Fig 6).
+- Methods holes: the msconvert version (Fig 6), and the column and peptide load of the organizer runs.
 - `paper_figures/README.md` still gives the old gradient range. The Methods and Table 1 have the new one.
 - Why do the poster's stability medians differ from the repo's (FINDINGS → Site-42 stability)?
 - Stability image in the pptx has two panels titled "Batch 06". Which is which?
