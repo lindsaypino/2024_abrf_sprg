@@ -50,6 +50,6 @@ other code, with I and L treated as equal, gives 52 to 75% and 9.5 to 18.0.
 ## 4. Check before you write
 - The most compressed submission is 06 (human 1.12, bovine 0.88), not 09. Corrected in the draft.
 - "Compressed" is true for all 15 in A/C only (section 1). Corrected in the draft.
-- "Saturation" (site 04, outline) needs evidence or clarification before it goes in.
+- "Saturation" (site 04, outline) is not in the text: there is no evidence for it (Lindsay, 2026-12-29).
 - Is ratio compression "well described" for label-free data? Brian. Causes A and B may explain most of it without that claim.
 - "Performed well": the authors decide what it means.

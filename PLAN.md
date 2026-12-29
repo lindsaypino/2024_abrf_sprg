@@ -60,6 +60,7 @@ The `[DRAFT PROSE]` tag does not mark all of it.
 - Site 03: which ratios did the site report? Its methods docx and the result file that we use disagree,
   and the human A/C ratios have opposite directions (values: FINDINGS → Ben's drive folder). The text
   says that all 15 submissions have the right direction, so settle this before submission.
+  Lindsay (2026-12-29): use the result file. It agrees with the peptide quantities the site sent. Ben to confirm.
 
 **Ben**
 - Which data sets are in the final Fig 6? It has 02, 03, 06, 07A, 07B, 09, 14A and 42; 01 and 04 are to come.
