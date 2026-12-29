@@ -20,3 +20,7 @@ DRAFT NOTES (delete before submission)
 | Supplementary Fig. S4 (homology overlap) | Design | Protein sequences of the study FASTA; no measured data. |
 | Supplementary Fig. S5 (ortholog abundance) | Worked example | Organizer data (the same three runs as Fig. 2); not a participant submission. |
 | Supplementary Fig. S6 (stability and homogeneity) | Material check | Organizer homogeneity and stability runs, and the three organizer runs of Fig. 2; not used in Part 1 or Part 2. |
+
+# Figure legends
+
+**Figure 5. Homologous proteins cause inaccurate quantification.** (A) Skyline chromatograms of two peptides are shown (columns), for each of the three study samples (rows). Human and bovine FMO5 share a peptide with a single amino acid change, leucine to isoleucine, that can be chromatographically resolved but have the same m/z value. (B) Distribution of peptide ratios across shared peptides (pink), versus unique peptides.
