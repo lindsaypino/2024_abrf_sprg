@@ -78,7 +78,7 @@ The `[DRAFT PROSE]` tag does not mark all of it.
   does not mention site 08 until this is settled.
 - DIA-window binning figure for the homology section: who builds it?
 - Add the "intentionally bad" DIA-window and single-GPF-fraction data, or not?
-- Is ratio compression well described for label-free data (`manuscript/refs.md`, RatioCompression2013)?
+- Is the ratio compression sentence in the Results correct for label-free data (`manuscript/refs.md`, RatioCompression2013, Collins2017)?
 
 **Lindsay**
 - Methods holes: the msconvert version (Fig 6), and the column and peptide load of the organizer runs.
