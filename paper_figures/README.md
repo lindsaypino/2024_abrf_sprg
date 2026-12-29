@@ -56,7 +56,7 @@ Not in that file list, and why:
   across charges). `INPUT`/`COLS` at the top parameterize the input if it changes again.
 - **`fig3_expected_vs_observed.ipynb`** — from each participant's `*-pepQuant` peptide
   intensities. Produces two figures:
-  - `FIG03A_expected_vs_observed_facets` — per-submission observed log2(A/C) vs. abundance.
+  - `FIG03A_expected_vs_observed_facets` — per-submission observed A/C ratio (log2 scale) vs. abundance.
   - `FIG03B_recalculated_ratios` — A/B, B/C, A/C box-and-whisker by species (median of
     per-peptide ratios, datatype-aware; robust to high-abundance / human-cow-shared
     peptides that bias a ratio-of-summed-intensities).
