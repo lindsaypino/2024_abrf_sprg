@@ -9,7 +9,7 @@ own outputs — no shared parsing step, no `H:/My Drive` paths.
 | Figure | Title | Source | Status |
 |--------|-------|--------|--------|
 | **Fig 1** | Sample / experiment design | [`fig1_sample_design.ipynb`](fig1_sample_design.ipynb) → **FIG01** (A: sample design; B: experiment design) | draft drawn by the notebook, for the authors to check |
-| **Fig 2** | Single-dataset example of the Fig 3 analysis (site 42) | [`fig2_single_dataset_example.ipynb`](fig2_single_dataset_example.ipynb) → **FIG02** | ✅ done (DIA-NN `report.pr_matrix`) |
+| **Fig 2** | How to read the plots (A: cartoon with simulated points; B: single-dataset example of the Fig 3 analysis, site 42) | [`fig2_single_dataset_example.ipynb`](fig2_single_dataset_example.ipynb) → **FIG02** | ✅ done (DIA-NN `report.pr_matrix`) |
 | **Fig 3** | Expected vs. observed (recalculated from peptide quant) | [`fig3_expected_vs_observed.ipynb`](fig3_expected_vs_observed.ipynb) → **FIG03A** facets + **FIG03B** recalculated box-whisker | ✅ done |
 | **Fig 4** | Observed log2(A/C) density by species | [`fig4_ratio_density_by_species.ipynb`](fig4_ratio_density_by_species.ipynb) → **FIG04** | ✅ done |
 | **Fig 5** | Human/bovine (vs. trout) homology challenge | [`fig5_homology.ipynb`](fig5_homology.ipynb) → **FIG05** (A: Skyline chromatograms of the FMO5 L/I peptide pair; B: KDE density of log2(A/C) by homology class, DIA-NN). Both panels are drawn entirely by the notebook; nothing is added by hand. | ✅ done (fully programmatic) |
