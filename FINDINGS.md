@@ -26,9 +26,11 @@
 - Site 07 human A/C is about 2.6 in both the reported and the recalculated values. The bovine
   and trout values are near expected.
 
-### Sample distribution (searched 2026-12-23)
-- No record gives the number of sample sets handed out. Checked: the private repo, the sPRG
-  planning document, the sPRG meeting notes and the participant summary sheet (Google Drive).
+### Sample distribution (searched 2026-12-23, updated 2026-12-29)
+- The study sign-up form has 40 entries from June 2022 to January 2023. One person is there twice, so
+  39 people signed up. Organizers are among them. The Methods use this number (Lindsay, 2026-12-29).
+- This is a count of people, not of sample sets. No file in this repo or the private repo gives the
+  number of sets handed out.
 - The planning document says that dried sets are "handed to anyone who wants them" at a conference,
   and that the participant ID comes later by email. It plans "300 to 400 total sets".
 - The contact list in the private repo has 41 people. It is a list of contacts, not of sets: two
