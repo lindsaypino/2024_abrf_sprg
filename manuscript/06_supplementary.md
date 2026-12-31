@@ -14,7 +14,7 @@
 
 ![Supplementary Figure S3](../paper_figures/output/SUPP_shared_peptide_labels.png)
 
-**Supplementary Figure S3. Shared bovine/human peptides labelled as human explain low human ratios.** (A) Stacked barchart showing the fraction of the peptides each participant labelled as human that are, by sequence, "human-only", "human+bovine", in all three species, or other, plotted per submission. (B) The human A/C ratio from all of those "human" peptides (filled points) versus only the peptides truly unique to human (open points). Both are medians of per-peptide ratios, recalculated from the submitted peptide quantities. Dashed vertical line indicates the expected ratio. Submission 41 (asterisk) reported count data.
+**Supplementary Figure S3. Shared bovine/human peptides labelled as human explain low human ratios.** (A) Stacked barchart showing the fraction of the peptides each participant labelled as human that are, by sequence, "human-only", "human+bovine", in all three species, or other, plotted per submission. (B) The human A/C ratio from all of those "human" peptides (filled points) versus only the peptides truly unique to human (open points). Both are medians of per-peptide ratios, recalculated from the submitted peptide quantities. Dashed vertical line indicates the expected ratio. Submission 41 (asterisk) reported count data and submission 14B reported quantities with one significant digit, so neither is included in the median across 13 submissions given in the text.
 
 ![Supplementary Figure S4](../paper_figures/output/SUPP_homology_overlap.png)
 
