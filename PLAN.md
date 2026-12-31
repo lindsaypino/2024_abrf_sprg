@@ -47,8 +47,8 @@ The text was finished in `manuscript/` first. Now it goes to the authors in Goog
 ## AI-written text for the authors to replace
 It was made as a proposal. The authors write their own text to the same effect (Ben, 2026-12-28).
 The draft tags are removed (`FINDINGS.md` → Decisions), so this list is the record. Checked sentence by
-sentence against the git history on 2026-12-31. The AI declaration now says "to edit parts" (Lindsay,
-2026-12-31). It is accurate only when the open items here are rewritten.
+sentence against the git history on 2026-12-31. The AI declaration says "to draft and edit parts"
+(Lindsay, 2026-12-31), so it is accurate with this text as it is.
 - [ ] Abstract: the second paragraph (results). Lindsay rewrote it, 2026-12-28. Two sentences were drafted
       after that by AI ("Most sets were close", "Using only peptides unique"; `83988b5`).
 - [ ] Introduction: the first sentence, and paragraphs 2 to 4 except the outline and
