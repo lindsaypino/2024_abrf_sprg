@@ -26,9 +26,11 @@
 - Site 07 human A/C is about 2.6 in both the reported and the recalculated values. The bovine
   and trout values are near expected.
 
-### Sample distribution (searched 2026-12-23)
-- No record gives the number of sample sets handed out. Checked: the private repo, the sPRG
-  planning document, the sPRG meeting notes and the participant summary sheet (Google Drive).
+### Sample distribution (searched 2026-12-23, updated 2026-12-29)
+- The study sign-up form has 40 entries from June 2022 to January 2023. One person is there twice, so
+  39 people signed up. Organizers are among them. The Methods use this number (Lindsay, 2026-12-29).
+- This is a count of people, not of sample sets. No file in this repo or the private repo gives the
+  number of sets handed out.
 - The planning document says that dried sets are "handed to anyone who wants them" at a conference,
   and that the participant ID comes later by email. It plans "300 to 400 total sets".
 - The contact list in the private repo has 41 people. It is a list of contacts, not of sets: two
@@ -78,7 +80,7 @@
   abundance (R script lines 69-76), peptide base sequence, species-unique by study-FASTA digest
   (1 missed cleavage, minimum length 6, from `01_digest_combined_proteomes.R`), non-zero on both
   sides. Table: `paper_figures/data/supp_stability_homogeneity_medians.csv` (git-ignored; made by the notebook).
-- Human A/C (expected 15) is 8.13 (01), 7.95 (06), 7.93 (11), 7.32 (neg20), 7.14 (initial).
+- Human A/C (expected 15) is 8.13 (01), 7.95 (06), 7.93 (11), 7.32 (neg20), 7.13 (initial).
   A different label rule (Protein-column `_HUMAN`, condition 01) gives 8.8. The shortfall does
   not depend on the label rule.
 - With 0 missed cleavages the medians move by 0.06 log2 or less.
@@ -107,7 +109,7 @@
   values from the raw reports without the docs or the first code. Convention: stripped peptide
   sequence, species-unique by study-FASTA digest (up to 2 missed cleavages, minimum length 6), a
   value in both A and C, 2^median log2. EncyclopeDIA values are median-normalised.
-  - The same three "initial" files give 7.14 with EncyclopeDIA (4,810 human peptides) and 14.00
+  - The same three "initial" files give 7.13 with EncyclopeDIA (4,810 human peptides) and 14.00
     with DIA-NN (1,503; `data/site42/DIANN_out/report.pr_matrix.tsv`).
   - EncyclopeDIA on the peptides that have A and C values in DIA-NN: 13.16 (initial), 14.77 (01),
     14.68 (06), 14.53 (11), 16.59 (neg20). On the other peptides: 4.63, 5.59, 5.23, 5.39, 5.12.
@@ -342,6 +344,12 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
 - **Participant blinding:** committed files use site IDs only; identities and authorship
   live in the private repo `neely/sprg-2022-private`. Rejected: keep them only in an ignored
   local folder (no backup, no history, collaborators cannot see it).
+- **Protein inference and the species ratios (Lindsay, 2026-12-29).** Figs 2, 5, 6 and the ortholog
+  and stability supplements assign species from the study FASTA, not from protein groups. The
+  exception is the Fig 6 comparison that uses `Protein.Names`. Fig 3B, Fig 4 and the shared-label
+  supplement use the participants' labels. `report.pr_matrix.tsv` keeps only precursors with
+  `Lib.PG.Q.Value` below 0.01 (checked in the site 42 `report.tsv.gz`), so protein inference can
+  still change which peptides are used. The effect on the ratios is not tested.
 - **Species labels for site-42 data:** from the study FASTA
   (`LakeTrout-Human-Cow-Contaminants-sPRG2022.fasta`, the FASTA every participant got), by
   in-silico digest. Rejected: labels from site 42's own search database (it adds RefSeq trout).
@@ -371,10 +379,9 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
 - **History:** the first push was squashed into six commits from `main`, authored as
   benjamin.neely@nist.gov; old local branches with names in their history were deleted, never
   pushed. Rejected: push the 40-commit working history.
-- **Agent-written prose** in `manuscript/` is tagged `[DRAFT PROSE]`; passages beyond the
-  outline bullets are marked "NOT IN OUTLINE BULLETS" for Ben to keep or cut. Rejected: untagged
-  prose mixed with the outline text. The tag is not complete: some agent-written paragraphs have
-  none (list in `PLAN.md`). The text was made as a proposal, for the authors to replace
+- **Agent-written prose:** the draft tags (`[DRAFT PROSE]`, `[FROM REPO]`, `[OUTLINE TEXT]`) and the draft
+  notes came out of `manuscript/` on 2026-12-31, when Lindsay finished the text. Git history keeps them
+  (last version: `898f9c2`). `PLAN.md` lists the text that still comes from the proposal. The text was made as a proposal, for the authors to replace
   with their own (Ben, 2026-12-28).
 - **The expected human A/C ratio is 15 (locked, 2026-12-28).**
   - "Expected" means the ratio that the mixture design sets: 45 % / 3 % = 15
@@ -386,13 +393,22 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
     The peptide medians of submissions 03, 06, 10A, 10B and 14A are 13.3 to 15.5
     (`data/justRatios/recalculated_ratios.tsv`).
   - The organizer values of 7.1 to 8.1 come from the EncyclopeDIA search. The same three "initial"
-    files give 7.14 there and 14.0 with DIA-NN. So they are not evidence of a different mix.
+    files give 7.13 there and 14.0 with DIA-NN. So they are not evidence of a different mix.
   - Lindsay mixed the samples (Ben, 2026-12-28). Do not ask her for proof of the mix.
   - Rejected: a measured
     organizer value as the expected ratio, because it changes with the search.
 - **Theoretical and empirical ratios differ: a discussion point, not a bug (Ben, 2026-12-28).** We know
   how the mix was made. The paper discusses the difference as part of "how do you make truth".
-  The three points that the paper must make are in `manuscript/04_conclusions.md` (notes at the top).
+- **The three points that the paper must make (Ben, 2026-12-28).**
+  1. A harder mixture on purpose. Three-species mixtures were common before this study and there are more
+     now. Nearly all are human, yeast and *E. coli*, at fairly tight differences. This one has more
+     homology (human and bovine), a background of similar complexity (trout) and more extreme ratios (up
+     to 15). It is closer to the real world, and it stress tests instruments and computation.
+  2. How do you make a mixture, and what is "truth"? We digested each species, ran the peptides, and used
+     the TIC to approximate how much to mix. Other ways: a colorimetric assay at the protein or peptide
+     level, or a better protein estimate of the raw material (fat, DNA and metabolites confuse it).
+  3. There is still a homology problem. Discuss the big issues and the smaller nuances (an L to I change
+     shifts the RT), and how software could improve.
 - **Fig 6 uses DIA-NN (Ben, 2026-12-28).** Sites 01 and 04 will be searched the same way. Rejected: wait
   for the EncyclopeDIA run.
 - **Organizer ratio table:** a placeholder in the Results, not in the Discussion (Ben, 2026-12-28).

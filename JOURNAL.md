@@ -2,6 +2,21 @@
 
 Newest entry first.
 
+## 2026-12-31: Lindsay finished the text, and the draft is clean
+- Lindsay wrote the last sections, the supplementary legends and the back matter on the branch `paper-edits`.
+- Recomputed the numbers of the text from the data files with separate code. Four small corrections (`c7ebf4d`).
+- Removed the draft notes, the draft tags and the leftover outline bullets. The open questions that were in
+  comments are now in `PLAN.md`. The three points of the paper moved to `FINDINGS.md`.
+
+### Debrief
+1. Least confident: the instrument settings and gradients. They were read from the raw files on 2026-12-28
+   and not again today. The 1 µg load comes from memory only.
+2. Unstated assumption: the seven submissions in Fig 6 are the final list. Sites 01 and 04 can change it.
+3. Biggest thing missed: a part of the Introduction and the Methods still comes from the AI proposal
+   (list in `PLAN.md`). The generative AI declaration must fit the text that stays.
+4. Could have been better: put open questions in `PLAN.md` from the start, not in comments of the draft.
+5. To improve: get the statements of the other authors early (competing interests, funding, AI tools).
+
 ## 2026-12-28 (last): Methods check, and the plan to finish
 - Merged PRs 8, 12 and 13. Recorded the three points of the paper. Cut the plan down to the last steps.
 - Checked the Methods against the participants' documents and the raw files. Ben asked for the raw files.

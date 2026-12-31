@@ -33,7 +33,7 @@ pip install -r paper_figures/requirements.txt
 Run the notebooks from `paper_figures/`. They read `data/reported/` by default; set
 `SPRG_DATA_DIR` to use another data folder.
 
-## Manuscript status (2026-12-28)
+## Manuscript status (2026-12-31)
 While the paper is drafted, this README is the entry point for people and their AI agents.
 Agents: read `AGENTS.md` first. At the end, this README is replaced by a README for the paper.
 
@@ -41,23 +41,27 @@ Agents: read `AGENTS.md` first. At the end, this README is replaced by a README 
 It will update Fig 6, and we do not expect it to change the message.
 
 **The plan** (details, owners and open questions in `PLAN.md`)
-1. Ben: put intact site 04 raw files on MassIVE and run DIA-NN on sites 01 and 04. Then update Fig 6.
+1. Ben: ask MassIVE to replace the three damaged site 04 files (the intact copies are uploaded), and run
+   DIA-NN on sites 01 and 04. Then update Fig 6.
 2. Done: the Methods and Table 1 were checked against the participants' methods and the raw files.
-3. Lindsay: check that the three points of the paper are clear (`manuscript/04_conclusions.md`).
-4. Authors: replace the AI-written proposal text with our own, and fill the `[[HOLE: ...]]` markers.
-5. Last checks of every number, then submit.
+3. Done: Lindsay finished the text (2026-12-31). The three points of the paper are in `FINDINGS.md` → Decisions.
+4. Ben, Brian and the other authors: answer the open questions in `PLAN.md`, and fill the
+   `[[HOLE: ...]]` markers that are left.
+5. Move the text to Google Docs and share it, first with Ben, then with all authors.
+6. Last checks of every number, then submit.
 
 | Part | Figures | Text |
 |---|---|---|
-| Design (Fig 1) | draft | outline text |
+| Design (Fig 1) | done | outline text; legend written |
 | Participants | Table 1, Fig. S1 | one paragraph; site 08 open (Brian) |
-| Fig 2 (worked example) | done | none yet |
-| Reported results (Figs 3 and 4, Figs. S2 and S3) | done | AI proposal; write from `manuscript/03_reported_results_facts.md` |
-| Reanalysis (Fig 6) | done, except sites 01 and 04 | none yet; numbers in `FINDINGS.md` |
-| What makes a method good | none; the points-per-peak example is not in the repo | AI proposal |
-| Homology (Fig 5, Figs. S4 and S5) | done; Brian's DIA-window figure is open | one paragraph |
-| Stability (Fig. S6) | done | AI proposal; the organizer ratio table is a placeholder |
-| Abstract, Conclusions | n/a | AI proposal; both need the reanalysis result |
+| Fig 2 (how to read the plots; worked example) | done | written |
+| Reported results (Figs 3 and 4, Figs. S2 and S3) | done | written; Ben decides if the text on single sites stays |
+| Reanalysis (Fig 6) | done, except sites 01 and 04 | written; update after sites 01 and 04 |
+| What makes a method good | none | written |
+| Homology (Fig 5, Figs. S4 and S6) | done; Brian's DIA-window figure is open | written |
+| Stability (Fig. S5) | done | written; the organizer ratio table is a placeholder |
+| Abstract, Conclusions | n/a | written |
+| Back matter | n/a | author contributions written; competing interests, funding and acknowledgements of the other authors are open |
 
 The expected human A/C ratio is 15 (`FINDINGS.md` → Decisions, locked).
 
@@ -73,14 +77,15 @@ Every site that appears in the paper needs a methods text, organizers included.
 | 12 | Appendix says "Coming"; a separate methods note exists (private repo) | Put the note in the appendix |
 | 14 | None (no appendix; methods docx is the blank template) | All; the raw file headers give the LC and MS settings |
 | 41 | None (appendix says "coming"; methods docx is the blank template) | All; the raw file headers give the LC and MS settings |
-| 42 (organizers) | In `manuscript/02_methods.md`: LC-MS/MS, DIA-NN and the stability search | Column and peptide load (Lindsay) |
+| 42 (organizers) | In `manuscript/02_methods.md`: LC-MS/MS, DIA-NN and the stability search | Nothing |
 | 08 | None; no results, no questionnaire, not in Table 1 | All, if 08 is in the paper |
 | SDRF | Found: `tables/sPRG2022_participants_sdrf.tsv` | Check the data-file names against MassIVE |
 
 **Unresolved conflicts (two sources disagree; do not pick one without the owner)**
 - Site 03 ratios: the ratio table in the site 03 methods document differs from
   `data/reported/03/03-sampleRatios_completed.tsv` (values in `FINDINGS.md`). Which did site 03
-  report? (Ben or Lindsay)
+  report? Lindsay chose the result file (2026-12-29), because it agrees with the peptide quantities that
+  the site sent. Ben to confirm.
 - Site 10 A/B order: the poster has 10A = Fusion; the `fig3` curated map has 10A = QEx.
 - Participant methods supplement: the copy from Ben's drive (2025-02-27) has no Appendix 14;
   the Google Doc version read earlier has "Appendix 14 / Coming". Which version is current?
