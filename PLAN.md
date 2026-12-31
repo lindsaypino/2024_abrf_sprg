@@ -40,7 +40,9 @@ The text was finished in `manuscript/` first. Now it goes to the authors in Goog
        39 sign-ups. Check again each number that changes in the review. Make the generative AI declaration match
        the text that stays. Replace `README.md` with a README for the paper.
 8. [ ] **Public deposits, before submission.** Add the stability library `humancowtrout.dlib` to the public
-       dataset with a MassIVE update (Ben). Lindsay uploaded the file to the sprg account on 2026-12-31. Submit the
+       dataset with a MassIVE update (Ben). Lindsay uploaded the file to the sprg account on 2026-12-31 (full size,
+       3,179,237,376 bytes). Add only this file and the site 04 files: the older
+       files in the same account folder show 1 KB, but their public copies are full size (checked 2026-12-31). Submit the
        Skyline folder to Panorama Public (Lindsay; the deposit rule in `AGENTS.md` asks for Ben's OK first),
        and add its link to `data/site42/fmo5_skyline/README.md`.
 
