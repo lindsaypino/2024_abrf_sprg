@@ -44,9 +44,10 @@ It will update Fig 6, and we do not expect it to change the message.
 1. Ben: ask MassIVE to replace the three damaged site 04 files (the intact copies are uploaded), and run
    DIA-NN on sites 01 and 04. Then update Fig 6.
 2. Done: the Methods and Table 1 were checked against the participants' methods and the raw files.
-3. Lindsay: check that the three points of the paper are clear (`manuscript/04_conclusions.md`).
-4. Authors: replace the AI-written proposal text that is left, and fill the `[[HOLE: ...]]` markers.
-5. When the text is good, move it to Google Docs and share it with all authors.
+3. Done: Lindsay finished the text (2026-12-31). The three points of the paper are in `FINDINGS.md` → Decisions.
+4. Ben, Brian and the other authors: answer the open questions in `PLAN.md`, and fill the
+   `[[HOLE: ...]]` markers that are left.
+5. Move the text to Google Docs and share it, first with Ben, then with all authors.
 6. Last checks of every number, then submit.
 
 | Part | Figures | Text |
@@ -54,12 +55,13 @@ It will update Fig 6, and we do not expect it to change the message.
 | Design (Fig 1) | done | outline text; legend written |
 | Participants | Table 1, Fig. S1 | one paragraph; site 08 open (Brian) |
 | Fig 2 (how to read the plots; worked example) | done | written |
-| Reported results (Figs 3 and 4, Figs. S2 and S3) | done | revised by Lindsay; Ben decides if the text on single sites stays |
+| Reported results (Figs 3 and 4, Figs. S2 and S3) | done | written; Ben decides if the text on single sites stays |
 | Reanalysis (Fig 6) | done, except sites 01 and 04 | written; update after sites 01 and 04 |
-| What makes a method good | none; the points-per-peak example is not in the repo | revised by Lindsay; one hole (the example) |
-| Homology (Fig 5, Figs. S4 and S6) | done; Brian's DIA-window figure is open | revised by Lindsay |
-| Stability (Fig. S5) | done | revised by Lindsay; the organizer ratio table is a placeholder |
-| Abstract, Conclusions | n/a | revised by Lindsay; the Conclusions need a final summary |
+| What makes a method good | none | written |
+| Homology (Fig 5, Figs. S4 and S6) | done; Brian's DIA-window figure is open | written |
+| Stability (Fig. S5) | done | written; the organizer ratio table is a placeholder |
+| Abstract, Conclusions | n/a | written |
+| Back matter | n/a | author contributions written; competing interests, funding and acknowledgements of the other authors are open |
 
 The expected human A/C ratio is 15 (`FINDINGS.md` → Decisions, locked).
 

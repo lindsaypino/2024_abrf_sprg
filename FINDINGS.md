@@ -379,10 +379,9 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
 - **History:** the first push was squashed into six commits from `main`, authored as
   benjamin.neely@nist.gov; old local branches with names in their history were deleted, never
   pushed. Rejected: push the 40-commit working history.
-- **Agent-written prose** in `manuscript/` is tagged `[DRAFT PROSE]`; passages beyond the
-  outline bullets are marked "NOT IN OUTLINE BULLETS" for Ben to keep or cut. Rejected: untagged
-  prose mixed with the outline text. The tag is not complete: some agent-written paragraphs have
-  none (list in `PLAN.md`). The text was made as a proposal, for the authors to replace
+- **Agent-written prose:** the draft tags (`[DRAFT PROSE]`, `[FROM REPO]`, `[OUTLINE TEXT]`) and the draft
+  notes came out of `manuscript/` on 2026-12-31, when Lindsay finished the text. Git history keeps them
+  (last version: `898f9c2`). `PLAN.md` lists the text that still comes from the proposal. The text was made as a proposal, for the authors to replace
   with their own (Ben, 2026-12-28).
 - **The expected human A/C ratio is 15 (locked, 2026-12-28).**
   - "Expected" means the ratio that the mixture design sets: 45 % / 3 % = 15
@@ -400,7 +399,16 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
     organizer value as the expected ratio, because it changes with the search.
 - **Theoretical and empirical ratios differ: a discussion point, not a bug (Ben, 2026-12-28).** We know
   how the mix was made. The paper discusses the difference as part of "how do you make truth".
-  The three points that the paper must make are in `manuscript/04_conclusions.md` (notes at the top).
+- **The three points that the paper must make (Ben, 2026-12-28).**
+  1. A harder mixture on purpose. Three-species mixtures were common before this study and there are more
+     now. Nearly all are human, yeast and *E. coli*, at fairly tight differences. This one has more
+     homology (human and bovine), a background of similar complexity (trout) and more extreme ratios (up
+     to 15). It is closer to the real world, and it stress tests instruments and computation.
+  2. How do you make a mixture, and what is "truth"? We digested each species, ran the peptides, and used
+     the TIC to approximate how much to mix. Other ways: a colorimetric assay at the protein or peptide
+     level, or a better protein estimate of the raw material (fat, DNA and metabolites confuse it).
+  3. There is still a homology problem. Discuss the big issues and the smaller nuances (an L to I change
+     shifts the RT), and how software could improve.
 - **Fig 6 uses DIA-NN (Ben, 2026-12-28).** Sites 01 and 04 will be searched the same way. Rejected: wait
   for the EncyclopeDIA run.
 - **Organizer ratio table:** a placeholder in the Results, not in the Discussion (Ben, 2026-12-28).

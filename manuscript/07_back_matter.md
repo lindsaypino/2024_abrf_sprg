@@ -1,9 +1,3 @@
-<!--
-DRAFT NOTES (delete before submission)
-- Author contributions: Lindsay's text (2026-12-31), lightly edited. Initials follow the organizer author list in poster/README.md.
-- Participants are also authors (names stay in the private repo until submission), so they have their own sentence. Do not say which author made which submission.
--->
-
 # Back matter
 
 ## Author contributions
@@ -22,4 +16,4 @@ The Association of Biomolecular Resource Facilities (ABRF) supported this work, 
 
 ## Acknowledgements
 
-[[HOLE: who to thank]]
+[[HOLE: acknowledgements from the other authors, if any (L.K.P. has none)]]

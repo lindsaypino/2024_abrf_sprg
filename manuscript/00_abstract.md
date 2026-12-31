@@ -1,13 +1,3 @@
-<!--
-DRAFT NOTES (delete before submission)
-- Source: outline ABSTRACT, verbatim (the manuscript Google Doc has the same text).
-- Edit (Ben, 2026-12-04): the fish material is described as SRM 1947a is ("homogenized frozen fish tissue", NIST page, refs.md NIST-SRM1947a), because 1947a replaced SRM 1947 and no SRM 1947 certificate can be found. The outline said "freeze-dried" for all three.
-- Its second sentence is also used in the Introduction ([ABSTRACT TEXT]); keep it in one place.
-- 2018 standard: 131 is the final count in the published paper (PMID:37657519; Lindsay, 2026-12-23). The outline says 147.
-- Form of the liver materials: NIST certificates for RM 8461 and SRM 1577c (manuscript/refs.md).
-- Communications Biology asks for 150–250 words (manuscript/JOURNAL_RULES.md). The citations are out, because the journal allows none here.
--->
-
 # Proteomics coming of age with quantification
 
 ## Abstract

@@ -29,32 +29,31 @@ Docs to share it with the authors (Ben, 2026-12-31).
 4. [x] **Methods check (AI, then Ben).** Done 2026-12-28 (`436319f`). The Methods, Table 1 and the
        Results software list agree with the participants' documents and, where possible, the raw files.
        Open: sites 14 and 41 have no methods text; the msconvert version (below).
-5. [ ] **Points check (Lindsay).** Make sure that the three points of the paper are clear
-       (`manuscript/04_conclusions.md`, notes at the top).
-6. [ ] **Writing (authors).** Replace the AI-written text (list below) and fill the holes
+5. [ ] **Points check (Ben).** Make sure that the three points of the paper are clear in the finished text
+       (`FINDINGS.md` → Decisions).
+6. [ ] **Writing (authors).** Lindsay finished the text (2026-12-31). Left: the list below and the holes
        (`grep -o '\[\[HOLE' manuscript/0*.md`).
 7. [ ] **Last checks.** Blind-verify every number in the draft. Make the generative AI declaration match
        the text that stays. Replace `README.md` with a README for the paper.
 
 ## AI-written text for the authors to replace
 It was made as a proposal. The authors write their own text to the same effect (Ben, 2026-12-28).
-The `[DRAFT PROSE]` tag does not mark all of it.
+The draft tags are removed (`FINDINGS.md` → Decisions), so this list is the record.
 - [x] Abstract: the second paragraph (results). Lindsay rewrote it, 2026-12-28.
-- [ ] Introduction: the first sentence, and paragraphs 2 to 4 except the marked outline and
-      abstract sentences. NOT TAGGED. Lindsay edited the second and the last paragraph, 2026-12-28.
+- [ ] Introduction: the first sentence, and paragraphs 2 to 4 except the outline and
+      abstract sentences. Lindsay edited the second and the last paragraph, 2026-12-28.
 - [ ] Methods: the paragraph on SRM 1947a (moved from the Conclusions),
-      "Participants, organizer data and the two parts" (NOT TAGGED; wording agreed with Ben
+      "Participants, organizer data and the two parts" (wording agreed with Ben
       in part), "Participant mass spectrometry acquisition methods" from the LC systems on and "Organizer
-      mass spectrometry acquisition" (NOT TAGGED; Ben approved the wording), the EncyclopeDIA settings,
-      "Analysis of reported results" and "Reanalysis of raw data" (`[FROM REPO]`), and the generative
+      mass spectrometry acquisition" (Ben approved the wording), the EncyclopeDIA settings,
+      "Analysis of reported results" and "Reanalysis of raw data", and the generative
       AI declaration.
 - [ ] Results: Lindsay revised the stability, method quality, reported results and homology text, 2026-12-28
-      to 2026-12-31. Left: the authors confirm that no proposal text stays, then delete the old
-      `[DRAFT PROSE]` notes. The organizer table is a placeholder in the Results (Ben, 2026-12-28).
-- [ ] Results, reported results: keep or cut the text on single sites (between the "LP note" and "end the
-      vignettes" comments)? Ben decides.
+      to 2026-12-31. Left: the authors confirm that no proposal text stays. The organizer table is a placeholder in the Results (Ben, 2026-12-28).
+- [ ] Results, reported results: keep or cut the text on single sites (the two paragraphs
+      from "Specifically, site 06" to "Several other submissions")? Ben decides.
 - [ ] Results, reanalysis (Fig 6): the text and the legend are written. Update them after step 3.
-- [ ] Conclusions: Lindsay revised two paragraphs, 2026-12-30. Left: the "take home" summary (`[[TODO`).
+- [x] Conclusions: Lindsay revised two paragraphs and wrote the summary, 2026-12-31.
 
 ## Smaller open work
 - [ ] Run `fig5_homology_saav_helper` and diff `output/fig5_saav_candidates.csv`.
@@ -80,6 +79,13 @@ The `[DRAFT PROSE]` tag does not mark all of it.
   yeast, Escherichia coli". Move the citation, or change the sentence?
 - What is the exact MassIVE snapshot date to pin? Do this after step 1.
 - Does the study FASTA fit SRM 1947a? Expected, not confirmed.
+- Results, reported results: keep the "shared cause" reading of the ratio compression, or cut it?
+- Results, homology: which digest settings does the paper state for the overlap? It has up to 2 missed
+  cleavages and 6 to 50 residues. The first R code had 0 missed cleavages, 7 to 40 residues and RefSeq.
+- Results, design: the sentence "these three proteomes have differing complexity" is not clear. Reword it?
+- The serum (FBS) point is in the Introduction and in the Results. Which one stays?
+- The participant methods are in the Methods and in the first paragraph of "Reported results". Keep one?
+- The −80 °C stability set is not in the text, because no run was found. Confirm.
 
 **Brian**
 - Sites 08 and 13. Site 08 has 33 runs on MassIVE (June 2026), but no results, methods or Table 1 row.
