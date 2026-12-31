@@ -46,18 +46,22 @@ The text was finished in `manuscript/` first. Now it goes to the authors in Goog
 
 ## AI-written text for the authors to replace
 It was made as a proposal. The authors write their own text to the same effect (Ben, 2026-12-28).
-The draft tags are removed (`FINDINGS.md` → Decisions), so this list is the record.
+The draft tags are removed (`FINDINGS.md` → Decisions), so this list is the record. Checked sentence by
+sentence against the git history on 2026-12-31. The AI declaration now says "to edit parts" (Lindsay,
+2026-12-31). It is accurate only when the open items here are rewritten.
 - [x] Abstract: the second paragraph (results). Lindsay rewrote it, 2026-12-28.
 - [ ] Introduction: the first sentence, and paragraphs 2 to 4 except the outline and
       abstract sentences. Lindsay edited the second and the last paragraph, 2026-12-28.
-- [ ] Methods: the paragraph on SRM 1947a (moved from the Conclusions),
-      "Participants, organizer data and the two parts" (wording agreed with Ben
+- [x] Methods: the paragraph on SRM 1947a. Lindsay rewrote it, 2026-12-31.
+- [ ] Methods: "Participants, organizer data and the two parts" (wording agreed with Ben
       in part), "Participant mass spectrometry acquisition methods" from the LC systems on and "Organizer
       mass spectrometry acquisition" (Ben approved the wording), the EncyclopeDIA settings,
       "Analysis of reported results" and "Reanalysis of raw data", and the generative
       AI declaration.
 - [ ] Results: Lindsay revised the stability, method quality, reported results and homology text, 2026-12-28
-      to 2026-12-31. Left: the authors confirm that no proposal text stays. The organizer table is a
+      to 2026-12-31. Left: most of the numbers text in
+      "Stability and homogeneity" and "Reported results", and the first paragraph of "Homology challenge", are
+      still close to the proposal. The organizer table is a
       placeholder in the Results (Ben, 2026-12-28).
 - [ ] Results, reported results: keep or cut the text on single sites (the two paragraphs
       from "Specifically, site 06" to "Several other submissions")? Ben decides.
