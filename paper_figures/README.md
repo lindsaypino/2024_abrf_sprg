@@ -8,7 +8,7 @@ own outputs — no shared parsing step, no `H:/My Drive` paths.
 
 | Figure | Title | Source | Status |
 |--------|-------|--------|--------|
-| **Fig 1** | Sample / experiment design | [`fig1_sample_design.ipynb`](fig1_sample_design.ipynb) → **FIG01** (A: sample design; B: experiment design) | draft drawn by the notebook, for the authors to check |
+| **Fig 1** | Sample / experiment design | [`fig1_sample_design.ipynb`](fig1_sample_design.ipynb) → **FIG01** (A: preparation of samples A, B and C; B: composition and expected ratios) | ✅ done (chosen by Lindsay, 2026-12-31) |
 | **Fig 2** | How to read the plots (A: cartoon with simulated points; B: single-dataset example of the Fig 3 analysis, site 42) | [`fig2_single_dataset_example.ipynb`](fig2_single_dataset_example.ipynb) → **FIG02** | ✅ done (DIA-NN `report.pr_matrix`) |
 | **Fig 3** | Expected vs. observed (recalculated from peptide quant) | [`fig3_expected_vs_observed.ipynb`](fig3_expected_vs_observed.ipynb) → **FIG03A** facets + **FIG03B** recalculated box-whisker | ✅ done |
 | **Fig 4** | Observed A/C ratio density by species (log2 scale) | [`fig4_ratio_density_by_species.ipynb`](fig4_ratio_density_by_species.ipynb) → **FIG04** | ✅ done |
@@ -44,9 +44,10 @@ Not in that file list, and why:
 
 ## Notebooks
 
-- **`fig1_sample_design.ipynb`** — sample design (A: tube composition and expected ratios) and
-  experiment design (B: flow schematic) → `FIG01_sample_design`. The percentages and expected
-  ratios are read from `design/`.
+- **`fig1_sample_design.ipynb`** — preparation of the three samples (A: flow drawing down to tubes
+  A, B and C) and the composition and expected ratios (B: tables) → `FIG01_sample_design`. The
+  percentages, the tube layers and the ratios are read from `design/`. The species outlines are
+  public domain art from NIAID NIH BioArt Source (`assets/fig1/README.md`).
 - **`fig2_single_dataset_example.ipynb`** — single-dataset LFQbench-style worked example
   (observed log2 fold-change vs. abundance + per-species boxplots, faceted by A/B, A/C, B/C)
   for the site-42 run → `FIG02_single_dataset_example`. Species are assigned by in-silico
