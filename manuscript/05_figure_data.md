@@ -9,7 +9,7 @@ DRAFT NOTES (delete before submission)
 | Figure | Part | Data statement for the legend |
 |---|---|---|
 | Fig. 1 | Design | Mixture design; no measured data. |
-| Fig. 2 | Worked example | Organizer data (one run each of samples A, B and C); not a participant submission. |
+| Fig. 2 | Worked example | Panel A: cartoon with simulated points; no measured data. Panel B: organizer data (one run each of samples A, B and C); not a participant submission. |
 | Fig. 3 | 1, reported results | Peptide quantities and species labels as reported by participants: 15 submissions from 12 laboratories. |
 | Fig. 4 | 1, reported results | Peptide quantities and species labels as reported by participants: 15 submissions from 12 laboratories. |
 | Fig. 5 | Worked example | Organizer data (the same three runs as Fig. 2); not a participant submission. |

@@ -9,10 +9,10 @@ own outputs — no shared parsing step, no `H:/My Drive` paths.
 | Figure | Title | Source | Status |
 |--------|-------|--------|--------|
 | **Fig 1** | Sample / experiment design | [`fig1_sample_design.ipynb`](fig1_sample_design.ipynb) → **FIG01** (A: sample design; B: experiment design) | draft drawn by the notebook, for the authors to check |
-| **Fig 2** | Single-dataset example of the Fig 3 analysis (site 42) | [`fig2_single_dataset_example.ipynb`](fig2_single_dataset_example.ipynb) → **FIG02** | ✅ done (DIA-NN `report.pr_matrix`) |
+| **Fig 2** | How to read the plots (A: cartoon with simulated points; B: single-dataset example of the Fig 3 analysis, site 42) | [`fig2_single_dataset_example.ipynb`](fig2_single_dataset_example.ipynb) → **FIG02** | ✅ done (DIA-NN `report.pr_matrix`) |
 | **Fig 3** | Expected vs. observed (recalculated from peptide quant) | [`fig3_expected_vs_observed.ipynb`](fig3_expected_vs_observed.ipynb) → **FIG03A** facets + **FIG03B** recalculated box-whisker | ✅ done |
-| **Fig 4** | Observed log2(A/C) density by species | [`fig4_ratio_density_by_species.ipynb`](fig4_ratio_density_by_species.ipynb) → **FIG04** | ✅ done |
-| **Fig 5** | Human/bovine (vs. trout) homology challenge | [`fig5_homology.ipynb`](fig5_homology.ipynb) → **FIG05** (A: Skyline chromatograms of the FMO5 L/I peptide pair; B: KDE density of log2(A/C) by homology class, DIA-NN). Both panels are drawn entirely by the notebook; nothing is added by hand. | ✅ done (fully programmatic) |
+| **Fig 4** | Observed A/C ratio density by species (log2 scale) | [`fig4_ratio_density_by_species.ipynb`](fig4_ratio_density_by_species.ipynb) → **FIG04** | ✅ done |
+| **Fig 5** | Human/bovine (vs. trout) homology challenge | [`fig5_homology.ipynb`](fig5_homology.ipynb) → **FIG05** (A: Skyline chromatograms of the FMO5 L/I peptide pair; B: KDE density of the A/C ratio, log2 scale, by homology class, DIA-NN). Both panels are drawn entirely by the notebook; nothing is added by hand. | ✅ done (fully programmatic) |
 | **Fig 6** | Reanalysis (DIA-NN re-search of the DIA submissions) | [`fig6_reanalysis.ipynb`](fig6_reanalysis.ipynb) → **FIG06** | ✅ Orbitrap sites done; ⬜ **REMINDER: sites 01 and 04 (timsTOF) not reanalyzed, they need a computer with more than 32 GB of memory** (see `PLAN.md`) |
 | **Supp** | Summary of participant-reported sample ratios | [`supp_reported_sample_ratios.ipynb`](supp_reported_sample_ratios.ipynb) → **SUPP_reported_ratios** | ✅ done |
 | **Supp** | Shared human/bovine peptides labelled as human (explains the two human groups in FIG03B) | [`supp_shared_peptide_labels.ipynb`](supp_shared_peptide_labels.ipynb) → **SUPP_shared_peptide_labels** | ✅ done (placement in text TBD) |
@@ -56,14 +56,14 @@ Not in that file list, and why:
   across charges). `INPUT`/`COLS` at the top parameterize the input if it changes again.
 - **`fig3_expected_vs_observed.ipynb`** — from each participant's `*-pepQuant` peptide
   intensities. Produces two figures:
-  - `FIG03A_expected_vs_observed_facets` — per-submission observed log2(A/C) vs. abundance.
+  - `FIG03A_expected_vs_observed_facets` — per-submission observed A/C ratio (log2 scale) vs. log2 abundance in sample B (site 41, counts: log2(B + 1)).
   - `FIG03B_recalculated_ratios` — A/B, B/C, A/C box-and-whisker by species (median of
     per-peptide ratios, datatype-aware; robust to high-abundance / human-cow-shared
     peptides that bias a ratio-of-summed-intensities).
-- **`fig4_ratio_density_by_species.ipynb`** — per-species KDE of observed log2(A/C),
+- **`fig4_ratio_density_by_species.ipynb`** — per-species KDE of the observed A/C ratio (log2 scale),
   one curve per submission → `FIG04_ratio_density_by_species`.
 - **`fig5_homology.ipynb`** — the human/bovine homology challenge → `FIG05_homology_challenge`.
-  KDE density of observed log2(A/C) coloured by peptide homology class. Human-unique peaks at
+  KDE density of the observed A/C ratio (log2 scale) coloured by peptide homology class. Human-unique peaks at
   +3.9 and bovine-unique at −3.2 (expected), but human+bovine-**shared** peptides sit in a
   broad peak at ≈0 (ratio 1). A shared peptide's A/C = (0.45h + 0.05b)/(0.03h + 0.47b), where
   h and b are the abundances of its human and bovine proteins, so it can fall anywhere between
