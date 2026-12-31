@@ -40,7 +40,7 @@ The text was finished in `manuscript/` first. Now it goes to the authors in Goog
        39 sign-ups. Check again each number that changes in the review. Make the generative AI declaration match
        the text that stays. Replace `README.md` with a README for the paper.
 8. [ ] **Public deposits, before submission.** Add the stability library `humancowtrout.dlib` to the public
-       dataset with a MassIVE update (Ben; Lindsay uploads the file to the sprg account). Submit the
+       dataset with a MassIVE update (Ben). Lindsay uploaded the file to the sprg account on 2026-12-31. Submit the
        Skyline folder to Panorama Public (Lindsay; the deposit rule in `AGENTS.md` asks for Ben's OK first),
        and add its link to `data/site42/fmo5_skyline/README.md`.
 
@@ -84,16 +84,12 @@ The draft tags are removed (`FINDINGS.md` → Decisions), so this list is the re
 - Results and Discussion: combined (`STYLE.md`) or separate (`JOURNAL_RULES.md`)?
 - Do any of the four participant files that are only in the private repo go to `data/reported/`
   (FINDINGS → Drive-only participant files)?
-- The Introduction cites PMID 25545627 for a human, yeast and *E. coli* mix. Its abstract says "mouse,
-  yeast, Escherichia coli". Move the citation, or change the sentence?
 - What is the exact MassIVE snapshot date to pin? Do this after step 1.
 - Does the study FASTA fit SRM 1947a? Expected, not confirmed.
 - Results, reported results: keep the "shared cause" reading of the ratio compression, or cut it?
 - Results, homology: which digest settings does the paper state for the overlap? It has up to 2 missed
   cleavages and 6 to 50 residues. The first R code had 0 missed cleavages, 7 to 40 residues and RefSeq.
 - Results, design: the sentence "these three proteomes have differing complexity" is not clear. Reword it?
-- The serum (FBS) point is in the Introduction and in the Results. Which one stays?
-- The participant methods are in the Methods and in the first paragraph of "Reported results". Keep one?
 - The −80 °C stability set is not in the text, because no run was found. Confirm.
 
 **Brian**
