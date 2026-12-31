@@ -23,10 +23,11 @@ Draft in Markdown in `manuscript/`. Export to Word or Google Docs for co-author 
        `data/reanalysis_diann/README.md`. 32 GB of memory was not enough.
        Ben has a computer with more than 100 GB. If 1.8.1 fails there too, see FINDINGS → DIA-NN versions.
 3. [ ] **Fig 6.** Add both sites to `SITES` in `fig6_reanalysis.ipynb`, remove the note under the
-       figure, blind-verify the new ratios. If the sites stay out, the legend and Methods say why.
+       figure, blind-verify the new ratios. The Results text, the Fig 6 legend and the Methods now say why the
+       sites are out. If the sites go in, change that text and the number of submissions.
 4. [x] **Methods check (AI, then Ben).** Done 2026-12-28 (`436319f`). The Methods, Table 1 and the
        Results software list agree with the participants' documents and, where possible, the raw files.
-       Open: sites 14 and 41 have no methods text; the holes for Lindsay below.
+       Open: sites 14 and 41 have no methods text; the msconvert version (below).
 5. [ ] **Points check (Lindsay).** Make sure that the three points of the paper are clear
        (`manuscript/04_conclusions.md`, notes at the top).
 6. [ ] **Writing (authors).** Replace the AI-written text (list below) and fill the holes
@@ -37,20 +38,22 @@ Draft in Markdown in `manuscript/`. Export to Word or Google Docs for co-author 
 ## AI-written text for the authors to replace
 It was made as a proposal. The authors write their own text to the same effect (Ben, 2026-12-28).
 The `[DRAFT PROSE]` tag does not mark all of it.
-- [ ] Abstract: the second paragraph (results).
+- [x] Abstract: the second paragraph (results). Lindsay rewrote it, 2026-12-28.
 - [ ] Introduction: the first sentence, and paragraphs 2 to 4 except the marked outline and
-      abstract sentences. NOT TAGGED.
-- [ ] Methods: "Participants, organizer data and the two parts" (NOT TAGGED; wording agreed with Ben
+      abstract sentences. NOT TAGGED. Lindsay edited the second and the last paragraph, 2026-12-28.
+- [ ] Methods: the paragraph on SRM 1947a (moved from the Conclusions),
+      "Participants, organizer data and the two parts" (NOT TAGGED; wording agreed with Ben
       in part), "Participant mass spectrometry acquisition methods" from the LC systems on and "Organizer
       mass spectrometry acquisition" (NOT TAGGED; Ben approved the wording), the EncyclopeDIA settings,
       "Analysis of reported results" and "Reanalysis of raw data" (`[FROM REPO]`), and the generative
       AI declaration.
-- [ ] Results, reported results: all five paragraphs. Only the first is tagged. Write from
-      `manuscript/03_reported_results_facts.md`.
-- [ ] Results: method quality; homology from the tag on; stability, with the organizer table. The table is
-      a placeholder in the Results (Ben, 2026-12-28).
-- [ ] Results, reanalysis (Fig 6): no text yet. Numbers: FINDINGS → Fig 6 DIA-NN reanalysis.
-- [ ] Conclusions: all three paragraphs. The second is not tagged.
+- [ ] Results: Lindsay revised the stability, method quality, reported results and homology text, 2026-12-28
+      to 2026-12-31. Left: the authors confirm that no proposal text stays, then delete the old
+      `[DRAFT PROSE]` notes. The organizer table is a placeholder in the Results (Ben, 2026-12-28).
+- [ ] Results, reported results: keep or cut the text on single sites (between the "LP note" and "end the
+      vignettes" comments)? Ben decides.
+- [ ] Results, reanalysis (Fig 6): the text and the legend are written. Update them after step 3.
+- [ ] Conclusions: Lindsay revised two paragraphs, 2026-12-30. Left: the "take home" summary (`[[TODO`).
 
 ## Smaller open work
 - [ ] Run `fig5_homology_saav_helper` and diff `output/fig5_saav_candidates.csv`.
@@ -63,6 +66,8 @@ The `[DRAFT PROSE]` tag does not mark all of it.
 - Site 03: which ratios did the site report? Its methods docx and the result file that we use disagree,
   and the human A/C ratios have opposite directions (values: FINDINGS → Ben's drive folder). The text
   says that all 15 submissions have the right direction, so settle this before submission.
+  Lindsay (2026-12-29): use the result file. It agrees with the peptide quantities that the site sent.
+  Ben to confirm.
 
 **Ben**
 - Which data sets are in the final Fig 6? It has 02, 03, 06, 07A, 07B, 09, 14A and 42; 01 and 04 are to come.
@@ -84,14 +89,13 @@ The `[DRAFT PROSE]` tag does not mark all of it.
 - Is the ratio compression sentence in the Results correct for label-free data (`manuscript/refs.md`, RatioCompression2013, Collins2017)?
 
 **Lindsay**
-- Methods holes: the msconvert version (Fig 6), and the column and peptide load of the organizer runs.
-- `paper_figures/README.md` still gives the old gradient range. The Methods and Table 1 have the new one.
+- Methods hole: the msconvert version (Fig 6).
 - Why do the poster's stability medians differ from the repo's (FINDINGS → Site-42 stability)?
 - Stability image in the pptx has two panels titled "Batch 06". Which is which?
 
 **All authors**
 - A criterion for "performed well" (Conclusions).
-- Number of sample sets: many were handed out; the number may not be known.
+- Number of sample sets: not known. The Methods give the number of people who signed up, 39 (Lindsay, 2026-12-29).
 - Generative AI use: each author adds their own, or confirms none (Methods).
 - Data and document conflicts (site 03 ratios, site 10 A/B order, supplement version): `README.md`.
 - Is the Anal Chem paper the published version of the Doellinger preprint (`manuscript/refs.md`)?
@@ -101,16 +105,16 @@ Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03. Fi
 repo (FINDINGS → Decisions).
 | Outline item | Repo | Status |
 |---|---|---|
-| Fig 1: sample design, experiment design | `fig1_sample_design` | draft |
+| Fig 1: sample design, experiment design | `fig1_sample_design` | done (Lindsay, 2026-12-31) |
 | Supp S1: participant breakdown, demographics | `supp_participant_demographics` | draft; singleton categories may need merging (blinding) |
 | Table 1: participant methods | `tables/Table1_participant_methods.tsv` | done; gaps in `tables/README.md` |
-| Fig 2: example blowup of what results should look like | `fig2_single_dataset_example` | reproduces |
+| Fig 2: example blowup of what results should look like | `fig2_single_dataset_example` | done; panel A is a cartoon that shows how to read the plots |
 | Fig 3: expected versus observed of reported values | `fig3_expected_vs_observed` | reproduces (15 submissions) |
 | Fig 4: summary of reported ratios | `supp_reported_sample_ratios` (S2) | covered |
 | Fig 5: [something about reanalysis?] | `fig6_reanalysis` (DIA-NN) | sites 01 and 04 missing |
 | Fig 6: human vs bovine homology (and trout) | `fig5_homology` | reproduces |
-| (not in outline list) | shared labels (S3), homology overlap (S4), ortholog abundance (S5), stability (S6) | done |
+| (not in outline list) | shared labels (S3), homology overlap (S4), ortholog abundance (S5), stability (S6), albumin chromatograms (S7) | done; the Results do not cite S5 yet |
 
-- Supplementary numbers S1 to S6 are provisional (order of first use in the Results).
+- Supplementary numbers S1 to S7 are provisional (order of first use in the Results).
 - Outline Results says "Reanalysis does not make results exponentially better". Report the Fig 6 result
   against that sentence; do not reframe it.
