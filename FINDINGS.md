@@ -80,7 +80,7 @@
   abundance (R script lines 69-76), peptide base sequence, species-unique by study-FASTA digest
   (1 missed cleavage, minimum length 6, from `01_digest_combined_proteomes.R`), non-zero on both
   sides. Table: `paper_figures/data/supp_stability_homogeneity_medians.csv` (git-ignored; made by the notebook).
-- Human A/C (expected 15) is 8.13 (01), 7.95 (06), 7.93 (11), 7.32 (neg20), 7.14 (initial).
+- Human A/C (expected 15) is 8.13 (01), 7.95 (06), 7.93 (11), 7.32 (neg20), 7.13 (initial).
   A different label rule (Protein-column `_HUMAN`, condition 01) gives 8.8. The shortfall does
   not depend on the label rule.
 - With 0 missed cleavages the medians move by 0.06 log2 or less.
@@ -109,7 +109,7 @@
   values from the raw reports without the docs or the first code. Convention: stripped peptide
   sequence, species-unique by study-FASTA digest (up to 2 missed cleavages, minimum length 6), a
   value in both A and C, 2^median log2. EncyclopeDIA values are median-normalised.
-  - The same three "initial" files give 7.14 with EncyclopeDIA (4,810 human peptides) and 14.00
+  - The same three "initial" files give 7.13 with EncyclopeDIA (4,810 human peptides) and 14.00
     with DIA-NN (1,503; `data/site42/DIANN_out/report.pr_matrix.tsv`).
   - EncyclopeDIA on the peptides that have A and C values in DIA-NN: 13.16 (initial), 14.77 (01),
     14.68 (06), 14.53 (11), 16.59 (neg20). On the other peptides: 4.63, 5.59, 5.23, 5.39, 5.12.
@@ -394,7 +394,7 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
     The peptide medians of submissions 03, 06, 10A, 10B and 14A are 13.3 to 15.5
     (`data/justRatios/recalculated_ratios.tsv`).
   - The organizer values of 7.1 to 8.1 come from the EncyclopeDIA search. The same three "initial"
-    files give 7.14 there and 14.0 with DIA-NN. So they are not evidence of a different mix.
+    files give 7.13 there and 14.0 with DIA-NN. So they are not evidence of a different mix.
   - Lindsay mixed the samples (Ben, 2026-12-28). Do not ask her for proof of the mix.
   - Rejected: a measured
     organizer value as the expected ratio, because it changes with the search.
