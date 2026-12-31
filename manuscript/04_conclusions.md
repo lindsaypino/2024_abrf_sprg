@@ -11,8 +11,6 @@ Outline plan (bullets, verbatim):
 - Some types of measurements are harder than others (specifically dealing with homologous proteins)
   - Final frontiers of proteomics
   - Mass spec is uniquely able to answer these questions ("Why do proteomics with mass spec")
-- How do you get the standard?
-  - Maybe replace this with "How do you make the standard?" (maybe this goes into supplementary materials)
 
 Three points the paper must make (Ben, 2026-12-28; notes for the authors, not manuscript text):
 1. **A harder mixture on purpose.** Three-species mixtures were common before this study and there are even more now, especially in the last 4 years. Nearly all are human, yeast and *E. coli*, at fairly tight differences. We made a harder problem: more homology (human and bovine), a background of similar complexity (trout instead of *E. coli*), and more extreme ratios (up to 15), to be closer to the real world and to stress test instruments and computation.

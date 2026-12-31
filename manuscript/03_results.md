@@ -44,7 +44,6 @@ Remaining differences between the expected and observed ratios may come from how
 
 Outline plan (bullets, verbatim):
 - The trade-off between sensitivity and quality of measurements
-  - DIA example of PPP v detection (is representative of MS1-based LFQ DDA, not SC or TMT)
 - How to tune methods beyond "how many IDs can I get" and this std enables this (precision v accuracy; CVs suck :-)
   - ref those early DIA method optimization papers (c2018-2022)
 - Tutorial "guide" to reading and interpreting the hybrid proteome figures
