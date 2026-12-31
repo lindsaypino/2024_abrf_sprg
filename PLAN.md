@@ -58,7 +58,7 @@ The `[DRAFT PROSE]` tag does not mark all of it.
 
 ## Smaller open work
 - [ ] Run `fig5_homology_saav_helper` and diff `output/fig5_saav_candidates.csv`.
-- [ ] Blind-verify the Fig 2, Fig 5 and `supp_ortholog_abundance` numbers.
+- [ ] Blind-verify the Fig 2 and Fig 5 numbers.
 - [ ] fig3 and `supp_reported_sample_ratios` need a newer matplotlib than 3.9.4. Pin Lindsay's version.
 - [ ] Resolve the Table 1 gaps in `tables/README.md`.
 
@@ -114,8 +114,8 @@ repo (FINDINGS → Decisions).
 | Fig 4: summary of reported ratios | `supp_reported_sample_ratios` (S2) | covered |
 | Fig 5: [something about reanalysis?] | `fig6_reanalysis` (DIA-NN) | sites 01 and 04 missing |
 | Fig 6: human vs bovine homology (and trout) | `fig5_homology` | reproduces |
-| (not in outline list) | shared labels (S3), homology overlap (S4), ortholog abundance (S5), stability (S6), albumin chromatograms (S7) | done; the Results do not cite S5 yet |
+| (not in outline list) | shared labels (S3), homology overlap (S4), stability (S5), albumin chromatograms (S6) | done; ortholog abundance is not in the paper (Lindsay, 2026-12-31), its notebook stays |
 
-- Supplementary numbers S1 to S7 are provisional (order of first use in the Results).
+- Supplementary numbers S1 to S6 are provisional (order of first use in the Results).
 - Outline Results says "Reanalysis does not make results exponentially better". Report the Fig 6 result
   against that sentence; do not reframe it.

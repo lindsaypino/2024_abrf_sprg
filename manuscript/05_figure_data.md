@@ -18,6 +18,5 @@ DRAFT NOTES (delete before submission)
 | Supplementary Fig. S2 (reported ratios) | 1, reported results | Species ratios as reported by participants: 15 submissions from 12 laboratories. |
 | Supplementary Fig. S3 (shared peptide labels) | 1, reported results | Peptide quantities and species labels as reported by participants: 15 submissions from 12 laboratories. |
 | Supplementary Fig. S4 (homology overlap) | Design | Protein sequences of the study FASTA; no measured data. |
-| Supplementary Fig. S5 (ortholog abundance) | Worked example | Organizer data (the same three runs as Fig. 2); not a participant submission. |
-| Supplementary Fig. S6 (stability and homogeneity) | Material check | Organizer homogeneity and stability runs, and the three organizer runs of Fig. 2; not used in Part 1 or Part 2. |
-| Supplementary Fig. S7 (albumin chromatograms) | Worked example | Organizer data (the same three runs as Fig. 2); not a participant submission. |
+| Supplementary Fig. S5 (stability and homogeneity) | Material check | Organizer homogeneity and stability runs, and the three organizer runs of Fig. 2; not used in Part 1 or Part 2. |
+| Supplementary Fig. S6 (albumin chromatograms) | Worked example | Organizer data (the same three runs as Fig. 2); not a participant submission. |

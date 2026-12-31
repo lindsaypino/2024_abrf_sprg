@@ -57,8 +57,8 @@ It will update Fig 6, and we do not expect it to change the message.
 | Reported results (Figs 3 and 4, Figs. S2 and S3) | done | revised by Lindsay; Ben decides if the text on single sites stays |
 | Reanalysis (Fig 6) | done, except sites 01 and 04 | written; update after sites 01 and 04 |
 | What makes a method good | none; the points-per-peak example is not in the repo | revised by Lindsay; one hole (the example) |
-| Homology (Fig 5, Figs. S4, S5 and S7) | done; Brian's DIA-window figure is open | revised by Lindsay; S5 is not cited yet |
-| Stability (Fig. S6) | done | revised by Lindsay; the organizer ratio table is a placeholder |
+| Homology (Fig 5, Figs. S4 and S6) | done; Brian's DIA-window figure is open | revised by Lindsay |
+| Stability (Fig. S5) | done | revised by Lindsay; the organizer ratio table is a placeholder |
 | Abstract, Conclusions | n/a | revised by Lindsay; the Conclusions need a final summary |
 
 The expected human A/C ratio is 15 (`FINDINGS.md` → Decisions, locked).
