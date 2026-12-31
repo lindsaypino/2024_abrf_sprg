@@ -5,8 +5,8 @@
   have what they need to write. The remaining data will change Fig 6, but Ben does not expect it to
   change the message (Ben, 2026-12-28).
 - **Next action:** the steps in "Path to done".
-- **Commit and push:** Show Ben the change in chat and wait for his OK before each commit, push,
-  merge or post (Ben, 2026-12-28). Then run the blinding check (`AGENTS.md`).
+- **Commit and push:** Lindsay can commit, push and merge without Ben's OK for each change (Ben agreed;
+  Lindsay, 2026-12-31). Run the blinding check before each push (`AGENTS.md`).
 - **Identity and authorship:** private repo `neely/sprg-2022-private`, `TRUTH.md`. Ben decides.
 
 ## Goal
