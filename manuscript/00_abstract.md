@@ -8,7 +8,9 @@ DRAFT NOTES (delete before submission)
 - Communications Biology asks for 150–250 words (manuscript/JOURNAL_RULES.md). The citations are out, because the journal allows none here.
 -->
 
-# Abstract
+# Proteomics coming of age with quantification
+
+## Abstract
 
 The Proteomics Standards Research Group (sPRG) has a record of creating successful materials and standards for the proteomics community. With the increased capacity and diversity of platforms, these materials have increased in complexity from the two synthetic phosphopeptides in the 2003 standard to the 131 synthetic phosphopeptides in the 2018 standard. The new standard builds on the rationale of a multi-species mixture for benchmarking label-free quantification and is composed of three proteome digests in different ratios, where a complete detection by current techniques is unlikely. The materials are freeze-dried human and cow liver and homogenized frozen fish tissue standards from NIST that can be made commercially available. This new sPRG material was distributed from 2022-2024 to interested participants for acquisition and analysis under their respective label-free quantification workflows.
 
