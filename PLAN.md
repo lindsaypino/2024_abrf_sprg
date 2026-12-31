@@ -49,7 +49,8 @@ It was made as a proposal. The authors write their own text to the same effect (
 The draft tags are removed (`FINDINGS.md` → Decisions), so this list is the record. Checked sentence by
 sentence against the git history on 2026-12-31. The AI declaration now says "to edit parts" (Lindsay,
 2026-12-31). It is accurate only when the open items here are rewritten.
-- [x] Abstract: the second paragraph (results). Lindsay rewrote it, 2026-12-28.
+- [ ] Abstract: the second paragraph (results). Lindsay rewrote it, 2026-12-28. Two sentences were drafted
+      after that by AI ("Most sets were close", "Using only peptides unique"; `83988b5`).
 - [ ] Introduction: the first sentence, and paragraphs 2 to 4 except the outline and
       abstract sentences. Lindsay edited the second and the last paragraph, 2026-12-28.
 - [x] Methods: the paragraph on SRM 1947a. Lindsay rewrote it, 2026-12-31.
@@ -66,7 +67,8 @@ sentence against the git history on 2026-12-31. The AI declaration now says "to 
 - [ ] Results, reported results: keep or cut the text on single sites (the two paragraphs
       from "Specifically, site 06" to "Several other submissions")? Ben decides.
 - [ ] Results, reanalysis (Fig 6): the text and the legend are written. Update them after step 3.
-- [x] Conclusions: Lindsay revised two paragraphs and wrote the summary, 2026-12-31.
+- [ ] Conclusions: Lindsay revised two paragraphs and wrote the summary, 2026-12-31. Left: the sentences with
+      the counts by size of change (`2ab3556`).
 
 ## Smaller open work
 - [ ] Run `fig5_homology_saav_helper` and diff `output/fig5_saav_candidates.csv`.
