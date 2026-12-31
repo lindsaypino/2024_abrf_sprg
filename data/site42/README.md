@@ -1,6 +1,8 @@
 # data/site42
 
-Quant report from one submission, site 42. Site ID only. No identity is recorded here.
+Organizer data (site 42, not a participant submission): the EncyclopeDIA quant report of the stability and
+homogeneity runs, the DIA-NN output of samples A, B and C (`DIANN_out/`), and two Skyline chromatogram exports
+(`fmo5_skyline/`, `supp_shared_peptides_skyline/`). Site ID only. No identity is recorded here.
 
 ## File
 
@@ -45,7 +47,7 @@ Used by `paper_figures/supp_stability_homogeneity.ipynb`.
 
 Organizer DIA-NN output for the three site-42 Exploris 480 runs (`42_exploris480_DIA_A/B/C`).
 Read by `fig2_single_dataset_example`, `fig5_homology`, `fig5_homology_saav_helper` and
-`supp_ortholog_abundance` (as `DIANN_out/report.pr_matrix.tsv`; `fig5_homology`, for the ID times in
+`supp_ortholog_abundance`, which is not in the paper (as `DIANN_out/report.pr_matrix.tsv`; `fig5_homology`, for the ID times in
 Fig 5 panel A, and `fig5_homology_saav_helper` also read `report.tsv`, stored here as `report.tsv.gz`
 and read as is by pandas). `supp_albumin_chromatograms` reads only `report.tsv.gz`.
 

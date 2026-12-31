@@ -1,18 +1,20 @@
 # PLAN
 
 ## Status
-- **State:** The data and figures are done, except Fig 6 for sites 01 and 04 (timsTOF). The authors
-  have what they need to write. The remaining data will change Fig 6, but Ben does not expect it to
-  change the message (Ben, 2026-12-28).
-- **Next action:** the steps in "Path to done".
+- **State:** Lindsay finished the text on 2026-12-31. All figures and legends are done, except Fig 6 for
+  sites 01 and 04 (timsTOF). That data will change Fig 6, but Ben does not expect it to change the
+  message (Ben, 2026-12-28).
+- **Where the text is:** a Google Doc for the author review (made 2026-12-31; ask Lindsay for access), and
+  the same text in `manuscript/`. Copy accepted changes back to `manuscript/`.
+- **Next action:** the author review and the steps in "Path to done".
 - **Commit and push:** Lindsay can commit, push and merge without Ben's OK for each change (Ben agreed;
   Lindsay, 2026-12-31). Run the blinding check before each push (`AGENTS.md`).
 - **Identity and authorship:** private repo `neely/sprg-2022-private`, `TRUTH.md`. Ben decides.
 
 ## Goal
 Write the sPRG 2022 multi-species standard paper. Target journal: Communications Biology.
-Draft in Markdown in `manuscript/`. First we finish the text here. When it is good, we move it to Google
-Docs to share it with the authors (Ben, 2026-12-31).
+The text was finished in `manuscript/` first. Now it goes to the authors in Google Docs (plan: Ben,
+2026-12-31).
 
 ## Path to done (Ben, 2026-12-28)
 1. [ ] **Site 04 raw files (Ben).** Three files in the public dataset are damaged:
@@ -33,8 +35,14 @@ Docs to share it with the authors (Ben, 2026-12-31).
        (`FINDINGS.md` → Decisions).
 6. [ ] **Writing (authors).** Lindsay finished the text (2026-12-31). Left: the list below and the holes
        (`grep -o '\[\[HOLE' manuscript/0*.md`).
-7. [ ] **Last checks.** Blind-verify every number in the draft. Make the generative AI declaration match
+7. [ ] **Last checks.** The numbers were recomputed from the data with separate code on 2026-12-31
+       (`c7ebf4d`). Not in that check: the instrument settings and gradients (read 2026-12-28), and the
+       39 sign-ups. Check again each number that changes in the review. Make the generative AI declaration match
        the text that stays. Replace `README.md` with a README for the paper.
+8. [ ] **Public deposits, before submission.** Add the stability library `humancowtrout.dlib` to the public
+       dataset with a MassIVE update (Ben; Lindsay uploads the file to the sprg account). Submit the
+       Skyline folder to Panorama Public (Lindsay; the deposit rule in `AGENTS.md` asks for Ben's OK first),
+       and add its link to `data/site42/fmo5_skyline/README.md`.
 
 ## AI-written text for the authors to replace
 It was made as a proposal. The authors write their own text to the same effect (Ben, 2026-12-28).
@@ -49,7 +57,8 @@ The draft tags are removed (`FINDINGS.md` → Decisions), so this list is the re
       "Analysis of reported results" and "Reanalysis of raw data", and the generative
       AI declaration.
 - [ ] Results: Lindsay revised the stability, method quality, reported results and homology text, 2026-12-28
-      to 2026-12-31. Left: the authors confirm that no proposal text stays. The organizer table is a placeholder in the Results (Ben, 2026-12-28).
+      to 2026-12-31. Left: the authors confirm that no proposal text stays. The organizer table is a
+      placeholder in the Results (Ben, 2026-12-28).
 - [ ] Results, reported results: keep or cut the text on single sites (the two paragraphs
       from "Specifically, site 06" to "Several other submissions")? Ben decides.
 - [ ] Results, reanalysis (Fig 6): the text and the legend are written. Update them after step 3.
@@ -96,16 +105,13 @@ The draft tags are removed (`FINDINGS.md` → Decisions), so this list is the re
 - Is the ratio compression sentence in the Results correct for label-free data (`manuscript/refs.md`, RatioCompression2013, Collins2017)?
 
 **Lindsay**
-- Methods hole: the msconvert version (Fig 6).
-- Why do the poster's stability medians differ from the repo's (FINDINGS → Site-42 stability)?
-- Stability image in the pptx has two panels titled "Batch 06". Which is which?
+- Methods hole: the msconvert version (Fig 6). It is on the reanalysis computer.
 
 **All authors**
-- A criterion for "performed well" (Conclusions).
+- Competing interests, funding and acknowledgements (`manuscript/07_back_matter.md`). Lindsay's are in.
 - Number of sample sets: not known. The Methods give the number of people who signed up, 39 (Lindsay, 2026-12-29).
 - Generative AI use: each author adds their own, or confirms none (Methods).
 - Data and document conflicts (site 03 ratios, site 10 A/B order, supplement version): `README.md`.
-- Is the Anal Chem paper the published version of the Doellinger preprint (`manuscript/refs.md`)?
 
 ## Outline map (the outline sets what is shown, where and how)
 Outline "Figures" list → repo. Source: outline Google Doc, read 2026-12-03. Figure order follows the
@@ -113,15 +119,16 @@ repo (FINDINGS → Decisions).
 | Outline item | Repo | Status |
 |---|---|---|
 | Fig 1: sample design, experiment design | `fig1_sample_design` | done (Lindsay, 2026-12-31) |
-| Supp S1: participant breakdown, demographics | `supp_participant_demographics` | draft; singleton categories may need merging (blinding) |
+| Supp S1: participant breakdown, demographics | `supp_participant_demographics` | done; Ben to confirm that the small categories are safe for blinding |
 | Table 1: participant methods | `tables/Table1_participant_methods.tsv` | done; gaps in `tables/README.md` |
 | Fig 2: example blowup of what results should look like | `fig2_single_dataset_example` | done; panel A is a cartoon that shows how to read the plots |
-| Fig 3: expected versus observed of reported values | `fig3_expected_vs_observed` | reproduces (15 submissions) |
-| Fig 4: summary of reported ratios | `supp_reported_sample_ratios` (S2) | covered |
-| Fig 5: [something about reanalysis?] | `fig6_reanalysis` (DIA-NN) | sites 01 and 04 missing |
-| Fig 6: human vs bovine homology (and trout) | `fig5_homology` | reproduces |
+| Fig 3: expected versus observed of reported values | `fig3_expected_vs_observed` | done; reproduces (15 submissions) |
+| Fig 4: summary of reported ratios | `supp_reported_sample_ratios` (S2) | done |
+| Fig 5: [something about reanalysis?] | `fig6_reanalysis` (DIA-NN) | done, except sites 01 and 04 |
+| Fig 6: human vs bovine homology (and trout) | `fig5_homology` | done; reproduces |
 | (not in outline list) | shared labels (S3), homology overlap (S4), stability (S5), albumin chromatograms (S6) | done; ortholog abundance is not in the paper (Lindsay, 2026-12-31), its notebook stays |
 
-- Supplementary numbers S1 to S6 are provisional (order of first use in the Results).
+- Supplementary numbers are S1 to S6 in `manuscript/06_supplementary.md`. The Results cite S5 first. Renumber
+  them in the order of first use at the end, if the journal asks for it.
 - Outline Results says "Reanalysis does not make results exponentially better". Report the Fig 6 result
   against that sentence; do not reframe it.

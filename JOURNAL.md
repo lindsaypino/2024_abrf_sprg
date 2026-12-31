@@ -8,6 +8,10 @@ Newest entry first.
 - Removed the draft notes, the draft tags and the leftover outline bullets. The open questions that were in
   comments are now in `PLAN.md`. The three points of the paper moved to `FINDINGS.md`.
 
+- Lindsay merged PR 19. The text is now in a Google Doc for the author review. Then every doc in the repo was
+  read against the current files, and the stale lines were corrected. The poster medians question is closed
+  (`FINDINGS.md` -> Site-42 stability).
+
 ### Debrief
 1. Least confident: the instrument settings and gradients. They were read from the raw files on 2026-12-28
    and not again today. The 1 µg load comes from memory only.

@@ -1,7 +1,8 @@
 # REPRODUCE
 
 Where every input of the paper is, how to get it, and what uses it.
-Facts come from listings and checksums made on 2026-12-03 (commands at the end).
+Facts come from listings and checksums made on 2026-12-03 (commands at the end), unless a row gives another
+date. Table last updated 2026-12-31.
 
 ## Locations
 
@@ -24,8 +25,9 @@ Facts come from listings and checksums made on 2026-12-03 (commands at the end).
 | `supp_homology_overlap` | Human, cow and lake trout UniProt FASTA (2022_04) | MV `search/` | SHA-256 in `design/fasta_sha256.txt` (`tools/fetch_fasta.py --all`) |
 | `supp_stability_homogeneity`, stability text | EncyclopeDIA quant report of the site-42 runs | GH `data/site42/sPRG_stability_homogeneity_QuantReport.elib.peptides.txt`; same file at MV-U `search/` | SHA-256 `0dd0c5d2…` matches in both places |
 | `supp_participant_demographics`, Table 1 | Participant methods table; redacted questionnaires | GH `tables/Table1_participant_methods.tsv`; GH `data/reported/<site>/*generalQuestion*` | MANIFEST (questionnaires) |
+| Supplementary Fig. S6 (`supp_albumin_chromatograms`) | Skyline chromatogram export of the albumin peptides; ID times from `report.tsv.gz` | GH `data/site42/supp_shared_peptides_skyline/`, GH `data/site42/DIANN_out/` | SHA-256 in the folder's `README.md` |
 | Fig 5, panel A | Skyline chromatogram export of the FMO5 peptide pair | GH `data/site42/fmo5_skyline/` (source document and commands in its `README.md`) | SHA-256 in its `README.md` |
-| Fig 2, Fig 5, `fig5_homology_saav_helper`, `supp_ortholog_abundance` | Organizer DIA-NN output `42/DIANN_out/report.pr_matrix.tsv` | GH `data/site42/DIANN_out/` (files under 5 MB; SHA-256 in `data/site42/README.md`). Not in MV, MV-U, the account folder or DRV (2026-12-04). `report.tsv` (for `fig5_homology_saav_helper`) is there as `report.tsv.gz` | Lindsay |
+| Fig 2, Fig 5, `fig5_homology_saav_helper`, `supp_ortholog_abundance` (not in the paper) | Organizer DIA-NN output `42/DIANN_out/report.pr_matrix.tsv` | GH `data/site42/DIANN_out/` (files under 5 MB; SHA-256 in `data/site42/README.md`). Not in MV, MV-U, the account folder or DRV (2026-12-04). `report.tsv` (for `fig5_homology_saav_helper`) is there as `report.tsv.gz` | Lindsay |
 | Fig 6 (reanalysis) | Raw files of all submissions and site 42 | MV `raw/` (participants); MV-U `raw/` (site 42). The site 04 `analysis.tdf_bin` files on MV have damaged blocks (FINDINGS → Fig 6 DIA-NN reanalysis); intact copies are uploaded to the account, and MassIVE must still replace the damaged files (`PLAN.md`, step 1) | Byte size vs account listing |
 | Fig 6 (reanalysis) | DIA-NN reanalysis output (Orbitrap sites and site 42) | GH `data/reanalysis_diann/` | `SHA256SUMS` in the folder |
 | Methods (SDRF) | `sPRG2022_participants_sdrf.tsv` | GH `tables/sPRG2022_participants_sdrf.tsv` (source and checks: `tables/README.md`) | Lindsay |
@@ -40,9 +42,9 @@ Facts come from listings and checksums made on 2026-12-03 (commands at the end).
 |---|---|---|
 | `raw/230109_RT_{01,06,11}{A,B,C}.raw`, `raw/230109_neg20_06{A,B,C}.raw`, `raw/42_exploris480_DIA_{A,B,C}.raw` | Site-42 runs (15) | Stability supp; reanalysis |
 | `search/42/*.raw` | A second copy of the same 15 runs | Duplicate |
-| `search/sPRG_combined_library.dlib`, `search/Combined_proteomes.fasta` | EncyclopeDIA library and FASTA deposited with the stability runs. The stability search used `humancowtrout.dlib` (per-run elib metadata; FINDINGS → Site-42 stability); it is not the same file: MassIVE `sPRG_combined_library.dlib` is 3,186,954,240 bytes, Drive `humancowtrout.dlib` 3,179,237,376 bytes (FTPS listing, 2026-12-26) | Stability supp inputs |
+| `search/sPRG_combined_library.dlib`, `search/Combined_proteomes.fasta` | EncyclopeDIA library and FASTA deposited with the stability runs. The stability search used `humancowtrout.dlib` (per-run elib metadata; FINDINGS → Site-42 stability); it is not the same file: MassIVE `sPRG_combined_library.dlib` is 3,186,954,240 bytes, Drive `humancowtrout.dlib` 3,179,237,376 bytes (FTPS listing, 2026-12-26). `humancowtrout.dlib` is not public yet (`PLAN.md`, step 8) | Stability supp inputs |
 | `search/sPRG_stability_homogeneity_QuantReport.elib.peptides.txt` | Stability quant report | Same as GH `data/site42/` |
-| `search/abrf_ratio.sky.zip` (7.85 GB) | Skyline document | Not confirmed (ask Lindsay) |
+| `search/abrf_ratio.sky.zip` (7.85 GB) | Skyline document, for early ratio checks (Lindsay, 2026-12-28) | No |
 | `search/42/R/` | R code and in-silico digest table | Not compared with GH `bin/` |
 | `search/report*`, `search/report-lib*` | DIA-NN 1.8.1 run that failed (log: "cannot load the file"; 0 identifications) | Not used; it is not `DIANN_out` |
 | `raw/20260626_no10_tne_abrf_3{a,b,c}_*.raw` | Site-08 runs (33), June 2026 | Not used by any notebook; not in Table 1; role open (`PLAN.md`) |

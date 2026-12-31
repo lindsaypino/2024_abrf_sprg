@@ -145,14 +145,14 @@ Source: figure index in `paper_figures/README.md`.
 
 | Poster panel | Paper figure or notebook | Note |
 |--------------|--------------------------|------|
-| Sample design (`sample_design.png`) | Fig 1 "Sample / experiment design" | Index: "schematic (drawn) — no notebook", status "placeholder". |
-| Data processing workflow and Venns | No paper equivalent yet | Closest: Fig 6 (EncyclopeDIA reanalysis), "notebook not written yet". Venn: `PLAN.md` lists "Homology supp: port the in-silico overlap from `bin/00_picking_species/`". No notebook yet. |
+| Sample design (`sample_design.png`) | Fig 1 "Sample / experiment design" | Done: `fig1_sample_design.ipynb` (2026-12-31). Its tubes follow `design/mixture_design.tsv`. |
+| Data processing workflow and Venns | Venn: Supplementary Fig. S4, `supp_homology_overlap.ipynb` | The workflow drawing has no paper equivalent. Fig 6 uses DIA-NN, not this workflow. |
 | LFQbench example (A v B, A v C, B v C, points plus boxplots) | Fig 2, `fig2_single_dataset_example.ipynb` | Same layout in the index text: "faceted by A/B, A/C, B/C" with boxplots. The poster does not name the site. |
 | Participant ratios, original data | `supp_reported_sample_ratios.ipynb` (SUPP_reported_ratios) | Index: "the ratios each participant *reported*". |
 | Participant ratios, unique peptides | Fig 3, `fig3_expected_vs_observed.ipynb` (FIG03B) | FIG03B is recalculated from `*-pepQuant`. Related: `supp_shared_peptide_labels.ipynb`. |
-| Stability and homogeneity plots, sample correlation | No paper equivalent yet | `PLAN.md`: "Stability and homogeneity supp: port `bin/02_Stability_homogeneity/*.R`". Not in the `paper_figures/` index. |
+| Stability and homogeneity plots, sample correlation | Supplementary Fig. S5, `supp_stability_homogeneity.ipynb` | The medians differ a little from the poster: other species labels (`FINDINGS.md` → Site-42 stability). The correlation plot was not ported. |
 | Participant methods table | Table 1 | See `tables/README.md`. |
-| (no poster panel) | Fig 4, Fig 5, Supp ortholog abundance | Not on the poster. |
+| (no poster panel) | Fig 4, Fig 5, Fig 6, Supplementary Figs. S1, S3 and S6 | Not on the poster. |
 
 ## Check
 
@@ -163,9 +163,9 @@ Items below come from files. No conclusion is drawn on which side is right.
    - Tube A: small orange band, large green band, purple tip.
    - Tube B: medium orange band, medium green band, purple tip.
    - Tube C: large orange band, small green band, purple tip.
-   Read with the species colours, tube A shows more cow than human, and tube C shows more human than cow. The design file has A as 45 human / 5 bovine and C as 3 human / 47 bovine. The two pictures differ in the order of A and C. The task note says the outline asks for the Fig 1 version "with tubes A and C switched". This README does not say which is right. The outline (Google Doc) was not read here.
+   Read with the species colours, tube A shows more cow than human, and tube C shows more human than cow. The design file has A as 45 human / 5 bovine and C as 3 human / 47 bovine. The two pictures differ in the order of A and C. The task note says the outline asks for the Fig 1 version "with tubes A and C switched". The design file is right (`FINDINGS.md`), and Fig 1 follows it.
 3. Poster text says "14 research groups across 7 countries". Table 1 has 14 rows. Table 1 has no country column (removed for blinding), so 7 cannot be checked from the files.
 4. Poster table has 12 site numbers. Table 1 has 14. Sites 05 and 42 are missing from the poster. See `tables/README.md`.
 5. The stability image has two panels titled "Batch 06". The poster text says three batches and two temperatures. Four panels cannot hold 3 x 2 = 6 groups. The PDF shows the same four panels: three batches at room temperature and batch 06 at -20 °C.
-6. `PLAN.md` says the pptx lacks the stability panel. The pptx does contain a stability image (`stability_batches_log2fc_AC.png`). The correlation and participant-ratio panels are still missing as images.
+6. The pptx contains a stability image (`stability_batches_log2fc_AC.png`). The correlation and participant-ratio panels are still missing as images.
 7. Poster text typos kept as printed: "IMSC 20222", "Bovin", "Peptides that are unique to a single species is kept".
