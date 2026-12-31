@@ -14,8 +14,11 @@ Write the sPRG 2022 multi-species standard paper. Target journal: Communications
 Draft in Markdown in `manuscript/`. Export to Word or Google Docs for co-author rounds.
 
 ## Path to done (Ben, 2026-12-28)
-1. [ ] **Site 04 raw files (Ben).** The MassIVE copies have damaged blocks. Upload the intact organizer
-       copies by FTP to the main MassIVE dataset. Update `REPRODUCE.md` after that.
+1. [ ] **Site 04 raw files (Ben).** Three files in the public dataset are damaged:
+       `raw/04_timspro_dia_{A,B,C}.d/analysis.tdf_bin`. Do not upload again. The intact copies are in the
+       sprg account, folder `/2022 Multi-Species Standard Study/04_fix/` (uploaded and checked
+       2026-12-28). To do: email massive@ucsd.edu and ask them to replace the three files. Then update
+       `REPRODUCE.md`.
 2. [ ] **DIA-NN for sites 01 and 04 (Ben).** Use the version, library, FASTA and settings in
        `data/reanalysis_diann/README.md`. 32 GB of memory was not enough.
        Ben has a computer with more than 100 GB. If 1.8.1 fails there too, see FINDINGS → DIA-NN versions.
