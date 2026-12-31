@@ -36,7 +36,8 @@ The ASMS 2024 poster PDF (`poster/2024-06_ASMS_sPRG_poster.pdf`) labels the four
 "Room Temperature" (Batch 01, Batch 11, Batch 06) and "-20 °C" (Batch 06). Its text says aliquots were
 "stored in either room temperature or -20 °C for a period of ~6 months". The match of these labels to the
 file names `RT` and `neg20` is from the names and the panel order; the poster does not print file names.
-Check the real storage conditions with the data owner before the paper states them.
+The organizers confirmed the storage conditions (2026-12-22): the `RT` sets were at room temperature and the
+`neg20` set was at −20 °C (`FINDINGS.md`).
 
 Used by `paper_figures/supp_stability_homogeneity.ipynb`.
 

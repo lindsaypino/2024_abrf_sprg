@@ -11,7 +11,8 @@
 
 ## Goal
 Write the sPRG 2022 multi-species standard paper. Target journal: Communications Biology.
-Draft in Markdown in `manuscript/`. Export to Word or Google Docs for co-author rounds.
+Draft in Markdown in `manuscript/`. First we finish the text here. When it is good, we move it to Google
+Docs to share it with the authors (Ben, 2026-12-31).
 
 ## Path to done (Ben, 2026-12-28)
 1. [ ] **Site 04 raw files (Ben).** Three files in the public dataset are damaged:
