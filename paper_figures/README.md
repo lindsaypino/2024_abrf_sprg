@@ -14,16 +14,17 @@ own outputs — no shared parsing step, no `H:/My Drive` paths.
 | **Fig 4** | Observed A/C ratio density by species (log2 scale) | [`fig4_ratio_density_by_species.ipynb`](fig4_ratio_density_by_species.ipynb) → **FIG04** | ✅ done |
 | **Fig 5** | Human/bovine (vs. trout) homology challenge | [`fig5_homology.ipynb`](fig5_homology.ipynb) → **FIG05** (A: Skyline chromatograms of the FMO5 L/I peptide pair; B: KDE density of the A/C ratio, log2 scale, by homology class, DIA-NN). Both panels are drawn entirely by the notebook; nothing is added by hand. | ✅ done (fully programmatic) |
 | **Fig 6** | Reanalysis (DIA-NN re-search of the DIA submissions) | [`fig6_reanalysis.ipynb`](fig6_reanalysis.ipynb) → **FIG06** | ✅ Orbitrap sites done; ⬜ **REMINDER: sites 01 and 04 (timsTOF) not reanalyzed, they need a computer with more than 32 GB of memory** (see `PLAN.md`) |
-| **Supp** | Summary of participant-reported sample ratios | [`supp_reported_sample_ratios.ipynb`](supp_reported_sample_ratios.ipynb) → **SUPP_reported_ratios** | ✅ done |
-| **Supp** | Shared human/bovine peptides labelled as human (explains the two human groups in FIG03B) | [`supp_shared_peptide_labels.ipynb`](supp_shared_peptide_labels.ipynb) → **SUPP_shared_peptide_labels** | ✅ done (placement in text TBD) |
-| **Supp** | Ortholog abundance check: why shared peptides centre near ratio 1 (companion to FIG05) | [`supp_ortholog_abundance.ipynb`](supp_ortholog_abundance.ipynb) → **SUPP_ortholog_abundance** | done; not in the paper (dropped 2026-12-31) |
-| **Supp** | Participant breakdown (demographics), aggregate counts only | [`supp_participant_demographics.ipynb`](supp_participant_demographics.ipynb) → **SUPP_participant_demographics** | draft (small categories may need merging, see `PLAN.md`) |
-| **Supp** | Overlap of in-silico tryptic peptides between human, bovine and trout | [`supp_homology_overlap.ipynb`](supp_homology_overlap.ipynb) → **SUPP_homology_overlap** | ✅ done |
-| **Supp** | Stability and homogeneity of the samples (site 42) | [`supp_stability_homogeneity.ipynb`](supp_stability_homogeneity.ipynb) → **SUPP_stability_homogeneity** | ✅ done |
-| **Supp** | Skyline chromatograms of four albumin peptides: human only, bovine only and two shared (companion to FIG05A) | [`supp_albumin_chromatograms.ipynb`](supp_albumin_chromatograms.ipynb) → **SUPP_albumin_chromatograms** | ✅ done |
+| **Fig S2** | Summary of participant-reported sample ratios | [`supp_reported_sample_ratios.ipynb`](supp_reported_sample_ratios.ipynb) → **SUPP_reported_ratios** | ✅ done |
+| **Fig S3** | Shared human/bovine peptides labelled as human (explains the two human groups in FIG03B) | [`supp_shared_peptide_labels.ipynb`](supp_shared_peptide_labels.ipynb) → **SUPP_shared_peptide_labels** | ✅ done |
+| **Not in the paper** | Ortholog abundance check: why shared peptides centre near ratio 1 (companion to FIG05) | [`supp_ortholog_abundance.ipynb`](supp_ortholog_abundance.ipynb) → **SUPP_ortholog_abundance** | done; not in the paper (dropped 2026-12-31) |
+| **Fig S1** | Participant breakdown (demographics), aggregate counts only | [`supp_participant_demographics.ipynb`](supp_participant_demographics.ipynb) → **SUPP_participant_demographics** | ✅ done (Ben to confirm the small categories, see `PLAN.md`) |
+| **Fig S4** | Overlap of in-silico tryptic peptides between human, bovine and trout | [`supp_homology_overlap.ipynb`](supp_homology_overlap.ipynb) → **SUPP_homology_overlap** | ✅ done |
+| **Fig S5** | Stability and homogeneity of the samples (site 42) | [`supp_stability_homogeneity.ipynb`](supp_stability_homogeneity.ipynb) → **SUPP_stability_homogeneity** | ✅ done |
+| **Fig S6** | Skyline chromatograms of four albumin peptides: human only, bovine only and two shared (companion to FIG05A) | [`supp_albumin_chromatograms.ipynb`](supp_albumin_chromatograms.ipynb) → **SUPP_albumin_chromatograms** | ✅ done |
 
-The main figure order is settled (`FINDINGS.md` → Decisions). The supplementary numbers are
-provisional (`PLAN.md`), so the names here are descriptive.
+The main figure order is settled (`FINDINGS.md` → Decisions). The supplementary numbers follow
+`manuscript/06_supplementary.md`. The file names stay descriptive. The main figure legends are in
+`manuscript/03_results.md`.
 
 ## EncyclopeDIA search: not run for Fig 6
 

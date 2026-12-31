@@ -99,7 +99,7 @@ figure notebooks. When you delegate this kind of work, state this rule in the br
 **Repository.** `lindsaypino/2024_abrf_sprg` (public). Collaborators: Ben Neely (lead), Lindsay
 Pino, Brian Searle. New work branches from `main`. Push only when `gh api
 repos/lindsaypino/2024_abrf_sprg --jq .permissions.push` returns `true`; until then, commit
-locally. The first push of `manuscript/` needs Ben's explicit OK, because the repo is public.
+locally.
 
 **Worktrees.** Use `.claude/worktrees/<name>` to isolate a task.
 

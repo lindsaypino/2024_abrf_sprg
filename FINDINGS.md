@@ -101,7 +101,9 @@
   sPRG_combined_library.dlib`, 3,186,954,240 bytes. Drive `humancowtrout.dlib` is 3,179,237,376
   bytes. No file in the dataset has that size. Contents not compared.
 - The poster prints different human A/C medians than this repo: 8.283 (Batch 01), 8.096 (11),
-  8.11 (06), 7.453 (-20 °C), against 8.13, 7.93, 7.95 and 7.32 here.
+  8.11 (06), 7.453 (-20 °C), against 8.13, 7.93, 7.95 and 7.32 here. The cause is the species labels: the
+  poster's R code used the deposited `Combined_proteomes.fasta` (NCBI trout), not the study FASTA (UniProt
+  trout). With that file, all 12 poster medians reproduce to 3 decimals (checked 2026-12-28).
 - Site 42 searched a database with NCBI RefSeq (`XP_`, `YP_`) trout entries. 3,179 of 23,474
   peptides are not in the study FASTA digest. So trout-unique counts from the study FASTA
   undercount trout for site 42.
@@ -322,15 +324,15 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
 
 ### Reference
 - Outline Google Doc: `18QJtDgi5L8HefKBkEs1rrhlIS3402VlTWjUlQeZ_ISM`.
-- Manuscript skeleton Google Doc: `1Cqa1VRWfY8wvQ7yaz6_2uurxziA-ytzOK-OMtN_Uqe0`.
+- Manuscript skeleton Google Doc (nearly empty, not used): `1Cqa1VRWfY8wvQ7yaz6_2uurxziA-ytzOK-OMtN_Uqe0`.
+  The review copy of 2026-12-31 is a different Doc; Lindsay owns it.
 - Punch list Google Doc: `1rpDNRXkgJLuFEBLToHFUWksX3UH1Bed3f8rF2QelIoQ`.
-- Figure placeholder deck: `1EmCl5VZGhjlGGun6zTMh0unkcnsr2JbpljRb0r77QSE`.
+- Figure placeholder deck (older renders; `paper_figures/output/` is current): `1EmCl5VZGhjlGGun6zTMh0unkcnsr2JbpljRb0r77QSE`.
 
 ## Decisions
-- **Manuscript format:** Markdown in `manuscript/` on `main` (the `manuscript-draft` branch
-  is gone). Rejected: write directly in the
-  Google Doc. Reason: the Drive connector cannot make targeted edits, and a full replace breaks
-  comment anchors.
+- **Manuscript format:** the text was written in Markdown in `manuscript/`. When it was finished, it went to a
+  new Google Doc for the author review (Ben and Lindsay, 2026-12-31). `manuscript/` keeps the version with
+  history. Rejected: write directly in the Google Doc from the start.
 - **Outline stays in Google Docs** as the human-checkable source. Agents do not edit it.
 - **Citations:** `[PMID:########]` in brackets for now. Rejected: a `.bib` file. Reason: Ben
   wants each reference easy to check by hand.
@@ -367,7 +369,8 @@ Source: Drive doc "OLDE sPRG 2021 Whole-Proteome mix" (`19yhV1nyiISPInwjCMnTCyws
   paper needs is committed here with source and SHA-256; files over about 50 MB go to a public
   deposit. Identities never go here. The organizer raw files were deposited on MassIVE
   (update of 2026-12-03). No more files go to MassIVE (Ben, 2026-12-03), with one exception: intact
-  copies of the damaged site 04 raw files (Ben, 2026-12-28).
+  copies of the damaged site 04 raw files (Ben, 2026-12-28). Lindsay also asks to add the stability library
+  `humancowtrout.dlib` (2026-12-31); Ben decides (`PLAN.md`).
   Rejected: keep paper inputs only on personal drives.
 - **DIA-NN `report.tsv` (51.7 MB):** commit it gzipped as `data/site42/DIANN_out/report.tsv.gz`,
   with the SHA-256 of the original (Ben, 2026-12-15). Do not deposit the libraries. Rejected:

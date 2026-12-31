@@ -2,6 +2,8 @@
 
 These files hold the Skyline chromatograms and peak boundaries of six liver peptides. Four have
 the same sequence in human and bovine. Two are an albumin pair that differs by one residue (V or L).
+Supplementary Fig. S6 (`paper_figures/supp_albumin_chromatograms.ipynb`) shows the four albumin peptides. It does
+not show the two CPS1 peptides.
 
 | Peptide | Protein | Class | FASTA entries with this tryptic peptide |
 |---|---|---|---|

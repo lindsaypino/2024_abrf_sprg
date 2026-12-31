@@ -35,7 +35,7 @@ The Institution, Country and Serial columns are removed from the repo copy (blin
 - `paper_figures/README.md` said "site 05 | fake site" (corrected 2026-12-28).
 - `fig3_expected_vs_observed.ipynb` header: "EXCLUDED: 05, 42, 14/Templates (placeholder 'FAKEPEPTIDE' data)."
 - Resolved (Ben, 2026-12-28): site 05 is a real laboratory that sent raw data and no ratios. Only its result files are placeholders. Table 1 keeps the row. The poster has no site 05.
-- Site 42 is organizer data. Table 1 keeps the row. Figs 3 and 4 do not use it; Figs 2 and 5 do.
+- Site 42 is organizer data. Table 1 keeps the row. Figs 3 and 4 do not use it; Figs 2, 5 and 6 do.
 
 ### Site 41
 
@@ -83,7 +83,6 @@ Table 1 has no A/B key column. Add A/B rows or an A/B note before the paper uses
 - Site 42: "Acq date (header)" = "2022 (header clock)". Not a full date.
 - Site 14: "Gradient / LC" = "120 min gradient (3-42% B in 120 min; 180 min total method)". "RT span (header)" = "148 min". The gradient agrees with the file header (2026-12-28).
 - Site 05: the gradients come from the docx only. The header says timsTOF Pro; the docx says Pro 2 and SCP. Two instruments in one row.
-- The EncyclopeDIA queue in `paper_figures/README.md` lists "sites 02, 03, 06, 07, 09, 14, 42" for Orbitrap and "sites 01, 04" for ToF. Table 1 lists site 42 as an "Exploris 480" and site 01 as "Bruker timsTOF HT". These agree.
 
 ## sPRG2022_participants_sdrf.tsv
 

@@ -15,10 +15,13 @@ the participants' reported results, the figure code and the draft paper.
 | `data/site42/` | Organizer search output: stability and homogeneity (EncyclopeDIA); samples A, B, C (DIA-NN) |
 | `data/reanalysis_diann/` | DIA-NN reanalysis output (Fig 6), without sites 01 and 04 |
 | `data/reanalysis/` | Empty slot for an EncyclopeDIA reanalysis; not used by the paper |
+| `data/curation.tsv`, `data/site_status.tsv` | Which participant files are used; per-site status |
+| `bin/` | Older analysis code, kept as a record; `paper_figures/` replaces it |
+| `scripts/` | Rebuilds `data/justRatios/` |
 | `paper_figures/` | Figure notebooks and outputs (index in `paper_figures/README.md`) |
 | `tables/` | Table 1 (participant methods) and the participant SDRF |
 | `poster/` | ASMS 2024 poster summary and panels |
-| `manuscript/` | Draft paper in Markdown, style guide, journal rules, verified references |
+| `manuscript/` | The paper in Markdown (version of 2026-12-31), style guide, journal rules, verified references |
 | `tools/` | MassIVE listing and download helpers, FASTA download with checksum check |
 
 Raw data: MassIVE MSV000097233 / ProteomeXchange PXD061455. Where every input is: `REPRODUCE.md`. Participants are named by site ID
@@ -37,8 +40,9 @@ Run the notebooks from `paper_figures/`. They read `data/reported/` by default; 
 While the paper is drafted, this README is the entry point for people and their AI agents.
 Agents: read `AGENTS.md` first. At the end, this README is replaced by a README for the paper.
 
-**We have what we need to write.** One data step is left: the DIA-NN reanalysis of sites 01 and 04.
-It will update Fig 6, and we do not expect it to change the message.
+**The text is written, and all figures and legends are in.** The authors now review it in a Google Doc
+(ask Lindsay for access). `manuscript/` holds the same text. One data step is left: the DIA-NN reanalysis
+of sites 01 and 04. It will update Fig 6, and we do not expect it to change the message.
 
 **The plan** (details, owners and open questions in `PLAN.md`)
 1. Ben: ask MassIVE to replace the three damaged site 04 files (the intact copies are uploaded), and run
@@ -47,17 +51,18 @@ It will update Fig 6, and we do not expect it to change the message.
 3. Done: Lindsay finished the text (2026-12-31). The three points of the paper are in `FINDINGS.md` → Decisions.
 4. Ben, Brian and the other authors: answer the open questions in `PLAN.md`, and fill the
    `[[HOLE: ...]]` markers that are left.
-5. Move the text to Google Docs and share it, first with Ben, then with all authors.
-6. Last checks of every number, then submit.
+5. Done: the text, figures and legends are in a Google Doc (2026-12-31). Next: Ben and Brian review it, then
+   all authors.
+6. Last checks of the changes, then submit. The numbers were recomputed on 2026-12-31; check again each
+   number that changes after that.
 
 | Part | Figures | Text |
 |---|---|---|
-| Design (Fig 1) | done | outline text; legend written |
-| Participants | Table 1, Fig. S1 | one paragraph; site 08 open (Brian) |
-| Fig 2 (how to read the plots; worked example) | done | written |
+| Design (Fig 1) | done | written |
+| Participants | Table 1, Fig. S1 | written; site 08 open (Brian) |
 | Reported results (Figs 3 and 4, Figs. S2 and S3) | done | written; Ben decides if the text on single sites stays |
 | Reanalysis (Fig 6) | done, except sites 01 and 04 | written; update after sites 01 and 04 |
-| What makes a method good | none | written |
+| What makes a method good | Fig 2 | written |
 | Homology (Fig 5, Figs. S4 and S6) | done; Brian's DIA-window figure is open | written |
 | Stability (Fig. S5) | done | written; the organizer ratio table is a placeholder |
 | Abstract, Conclusions | n/a | written |

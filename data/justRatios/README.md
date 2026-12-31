@@ -9,7 +9,7 @@ We rebuilt the data from the files that the participants sent.
 - `data/curation.tsv`: which file to use for each label, the data type, the fixups and the status. Each row names the notebook rule it comes from.
 - `design/expected_ratios.tsv`: the expected ratios.
 
-MassIVE source: the sprg account folder "/2022 Multi-Species Standard Study/".
+Source: the sprg account folder "/2022 Multi-Species Standard Study/" for sites 07 to 41, and the organizers' study folder for sites 01 to 06.
 
 ## How to rebuild
 
@@ -43,9 +43,7 @@ Notes on the columns:
 
 ## Labels
 
-Included (10): 07A, 07B, 09, 10A, 10B, 11, 12, 14A, 14B, 41.
-
-Missing input (01, 02, 03, 04, 06): the files are not in the sprg account folder yet. `curation.tsv` has the expected file names. Put the files in `data/reported/<site>/`, add them to `MANIFEST.tsv`, change the status to `included`, and rebuild.
+Included (15): 01, 02, 03, 04, 06, 07A, 07B, 09, 10A, 10B, 11, 12, 14A, 14B, 41.
 
 Excluded (05, 08, 13, 42): placeholder or template data ("FAKEPEPTIDE", "*this is fake data"). The `14/Templates` copy is also fake and is not used.
 
